@@ -1364,9 +1364,13 @@ static void
 on_scroll_controller_scroll_end_cb (GtkEventControllerScroll *scroll_controller,
                                     GcalMonthView            *self)
 {
+  GdkEvent *event;
+
   GCAL_ENTRY;
 
-  snap_to_top_row (self);
+  event = gtk_event_controller_get_current_event (GTK_EVENT_CONTROLLER (scroll_controller));
+  if (event)
+    snap_to_top_row (self);
 
   GCAL_EXIT;
 }
@@ -1408,8 +1412,13 @@ on_scroll_controller_decelerate_cb (GtkEventControllerScroll *scroll_controller,
   gdouble row_height;
   gdouble duration;
   gint grid_height;
+  GdkEvent *event;
 
   GCAL_ENTRY;
+
+  event = gtk_event_controller_get_current_event (GTK_EVENT_CONTROLLER (scroll_controller));
+  if (!event)
+    GCAL_RETURN ();
 
   /* XXX: I don't understand, but this just feels better */
   velocity_y /= 2.0;
