@@ -178,7 +178,7 @@ template $GcalWindow: Adw.ApplicationWindow {
               split-month-year: true;
               vexpand: false;
               active-date: bind template.active-date bidirectional;
-              day-selected => $day_selected(template);
+              notify::active-date => $active_date_changed_cb(template);
             }
 
             $GcalCalendarList calendars_list {}

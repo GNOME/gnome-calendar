@@ -963,7 +963,7 @@ event_preview_cb (GcalEventWidget        *event_widget,
 }
 
 static void
-day_selected (GcalWindow *self)
+active_date_changed_cb (GcalWindow *self)
 {
   update_active_date (self, gcal_view_get_date (GCAL_VIEW (self->date_chooser)));
 }
@@ -1452,7 +1452,7 @@ gcal_window_class_init (GcalWindowClass *klass)
   gtk_widget_class_bind_template_callback (widget_class, close_new_event_widget);
   gtk_widget_class_bind_template_callback (widget_class, content_title);
   gtk_widget_class_bind_template_callback (widget_class, create_event_detailed_cb);
-  gtk_widget_class_bind_template_callback (widget_class, day_selected);
+  gtk_widget_class_bind_template_callback (widget_class, active_date_changed_cb);
   gtk_widget_class_bind_template_callback (widget_class, edit_event);
   gtk_widget_class_bind_template_callback (widget_class, event_activated);
   gtk_widget_class_bind_template_callback (widget_class, show_new_event_widget);
