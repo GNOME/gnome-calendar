@@ -22,7 +22,7 @@ template $GcalDateSelector: Entry {
       show-events: false;
       show-selected-week: false;
       show-week-numbers: true;
-      day-selected => $calendar_day_selected(template);
+      notify::active-date => $active_date_changed_cb(template);
     }
   }
 }

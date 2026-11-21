@@ -105,7 +105,7 @@ update_text (GcalDateSelector *self)
 }
 
 static void
-calendar_day_selected (GcalDateSelector *self)
+active_date_changed_cb (GcalDateSelector *self)
 {
   update_text (self);
 
@@ -309,7 +309,7 @@ gcal_date_selector_class_init (GcalDateSelectorClass *klass)
   gtk_widget_class_bind_template_child (widget_class, GcalDateSelector, date_chooser);
   gtk_widget_class_bind_template_child (widget_class, GcalDateSelector, date_selector_popover);
 
-  gtk_widget_class_bind_template_callback (widget_class, calendar_day_selected);
+  gtk_widget_class_bind_template_callback (widget_class, active_date_changed_cb);
   gtk_widget_class_bind_template_callback (widget_class, icon_pressed_cb);
   gtk_widget_class_bind_template_callback (widget_class, on_contains_focus_changed_cb);
 }
