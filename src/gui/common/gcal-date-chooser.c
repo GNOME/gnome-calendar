@@ -612,18 +612,18 @@ gcal_date_chooser_set_date (GcalView  *view,
                             GDateTime *date)
 {
   GcalDateChooser *self = GCAL_DATE_CHOOSER (view);
-  gint y1, m1, d1, y2, m2, d2;
+  gint y1, m1, y2, m2, d2;
 
   g_object_freeze_notify (G_OBJECT (self));
 
-  g_date_time_get_ymd (self->date, &y1, &m1, &d1);
+  g_date_time_get_ymd (self->date, &y1, &m1, NULL);
   g_date_time_get_ymd (date, &y2, &m2, &d2);
 
-  g_set_date_time (&self->date, date);
+  if (!g_set_date_time (&self->date, date))
+    return;
 
-  if (y1 != y2 || m1 != m2 || d1 != d2)
-    gcal_multi_choice_set_value (GCAL_MULTI_CHOICE (self->combined_choice),
-                                 encode_combined_choice_value (y2, m2, d2));
+  gcal_multi_choice_set_value (GCAL_MULTI_CHOICE (self->combined_choice),
+                               encode_combined_choice_value (y2, m2, d2));
 
   if (y1 != y2 || m1 != m2)
     {
@@ -633,12 +633,9 @@ gcal_date_chooser_set_date (GcalView  *view,
       gcal_timeline_subscriber_range_changed (GCAL_TIMELINE_SUBSCRIBER (self));
     }
 
-  if (y1 != y2 || m1 != m2 || d1 != d2)
-    {
-      calendar_update_selected_day (self);
-      g_signal_emit (self, signals[DAY_SELECTED], 0);
-      g_object_notify (G_OBJECT (self), "active-date");
-    }
+  calendar_update_selected_day (self);
+  g_signal_emit (self, signals[DAY_SELECTED], 0);
+  g_object_notify (G_OBJECT (self), "active-date");
 
   g_object_thaw_notify (G_OBJECT (self));
 }
