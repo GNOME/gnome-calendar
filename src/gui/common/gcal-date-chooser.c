@@ -90,12 +90,6 @@ G_DEFINE_TYPE_WITH_CODE (GcalDateChooser, gcal_date_chooser, ADW_TYPE_BIN,
 
 enum
 {
-  DAY_SELECTED,
-  LAST_SIGNAL
-};
-
-enum
-{
   PROP_0,
   PROP_SHOW_HEADING,
   PROP_SHOW_DAY_NAMES,
@@ -108,7 +102,6 @@ enum
   NUM_PROPERTIES = PROP_SPLIT_MONTH_YEAR + 1,
 };
 
-static guint signals[LAST_SIGNAL] = { 0, };
 static GParamSpec *properties[NUM_PROPERTIES] = { NULL, };
 
 static const guint month_length[2][13] =
@@ -634,7 +627,6 @@ gcal_date_chooser_set_date (GcalView  *view,
     }
 
   calendar_update_selected_day (self);
-  g_signal_emit (self, signals[DAY_SELECTED], 0);
   g_object_notify (G_OBJECT (self), "active-date");
 
   g_object_thaw_notify (G_OBJECT (self));
@@ -1050,14 +1042,6 @@ gcal_date_chooser_class_init (GcalDateChooserClass *class)
 
   g_object_class_override_property (object_class, PROP_DATE, "active-date");
   g_object_class_override_property (object_class, PROP_TIME_DIRECTION, "time-direction");
-
-  signals[DAY_SELECTED] = g_signal_new ("day-selected",
-                                        G_OBJECT_CLASS_TYPE (object_class),
-                                        G_SIGNAL_RUN_FIRST,
-                                        0,
-                                        NULL, NULL,
-                                        NULL,
-                                        G_TYPE_NONE, 0);
 
   gtk_widget_class_set_template_from_resource (widget_class, "/org/gnome/calendar/ui/common/gcal-date-chooser.ui");
 
