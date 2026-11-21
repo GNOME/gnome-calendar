@@ -607,8 +607,6 @@ gcal_date_chooser_set_date (GcalView  *view,
   GcalDateChooser *self = GCAL_DATE_CHOOSER (view);
   gint y1, m1, y2, m2, d2;
 
-  g_object_freeze_notify (G_OBJECT (self));
-
   g_date_time_get_ymd (self->date, &y1, &m1, NULL);
   g_date_time_get_ymd (date, &y2, &m2, &d2);
 
@@ -628,8 +626,6 @@ gcal_date_chooser_set_date (GcalView  *view,
 
   calendar_update_selected_day (self);
   g_object_notify (G_OBJECT (self), "active-date");
-
-  g_object_thaw_notify (G_OBJECT (self));
 }
 
 static GDateTime*
