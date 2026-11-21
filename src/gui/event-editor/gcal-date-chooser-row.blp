@@ -23,7 +23,7 @@ template $GcalDateChooserRow: Adw.EntryRow {
         show-events: false;
         show-selected-week: false;
         show-week-numbers: true;
-        day-selected => $on_date_selected_changed_cb(template) not-swapped;
+        notify::active-date => $active_date_changed_cb(template);
       }
 
       show => $on_date_popover_shown_cb(template) not-swapped;

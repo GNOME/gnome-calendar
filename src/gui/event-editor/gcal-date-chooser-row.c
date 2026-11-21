@@ -136,8 +136,7 @@ on_contains_focus_changed_cb (GtkEventControllerFocus *focus_controller,
 }
 
 static void
-on_date_selected_changed_cb (GcalDateChooser    *selector,
-                             GcalDateChooserRow *self)
+active_date_changed_cb (GcalDateChooserRow *self)
 {
   update_entry (self);
 
@@ -255,7 +254,7 @@ gcal_date_chooser_row_class_init (GcalDateChooserRowClass *klass)
   gtk_widget_class_bind_template_child (widget_class, GcalDateChooserRow, date_chooser);
 
   gtk_widget_class_bind_template_callback (widget_class, on_contains_focus_changed_cb);
-  gtk_widget_class_bind_template_callback (widget_class, on_date_selected_changed_cb);
+  gtk_widget_class_bind_template_callback (widget_class, active_date_changed_cb);
   gtk_widget_class_bind_template_callback (widget_class, on_date_popover_shown_cb);
 }
 
