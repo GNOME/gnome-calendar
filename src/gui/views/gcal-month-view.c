@@ -250,7 +250,6 @@ update_active_date (GcalMonthView *self)
 
   date = g_date_time_add_days (top_row_date, GCAL_NTH_WEEKDAY (weekday, first_weekday));
   gcal_view_set_date (GCAL_VIEW (self), date);
-  g_object_notify (G_OBJECT (self), "active-date");
 }
 
 static inline void
@@ -1645,6 +1644,7 @@ gcal_month_view_set_date (GcalView  *view,
   if (gcal_date_time_week_equal (self->date, date))
     {
       g_set_date_time (&self->date, date);
+      g_object_notify (G_OBJECT (self), "active-date");
       GCAL_RETURN ();
     }
 
@@ -1659,6 +1659,8 @@ gcal_month_view_set_date (GcalView  *view,
   update_visible_rows (self);
 
   gcal_timeline_subscriber_range_changed (GCAL_TIMELINE_SUBSCRIBER (view));
+
+  g_object_notify (G_OBJECT (self), "active-date");
 
   GCAL_EXIT;
 }
