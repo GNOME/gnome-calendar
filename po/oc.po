@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-calendar master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
-"POT-Creation-Date: 2026-07-31 09:46+0000\n"
-"PO-Revision-Date: 2026-07-31 21:37+0200\n"
+"POT-Creation-Date: 2026-09-13 20:37+0000\n"
+"PO-Revision-Date: 2026-11-29 11:43+0100\n"
 "Last-Translator: Quentin PAGÈS\n"
 "Language-Team: Tot En Òc\n"
 "Language: oc\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Project-Style: gnome\n"
 
 #: data/org.gnome.Calendar.desktop.in.in:2
@@ -69,8 +69,8 @@ msgid ""
 "Whether weather reports are shown, automatic locations are used and a "
 "location-name"
 msgstr ""
-"Indica se los bulletins meteorologics son mostrats la localizacion "
-"automatica es utilizada e un nom de luòc tanben"
+"Indica se los bulletins meteorologics son afichats, se la localizacion "
+"automatica es utilizada e se un nom de luòc es definit"
 
 #: data/org.gnome.calendar.gschema.xml.in:26
 msgid "Zoom level of the week grid"
@@ -107,7 +107,7 @@ msgid ""
 "list view."
 msgstr ""
 "Creatz e gerissètz facilament un nombre illimitat d’agendas e eveniments amb "
-"lo defilament infinit GNOME Calendar per mes, setmanas laboralas e amb la "
+"lo defilament infinit GNOME Calendar per mes, setmanas de trabalh e amb la "
 "vista en lista de planificacion."
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:26
@@ -330,8 +330,8 @@ msgid ""
 "be updated by the provider will be added as read-only."
 msgstr ""
 "Las URL HTTPS, CalDAV o Webcal son presas en carga. Los calendièrs en linha "
-"que pòdon èsser meses a jorn sonque pel provesidor seràn aponduts coma "
-"disponibles en lectura sola."
+"que pòdon èsser meses a jorn sonque pel provesidor seràn aponduts coma en "
+"lectura sola."
 
 #: src/gui/calendar-management/gcal-new-calendar-page.blp:111
 msgid ""
@@ -731,6 +731,11 @@ msgstr "Detalhs de l’eveniment"
 msgid "Edit Event"
 msgstr "Modificar l'eveniment"
 
+#: src/gui/event-editor/gcal-notes-section.blp:40
+#: src/gui/event-editor/gcal-notes-section.blp:69
+msgid "Notes"
+msgstr "Nòtas"
+
 #: src/gui/event-editor/gcal-organizer-row.blp:5
 msgid "Organizer"
 msgstr "Organizaire"
@@ -848,7 +853,7 @@ msgstr "Nombre d’ocurréncias"
 
 #: src/gui/event-editor/gcal-schedule-section.blp:93
 msgid "Until Date"
-msgstr "Fins al"
+msgstr "Data de fin"
 
 #: src/gui/event-editor/gcal-schedule-section.blp:116
 msgid "End Repeat Date"
@@ -911,7 +916,7 @@ msgstr ""
 "Cédric Valmary <cvalmary@yahoo.fr>, 2016-2018\n"
 "Quentin PAGÈS"
 
-#: src/gui/gcal-application.c:246 src/gui/gcal-window.blp:391
+#: src/gui/gcal-application.c:247 src/gui/gcal-window.blp:391
 msgid "Weather"
 msgstr "Metèo"
 
@@ -934,7 +939,7 @@ msgstr ""
 
 #: src/gui/gcal-event-popover.blp:77 src/gui/gcal-event-popover.c:591
 msgid "Export Event"
-msgstr "Exportat l’eveniment"
+msgstr "Exportar l’eveniment"
 
 #: src/gui/gcal-event-popover.blp:104
 msgid "No event notes"
@@ -1087,7 +1092,7 @@ msgstr "Deman, %1$s — %2$s"
 #: src/gui/gcal-event-popover.c:280
 #, c-format
 msgid "Yesterday, %1$s – %2$s"
-msgstr "Deman, %1$s – %2$s"
+msgstr "Ièr, %1$s – %2$s"
 
 #.
 #. * Translators: %1$s is a month name (e.g. November), %2$d is the day
@@ -1278,7 +1283,7 @@ msgstr "fins al %1$s %2$s"
 #: src/gui/gcal-quick-add-popover.c:285
 #, c-format
 msgid "New Event %1$s %2$s"
-msgstr "Novèl eveniment de %1$s a %2$s"
+msgstr "Novèl eveniment de %1$s %2$s"
 
 #: src/gui/gcal-quick-add-popover.c:302
 #, c-format
@@ -1408,7 +1413,7 @@ msgstr "Cap de resultat pas trobat"
 msgid "One result found"
 msgid_plural "%u results found"
 msgstr[0] "Un resultat trobat"
-msgstr[1] "%u resultat trobat"
+msgstr[1] "%u resultats trobats"
 
 #: src/gui/gcal-sync-indicator.blp:19
 msgctxt "tooltip"
@@ -1483,7 +1488,7 @@ msgstr "_Paramètres de data e d’ora…"
 
 #: src/gui/gcal-window.blp:386
 msgid "_Online Accounts…"
-msgstr "_Compte en linha…"
+msgstr "_Comptes en linha…"
 
 #: src/gui/gcal-window.blp:401
 msgid "_Keyboard Shortcuts"
@@ -1707,7 +1712,7 @@ msgstr "Eveniment novèl…"
 msgid "Other event"
 msgid_plural "Other %d events"
 msgstr[0] "Autre eveniment"
-msgstr[1] "%d autres eveniment"
+msgstr[1] "%d autres eveniments"
 
 #: src/gui/views/gcal-week-view.c:235
 msgid "Hide Additional Events"
@@ -1798,9 +1803,6 @@ msgstr "Google Maps"
 #: src/utils/gcal-utils.c:1426
 msgid "Bing Maps"
 msgstr "Bing Maps"
-
-#~ msgid "Notes"
-#~ msgstr "Nòtas"
 
 #~ msgid "On-going"
 #~ msgstr "En cors"
