@@ -3,729 +3,1248 @@
 # This file is distributed under the same license as the gnome-calendar package.
 #
 # Jordi Mas i Hernandez <jmas@softcatala.org>, 2013-2017
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 #
 # N.T.
-#       Event -> cita
+# Event -> cita
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-calendar master\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
-"calendar&keywords=I18N+L10N&component=General\n"
-"POT-Creation-Date: 2017-09-28 11:44+0000\n"
-"PO-Revision-Date: 2017-08-25 11:52+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
+"POT-Creation-Date: 2026-09-13 20:37+0000\n"
+"PO-Revision-Date: 2026-11-30 10:06+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Softcatalà\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 2.0.1\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Minairó 1.16.0\n"
 
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:7
-#: data/org.gnome.Calendar.desktop.in:3 data/ui/quick-add-popover.ui:187
-#: data/ui/window.ui:184 src/gcal-application.c:466
+#: data/org.gnome.Calendar.desktop.in.in:2
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:13
+#: src/gui/common/gcal-calendar-combo-row.blp:5 src/gui/gcal-window.blp:5
+#: src/gui/gcal-window.c:414 src/main.c:35
 msgid "Calendar"
 msgstr "Calendari"
 
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:8
-msgid "Calendar for GNOME"
-msgstr "Calendari per al GNOME"
-
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:11
-msgid ""
-"GNOME Calendar is a simple and beautiful calendar application designed to "
-"perfectly fit the GNOME desktop. By reusing the components which the GNOME "
-"desktop is build on, Calendar nicely integrates with the GNOME ecosystem."
-msgstr ""
-"El Calendari del GNOME és una aplicació de calendari simple i bonica "
-"dissenyada per encaixar perfectament amb l'escriptori GNOME. Gràcies a la "
-"reutilització de components amb què es construeix l'escriptori GNOME, el "
-"calendari s'integra bé amb l'ecosistema GNOME."
-
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:16
-msgid ""
-"We aim to find the perfect balance between nicely crafted features and user-"
-"centred usability. No excess, no lacks. You’ll feel comfortable using "
-"Calendar, like you’ve been using it for ages!"
-msgstr ""
-"El nostre objectiu és trobar l'equilibri perfecte entre característiques ben "
-"elaborades i usabilitat centrada en l'usuari. Sense excessos ni mancances. "
-"Vos trobareu a gust usant el Calendari, com si l'haguéreu utilitzat sempre!"
-
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:27
-msgid "Week view"
-msgstr "Vista setmanal"
-
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:31
-msgid "Search for events"
-msgstr "Cerqueu cites"
-
-#: data/appdata/org.gnome.Calendar.appdata.xml.in:35
-msgid "Calendar management"
-msgstr "Gestió del calendari"
-
-#: data/org.gnome.Calendar.desktop.in:4
+#: data/org.gnome.Calendar.desktop.in.in:3
 msgid "Access and manage your calendars"
 msgstr "Accedeix i gestiona els calendaris"
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Calendar.desktop.in:7
-msgid "org.gnome.Calendar"
-msgstr "org.gnome.Calendar"
-
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Calendar.desktop.in:13
+#: data/org.gnome.Calendar.desktop.in.in:12
 msgid "Calendar;Event;Reminder;"
 msgstr "Calendari;Cita;Recordatori;"
 
-#: data/org.gnome.calendar.gschema.xml:6
+#: data/org.gnome.calendar.gschema.xml.in:6
 msgid "Window maximized"
 msgstr "Finestra maximitzada"
 
-#: data/org.gnome.calendar.gschema.xml:7
+#: data/org.gnome.calendar.gschema.xml.in:7
 msgid "Window maximized state"
 msgstr "Estat de la finestra maximitzada"
 
-#: data/org.gnome.calendar.gschema.xml:11
+#: data/org.gnome.calendar.gschema.xml.in:11
 msgid "Window size"
 msgstr "Mida de la finestra"
 
-#: data/org.gnome.calendar.gschema.xml:12
+#: data/org.gnome.calendar.gschema.xml.in:12
 msgid "Window size (width and height)."
 msgstr "Mida de la finestra (amplària i alçària)."
 
-#: data/org.gnome.calendar.gschema.xml:16
-msgid "Window position"
-msgstr "Posició de la finestra"
-
-#: data/org.gnome.calendar.gschema.xml:17
-msgid "Window position (x and y)."
-msgstr "Posició de la finestra (x i y)."
-
-#: data/org.gnome.calendar.gschema.xml:21
+#: data/org.gnome.calendar.gschema.xml.in:16
 msgid "Type of the active view"
 msgstr "Tipus de la vista activa"
 
-#: data/org.gnome.calendar.gschema.xml:22
+#: data/org.gnome.calendar.gschema.xml.in:17
 msgid "Type of the active window view, default value is: monthly view"
 msgstr ""
 "Tipus de vista de la finestra activa. El valor per defecte és per mesos."
 
-#: data/ui/alarm-row.ui:34
-msgid "Toggles the sound of the alarm"
-msgstr "Commuta el so de l'alarma"
+#: data/org.gnome.calendar.gschema.xml.in:21
+msgid "Weather Service Configuration"
+msgstr "Configuració del servei meteorològic"
 
-#: data/ui/alarm-row.ui:54
-msgid "Remove the alarm"
-msgstr "Suprimeix l'alarma"
+#: data/org.gnome.calendar.gschema.xml.in:22
+msgid ""
+"Whether weather reports are shown, automatic locations are used and a "
+"location-name"
+msgstr ""
+"Si es mostren els informes meteorològics, s'utilitza la ubicació automàtica "
+"i el nom de la ubicació"
 
-#: data/ui/edit-dialog.ui:16 data/ui/source-dialog.ui:762
-#: data/ui/source-dialog.ui:869 src/gcal-source-dialog.c:1111
-msgid "Cancel"
-msgstr "Cancel·la"
+#: data/org.gnome.calendar.gschema.xml.in:26
+msgid "Zoom level of the week grid"
+msgstr "Nivell de zoom de la graella setmanal"
 
-#: data/ui/edit-dialog.ui:36
-msgid "Click to select the calendar"
-msgstr "Feu clic per seleccionar el calendari"
+#: data/org.gnome.calendar.gschema.xml.in:27
+msgid "The current zoom level of the week grid"
+msgstr "El nivell de zoom actual de la graella setmanal"
 
-#: data/ui/edit-dialog.ui:108 src/gcal-edit-dialog.c:275
-msgid "Done"
-msgstr "Fet"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:10
+msgid "The GNOME Project"
+msgstr "El projecte GNOME"
 
-#: data/ui/edit-dialog.ui:146
-msgid "Title"
-msgstr "Títol"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:14
+msgid "Manage your schedule"
+msgstr "Gestiona la planificació"
 
-#: data/ui/edit-dialog.ui:164
-msgid "Date"
-msgstr "Data"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:17
+msgid ""
+"GNOME Calendar is an elegant tool to help you plan and stay on top of your "
+"schedule for upcoming days and weeks, whether your months are filled with "
+"meetings and appointments, public events, travel logistics, or other "
+"commitments in your life."
+msgstr ""
+"El Calendari del GNOME és una eina elegant per a ajudar-vos a planificar i "
+"estar al dia dels propers dies i setmanes, encara que aneu plens de reunions "
+"i cites, esdeveniments públics, logística de viatges o altres compromisos "
+"vitals."
 
-#: data/ui/edit-dialog.ui:180
-msgid "Repeat"
-msgstr "Repeteix"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:22
+msgid ""
+"Easily create and manage unlimited calendars and events with GNOME "
+"Calendar's infinite scrolling month view, week timetable, and scheduling "
+"list view."
+msgstr ""
+"Crea i gestiona fàcilment calendaris i esdeveniments il·limitats usant el "
+"Calendari del GNOME amb la vista mensual de desplaçament infinit, l'horari "
+"setmanal i la vista de llista de planificació."
 
-#: data/ui/edit-dialog.ui:198
-msgid "Reminders"
-msgstr "Recordatoris"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:26
+msgid ""
+"Integrating the latest GNOME technologies and design best practices, GNOME "
+"Calendar builds on top of the mature Evolution data server to manage large "
+"quantities of events and to provide integration with other applications. You "
+"can add calendars from various online calendaring services (like NextCloud, "
+"Google Calendar, and CalDAV / WebDAV servers), enabling you to synchronize "
+"your events across multiple devices and platforms. GNOME Calendar also "
+"supports local and offline calendaring, so you can use it anywhere and "
+"anytime while travelling (or after civilization's collapse.)"
+msgstr ""
+"Integrant les últimes tecnologies del GNOME i les millors pràctiques de "
+"disseny, el Calendari del GNOME es basa en el madur servidor de dades de "
+"l'Evolution per a gestionar grans quantitats d'esdeveniments i per a "
+"proporcionar integració amb altres aplicacions. Es poden afegir calendaris "
+"de diversos serveis de calendari en línia (com ara NextCloud, Google "
+"Calendar i servidors CalDAV /WebDAV), que permeten sincronitzar els "
+"esdeveniments a través de múltiples dispositius i plataformes. El Calendari "
+"del GNOME també admet calendaris locals i fora de línia, de manera que es "
+"pot utilitzar en qualsevol lloc i en qualsevol moment mentre viatgeu (o "
+"després del col·lapse de la civilització)."
 
-#: data/ui/edit-dialog.ui:216
-msgid "Notes"
-msgstr "Anotacions"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:39
+msgid "calendars"
+msgstr "calendaris"
 
-#: data/ui/edit-dialog.ui:232 data/ui/source-dialog.ui:563
-msgid "Location"
-msgstr "Ubicació"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:40
+msgid "calendaring"
+msgstr "calendari"
 
-#: data/ui/edit-dialog.ui:299
-msgid "Time"
-msgstr "Hora"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:41
+msgid "events"
+msgstr "esdeveniments"
 
-#: data/ui/edit-dialog.ui:352
-msgid "All Day"
-msgstr "Tot el dia"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:42
+msgid "meetings"
+msgstr "reunions"
 
-#: data/ui/edit-dialog.ui:397
-msgid "Add reminder…"
-msgstr "Afig un recordatori..."
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:43
+msgid "appointments"
+msgstr "cites"
 
-#: data/ui/edit-dialog.ui:428
-msgid "No Repeat"
-msgstr "No repetisques"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:44
+msgid "scheduling"
+msgstr "planificació"
 
-#: data/ui/edit-dialog.ui:429
-msgid "Daily"
-msgstr "Diàriament"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:45
+msgid "planning"
+msgstr "planificació"
 
-#: data/ui/edit-dialog.ui:430
-msgid "Monday – Friday"
-msgstr "Dilluns – Divendres"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:46
+msgid "agenda"
+msgstr "agenda"
 
-#: data/ui/edit-dialog.ui:431
-msgid "Weekly"
-msgstr "Setmanalment"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:47
+msgid "reminders"
+msgstr "recordatoris"
 
-#: data/ui/edit-dialog.ui:432
-msgid "Monthly"
-msgstr "Mensualment"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:48
+msgid "alarms"
+msgstr "alarmes"
 
-#: data/ui/edit-dialog.ui:433
-msgid "Yearly"
-msgstr "Anualment"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:49
+msgid "weather"
+msgstr "temps"
 
-#: data/ui/edit-dialog.ui:461
-msgid "Forever"
-msgstr "Per sempre"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:50
+msgid "forecasting"
+msgstr "previsió"
 
-#: data/ui/edit-dialog.ui:462
-msgid "No. of occurrences"
-msgstr "Nombre d'aparicions"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:57
+msgid "Google Calendar"
+msgstr "Google Calendar"
 
-#: data/ui/edit-dialog.ui:463
-msgid "Until Date"
-msgstr "Fins a una dara"
-
-#: data/ui/edit-dialog.ui:557
-msgid "Delete Event"
-msgstr "Suprimeix la cita"
-
-#: data/ui/edit-dialog.ui:596
-msgid "5 minutes"
-msgstr "5 minuts"
-
-#: data/ui/edit-dialog.ui:605
-msgid "10 minutes"
-msgstr "10 minuts"
-
-#: data/ui/edit-dialog.ui:614
-msgid "30 minutes"
-msgstr "30 minuts"
-
-#: data/ui/edit-dialog.ui:623
-msgid "1 hour"
-msgstr "1 hora"
-
-#: data/ui/edit-dialog.ui:631
-msgid "1 day"
-msgstr "1 dia"
-
-#: data/ui/edit-dialog.ui:640
-msgid "2 days"
-msgstr "2 dies"
-
-#: data/ui/edit-dialog.ui:649
-msgid "3 days"
-msgstr "3 dies"
-
-#: data/ui/edit-dialog.ui:658
-msgid "1 week"
-msgstr "1 setmana"
-
-#: data/ui/help-overlay.ui:13
-msgctxt "shortcut window"
-msgid "General"
-msgstr "General"
-
-#: data/ui/help-overlay.ui:17
-msgctxt "shortcut window"
-msgid "New event"
-msgstr "Cita nova"
-
-#: data/ui/help-overlay.ui:24
-msgctxt "shortcut window"
-msgid "Close window"
-msgstr "Tanca la finestra"
-
-#: data/ui/help-overlay.ui:31
-msgctxt "shortcut window"
-msgid "Search"
-msgstr "Busca"
-
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Show help"
-msgstr "Mostra l'ajuda"
-
-#: data/ui/help-overlay.ui:45
-msgctxt "shortcut window"
-msgid "Shortcuts"
-msgstr "Dreceres"
-
-#: data/ui/help-overlay.ui:54
-msgctxt "shortcut window"
-msgid "Navigation"
-msgstr "Navegació"
-
-#: data/ui/help-overlay.ui:58
-msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Vés arrere"
-
-#: data/ui/help-overlay.ui:65
-msgctxt "shortcut window"
-msgid "Go forward"
-msgstr "Vés avant"
-
-#: data/ui/help-overlay.ui:72
-msgctxt "shortcut window"
-msgid "Show today"
-msgstr "Mostra hui"
-
-#: data/ui/help-overlay.ui:79
-msgctxt "shortcut window"
-msgid "Next view"
-msgstr "Vista següent"
-
-#: data/ui/help-overlay.ui:86
-msgctxt "shortcut window"
-msgid "Previous view"
-msgstr "Vista anterior"
-
-#: data/ui/help-overlay.ui:95
-msgctxt "shortcut window"
-msgid "View"
-msgstr "Vista"
-
-#: data/ui/help-overlay.ui:99
-msgctxt "shortcut window"
-msgid "Week view"
-msgstr "Vista setmanal"
-
-#: data/ui/help-overlay.ui:106
-msgctxt "shortcut window"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:63
 msgid "Month view"
 msgstr "Vista mensual"
 
-#: data/ui/help-overlay.ui:113
-msgctxt "shortcut window"
-msgid "Year view"
-msgstr "Vista anual"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:67
+msgid "Week view"
+msgstr "Vista setmanal"
 
-#: data/ui/menus.ui:6 data/ui/menus.ui:36
-msgid "Add Eve_nt…"
-msgstr "A_fig cita..."
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:71
+msgid "Agenda view"
+msgstr "Vista d'agenda"
 
-#: data/ui/menus.ui:13
-msgid "_Calendars"
-msgstr "_Calendaris"
+#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:75
+msgid "Event editor"
+msgstr "Editor de cites"
 
-#: data/ui/menus.ui:19
-msgid "_Keyboard Shortcuts"
-msgstr "_Dreceres de teclat"
+#. Translators: %1$s is the start date and %2$s is the end date.
+#. Translators: %1$s is the start date, and %2$s. For example: June 21 – November 29, 2022
+#: src/core/gcal-event.c:1937 src/gui/gcal-event-popover.c:422
+#, c-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
 
-#: data/ui/menus.ui:23
-msgid "_About"
-msgstr "_Quant a"
+#.
+#. * Translators: %1$s is the start date, %2$s is the start time,
+#. * %3$s is the end date, and %4$s is the end time.
+#.
+#: src/core/gcal-event.c:1945
+#, c-format
+msgid "%1$s %2$s – %3$s %4$s"
+msgstr "%1$s %2$s – %3$s %4$s"
 
-#: data/ui/menus.ui:27
-msgid "_Quit"
-msgstr "I_x"
+#. Translators: %1$s is a date, %2$s is the start hour, and %3$s is the end hour
+#: src/core/gcal-event.c:1961
+#, c-format
+msgid "%1$s, %2$s – %3$s"
+msgstr "%1$s, %2$s – %3$s"
 
-#: data/ui/menus.ui:40
-msgid "_Synchronize"
-msgstr "_Sincronitza"
+#: src/gui/calendar-management/calendar-row.blp:20
+msgid "Read-Only Calendar"
+msgstr "Calendari només de lectura"
 
-#: data/ui/menus.ui:49
-msgid "From Web…"
-msgstr "Des de la xarxa..."
-
-#: data/ui/menus.ui:53
-msgid "New Local Calendar…"
-msgstr "Calendari local nou..."
-
-#: data/ui/menus.ui:57
-msgid "From File…"
-msgstr "Des d'un fitxer..."
-
-#: data/ui/quick-add-popover.ui:117
-msgid "Edit Details…"
-msgstr "Edita els detalls…"
-
-#: data/ui/quick-add-popover.ui:130 data/ui/source-dialog.ui:389
-#: data/ui/source-dialog.ui:773
-msgid "Add"
-msgstr "Afig"
-
-#: data/ui/search-view.ui:76
-msgid "No results found"
-msgstr "No s'han trobat resultats"
-
-#: data/ui/search-view.ui:92
-msgid "Try a different search"
-msgstr "Proveu una busca diferent"
-
-#: data/ui/source-dialog.ui:53 src/gcal-window.c:1123 src/gcal-window.c:1127
-msgid "Undo"
-msgstr "Desfés"
-
-#: data/ui/source-dialog.ui:135
-msgid "Online Accounts"
-msgstr "Comptes en línia"
-
-#: data/ui/source-dialog.ui:151
-msgid "Open online account settings"
-msgstr "Obri els paràmetres dels comptes en línia"
-
-#: data/ui/source-dialog.ui:198
-msgid "Google"
-msgstr "Google"
-
-#: data/ui/source-dialog.ui:209 data/ui/source-dialog.ui:260
-#: data/ui/source-dialog.ui:311
-msgid "Click to set up"
-msgstr "Cliqueu per configurar"
-
-#: data/ui/source-dialog.ui:249
-msgid "Nextcloud"
-msgstr "Nextcloud"
-
-#: data/ui/source-dialog.ui:300
-msgid "Microsoft Exchange"
-msgstr "Microsoft Exchange"
-
-#: data/ui/source-dialog.ui:346 data/ui/source-dialog.ui:682
-msgid "Calendars"
-msgstr "Calendaris"
-
-#: data/ui/source-dialog.ui:421
-msgid "Overview"
-msgstr "Resum"
-
-#: data/ui/source-dialog.ui:441
-msgid "Add new events to this calendar by default"
-msgstr "Afig cites noves a este calendari per defecte"
-
-#: data/ui/source-dialog.ui:454
-msgid "Remove Calendar"
-msgstr "Suprimeix el calendari"
-
-#: data/ui/source-dialog.ui:483
-msgid "Display calendar"
+#: src/gui/calendar-management/calendar-row.blp:29
+msgid "Display Calendar"
 msgstr "Mostra el calendari"
 
-#: data/ui/source-dialog.ui:521
-msgid "Calendar name"
-msgstr "Nom del calendari"
-
-#: data/ui/source-dialog.ui:535
-msgid "Color"
-msgstr "Color"
-
-#: data/ui/source-dialog.ui:549
-msgid "Account"
-msgstr "Compte"
-
-#: data/ui/source-dialog.ui:587
-msgid "Settings"
-msgstr "Paràmetres"
-
-#: data/ui/source-dialog.ui:618
-msgid "Edit Calendar"
+#: src/gui/calendar-management/calendar-row.blp:39
+msgid "Edit calendar"
 msgstr "Edita el calendari"
 
-#: data/ui/source-dialog.ui:631
-msgid ""
-"Enter the address of the calendar that you want to add. If the calendar "
-"belongs to one of your online accounts, you can add it through the <a href="
-"\"GOA\">online account settings</a>."
-msgstr ""
-"Introduïu l'adreça del calendari que vulgueu afegir. Si el calendari pertany "
-"a un dels vostres comptes en línia, el podeu afegir a través dels <a href="
-"\"GOA\">paràmetres dels comptes en línia</a>."
-
-#: data/ui/source-dialog.ui:646
-msgid "Calendar Address"
-msgstr "Adreça del calendari"
-
-#: data/ui/source-dialog.ui:729 src/gcal-source-dialog.c:2234
-#: src/gcal-source-dialog.c:2240
-msgid "Add Calendar"
-msgstr "Afig un calendari"
-
-#: data/ui/source-dialog.ui:745 data/ui/window.ui:334
-#: src/gcal-source-dialog.c:853 src/gcal-source-dialog.c:2263
+#: src/gui/calendar-management/gcal-calendar-management-dialog.blp:5
 msgid "Calendar Settings"
 msgstr "Paràmetres del calendari"
 
-#: data/ui/source-dialog.ui:806
+#: src/gui/calendar-management/gcal-calendars-page.blp:5
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:90
+msgid "Calendars"
+msgstr "Calendaris"
+
+#: src/gui/calendar-management/gcal-calendars-page.blp:37
+msgid "_Add Calendar"
+msgstr "_Afig un calendari"
+
+#. Create the new toast
+#. TRANSLATORS: %s is a calendar name.
+#: src/gui/calendar-management/gcal-calendars-page.c:349
+#, c-format
+msgid "Calendar “%s” removed"
+msgstr "S'ha suprimit el calendari «%s»"
+
+#: src/gui/calendar-management/gcal-calendars-page.c:354
+#: src/gui/gcal-window.c:1020
+msgid "_Undo"
+msgstr "_Desfés"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:5
+msgid "Edit Calendar"
+msgstr "Edita el calendari"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:19
+msgid "Account"
+msgstr "Compte"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:27
+msgid "Open in Settings"
+msgstr "Obri al Paràmetres"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:43
+#: src/gui/calendar-management/gcal-edit-calendar-page.c:191
+#: src/gui/event-editor/gcal-summary-section.blp:12
+#: src/gui/gcal-event-popover.blp:152
+#: src/gui/importer/gcal-import-file-row.c:176
+msgid "Location"
+msgstr "Ubicació"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:54
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:20
+msgid "Calendar Name"
+msgstr "Nom del calendari"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:58
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:25
+msgid "Color"
+msgstr "Color"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:74
+msgid "_Display Calendar"
+msgstr "_Mostra el calendari"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:82
+msgid "_Export Calendar"
+msgstr "_Exporta el Calendari"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:89
+msgid "_Remove Calendar"
+msgstr "_Suprimeix el calendari"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.c:174
+msgid "Calendar URL"
+msgstr "URL de calendari"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.c:192
+msgid "On This Computer"
+msgstr "En aquest ordinador"
+
+#: src/gui/calendar-management/gcal-edit-calendar-page.c:338
+msgid "Export Calendar"
+msgstr "Exporta el calendari"
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:5
+msgid "New Calendar"
+msgstr "Calendari nou"
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:17
+msgid "Create a Local Calendar"
+msgstr "Crea un calendari local"
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:42
+msgid "Connect to an Online Calendar"
+msgstr "Connecta a un calendari en línia"
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:50
+msgid ""
+"HTTPS, CalDAV, or Webcal URLs are supported. Online calendars that can only "
+"be updated by the provider will be added as read-only."
+msgstr ""
+"S'admeten els URL de tipus HTTPS, CalDAV o Webcal. Els calendaris en línia "
+"que només poden ser actualitzats pel proveïdor s'afegiran com a només de "
+"lectura."
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:111
+msgid ""
+"If the calendar belongs to one of your online accounts, you can add it "
+"through the <a href=\"GOA\">online account settings</a>."
+msgstr ""
+"Si el calendari pertany a un dels vostres comptes en línia, el podeu afegir "
+"a través dels <a href=\"GOA\">paràmetres dels comptes en línia</a>."
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:130
+#: src/gui/calendar-management/gcal-new-calendar-page.c:116
+msgctxt "button"
+msgid "Add Calendar"
+msgstr "Afig un calendari"
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:145
+msgid "Credentials"
+msgstr "Credencials"
+
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:151
 msgid "User"
 msgstr "Usuari"
 
-#: data/ui/source-dialog.ui:820
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:155
 msgid "Password"
 msgstr "Contrasenya"
 
-#: data/ui/source-dialog.ui:866
-#, fuzzy
-#| msgid "Manage your calendars"
-msgid "Enter your credentials"
-msgstr "Gestiona els calendaris"
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:165
+#: src/gui/event-editor/gcal-event-editor-dialog.blp:18
+#: src/gui/importer/gcal-import-dialog.blp:18 src/utils/gcal-utils.c:1295
+msgid "_Cancel"
+msgstr "_Cancel·la"
 
-#: data/ui/source-dialog.ui:878
-msgid "Connect"
-msgstr "Connecta"
+#: src/gui/calendar-management/gcal-new-calendar-page.blp:166
+msgid "_Connect"
+msgstr "_Connecta"
 
-#: data/ui/time-selector.ui:9 src/views/gcal-week-grid.c:764
-#: src/views/gcal-week-view.c:291
-msgid "00:00"
-msgstr "00.00"
+#: src/gui/calendar-management/gcal-new-calendar-page.c:109
+#, c-format
+msgid "Add Calendar"
+msgid_plural "Add %1$u Calendars"
+msgstr[0] "Afig el calendari"
+msgstr[1] "Afig els %1$u calendaris"
 
-#: data/ui/time-selector.ui:65
-msgid ":"
-msgstr "."
+#: src/gui/calendar-management/gcal-new-calendar-page.c:324
+msgid "The URL you have entered appears to be invalid."
+msgstr "L'URL que heu introduït no sembla vàlid."
 
-#: data/ui/time-selector.ui:78 src/views/gcal-week-view.c:446
-msgid "AM"
-msgstr "A. M."
+#: src/gui/calendar-management/gcal-new-calendar-page.c:379
+msgid "A valid user and password are required to connect to this calendar."
+msgstr ""
+"Es requereix un nom d'usuari vàlid i contrasenya vàlids per a connectar-se a "
+"aquest calendari."
 
-#: data/ui/time-selector.ui:79 src/views/gcal-week-view.c:446
-msgid "PM"
-msgstr "P. M."
+#: src/gui/common/gcal-calendar-row.c:72
+msgid "This calendar is hidden"
+msgstr "Aquest calendari està ocult"
 
-#: data/ui/window.ui:64
-msgid "Week"
-msgstr "Setmana"
-
-#: data/ui/window.ui:79
+#: src/gui/common/gcal-date-chooser.blp:15
+#: src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:408
 msgid "Month"
 msgstr "Mes"
 
-#: data/ui/window.ui:93
+#: src/gui/common/gcal-date-chooser.blp:16
+#: src/gui/common/gcal-date-chooser.blp:56 src/gui/gcal-window.c:253
+msgid "Previous Month"
+msgstr "Mes anterior"
+
+#: src/gui/common/gcal-date-chooser.blp:17
+#: src/gui/common/gcal-date-chooser.blp:57 src/gui/gcal-window.c:284
+msgid "Next Month"
+msgstr "Mes següent"
+
+#: src/gui/common/gcal-date-chooser.blp:34
 msgid "Year"
 msgstr "Any"
 
-#: data/ui/window.ui:187 data/ui/year-view.ui:84 src/views/gcal-year-view.c:276
-#: src/views/gcal-year-view.c:510
-msgid "Today"
-msgstr "Hui"
+#: src/gui/common/gcal-date-chooser.blp:35
+msgid "Previous Year"
+msgstr "Any anterior"
 
-#: data/ui/window.ui:261
-msgid "Manage your calendars"
-msgstr "Gestiona els calendaris"
+#: src/gui/common/gcal-date-chooser.blp:36
+msgid "Next Year"
+msgstr "Any següent"
 
-#: data/ui/window.ui:278
-msgctxt "tooltip"
-msgid "Search for events"
-msgstr "Cerqueu cites"
+#. Translators: Calendar grid abbreviation for Sunday.
+#. *
+#. * NOTE: These grid abbreviations are always shown together
+#. * and in order, e.g. "S M T W T F S".
+#. *
+#. * Please make sure these abbreviations match GNOME Shell's
+#. * abbreviations for your language.
+#.
+#: src/gui/common/gcal-date-chooser.c:333
+msgctxt "grid sunday"
+msgid "S"
+msgstr "Dg"
 
-#: data/ui/year-view.ui:95
-msgid "No events"
-msgstr "Sense cites"
+#. Translators: Calendar grid abbreviation for Monday
+#: src/gui/common/gcal-date-chooser.c:338
+msgctxt "grid monday"
+msgid "M"
+msgstr "Dl"
 
-#: data/ui/year-view.ui:117 src/views/gcal-month-view.c:2729
-msgid "Add Event…"
-msgstr "Afig una cita..."
+#. Translators: Calendar grid abbreviation for Tuesday
+#: src/gui/common/gcal-date-chooser.c:343
+msgctxt "grid tuesday"
+msgid "T"
+msgstr "Dt"
 
-#: src/gcal-application.c:85
+#. Translators: Calendar grid abbreviation for Wednesday
+#: src/gui/common/gcal-date-chooser.c:348
+msgctxt "grid wednesday"
+msgid "W"
+msgstr "Dc"
+
+#. Translators: Calendar grid abbreviation for Thursday
+#: src/gui/common/gcal-date-chooser.c:353
+msgctxt "grid thursday"
+msgid "T"
+msgstr "Dj"
+
+#. Translators: Calendar grid abbreviation for Friday
+#: src/gui/common/gcal-date-chooser.c:358
+msgctxt "grid friday"
+msgid "F"
+msgstr "Dv"
+
+#. Translators: Calendar grid abbreviation for Saturday
+#: src/gui/common/gcal-date-chooser.c:363
+msgctxt "grid saturday"
+msgid "S"
+msgstr "Ds"
+
+#: src/gui/event-editor/gcal-alarm-row.blp:8
+msgid "Remove Alarm"
+msgstr "Suprimeix l'alarma"
+
+#: src/gui/event-editor/gcal-alarm-row.c:84
+#, c-format
+msgid "%1$u day, %2$u hour, and %3$u minute before"
+msgid_plural "%1$u day, %2$u hour, and %3$u minutes before"
+msgstr[0] "%1$u dia, %2$u hora, i %3$u minut abans"
+msgstr[1] "%1$u dia, %2$u hora, i %3$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:88
+#, c-format
+msgid "%1$u day, %2$u hours, and %3$u minute before"
+msgid_plural "%1$u day, %2$u hours, and %3$u minutes before"
+msgstr[0] "%1$u dia, %2$u hores, i %3$u minut abans"
+msgstr[1] "%1$u dia, %2$u hores, i %3$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:94
+#, c-format
+msgid "%1$u days, %2$u hour, and %3$u minute before"
+msgid_plural "%1$u days, %2$u hour, and %3$u minutes before"
+msgstr[0] "%1$u dies, %2$u hora, i %3$u minut abans"
+msgstr[1] "%1$u dies, %2$u hora, i %3$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:98
+#, c-format
+msgid "%1$u days, %2$u hours, and %3$u minute before"
+msgid_plural "%1$u days, %2$u hours, and %3$u minutes before"
+msgstr[0] "%1$u dies, %2$u hores, i %3$u minut abans"
+msgstr[1] "%1$u dies, %2$u hores, i %3$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:113
+#, c-format
+msgid "%1$u day and %2$u hour before"
+msgid_plural "%1$u day and %2$u hours before"
+msgstr[0] "%1$u dia i %2$u hora abans"
+msgstr[1] "%1$u dia i %2$u hores abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:117
+#, c-format
+msgid "%1$u days and %2$u hour before"
+msgid_plural "%1$u days and %2$u hours before"
+msgstr[0] "%1$u dies i %2$u hora abans"
+msgstr[1] "%1$u dies i %2$u hores abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:133
+#, c-format
+msgid "%1$u day and %2$u minute before"
+msgid_plural "%1$u day and %2$u minutes before"
+msgstr[0] "%1$u dia i %2$u minut abans"
+msgstr[1] "%1$u dia i %2$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:137
+#, c-format
+msgid "%1$u days and %2$u minute before"
+msgid_plural "%1$u days and %2$u minutes before"
+msgstr[0] "%1$u dies i %2$u minut abans"
+msgstr[1] "%1$u dies i %2$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:147
+#, c-format
+msgid "%1$u day before"
+msgid_plural "%1$u days before"
+msgstr[0] "%1$u dia abans"
+msgstr[1] "%1$u dies abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:165
+#, c-format
+msgid "%1$u hour and %2$u minute before"
+msgid_plural "%1$u hour and %2$u minutes before"
+msgstr[0] "%1$u hora i %2$u minut abans"
+msgstr[1] "%1$u hora i %2$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:169
+#, c-format
+msgid "%1$u hours and %2$u minute before"
+msgid_plural "%1$u hours and %2$u minutes before"
+msgstr[0] "%1$u hores i %2$u minut abans"
+msgstr[1] "%1$u hores i %2$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:179
+#, c-format
+msgid "%1$u hour before"
+msgid_plural "%1$u hours before"
+msgstr[0] "%1$u hora abans"
+msgstr[1] "%1$u hores abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:191
+#, c-format
+msgid "%1$u minute before"
+msgid_plural "%1$u minutes before"
+msgstr[0] "%1$u minut abans"
+msgstr[1] "%1$u minuts abans"
+
+#: src/gui/event-editor/gcal-alarm-row.c:198
+msgid "Event start time"
+msgstr "Hora d'inici de la cita"
+
+#: src/gui/event-editor/gcal-attendee-row.blp:25
+#: src/gui/event-editor/gcal-organizer-row.blp:25
+msgid "Copy email"
+msgstr "Copia el correu electrònic"
+
+#: src/gui/event-editor/gcal-attendee-row.c:108
+msgid "Delegated to: "
+msgstr "Delegat a: "
+
+#: src/gui/event-editor/gcal-attendee-row.c:124
+msgid "optional"
+msgstr "opcional"
+
+#: src/gui/event-editor/gcal-attendee-details-page.blp:5
+#: src/gui/event-editor/gcal-attendees-section.blp:9
+msgid "Participants"
+msgstr "Participants"
+
+#: src/gui/event-editor/gcal-attendee-details-page.blp:16
+msgid "Accepted"
+msgstr "Acceptat"
+
+#: src/gui/event-editor/gcal-attendee-details-page.blp:21
+msgid "Tentative"
+msgstr "Tentatiu"
+
+#: src/gui/event-editor/gcal-attendee-details-page.blp:26
+msgid "Declined"
+msgstr "Declinat"
+
+#: src/gui/event-editor/gcal-attendee-details-page.blp:31
+msgid "Delegated"
+msgstr "Delegat"
+
+#: src/gui/event-editor/gcal-attendee-details-page.blp:36
+msgid "Not responded"
+msgstr "Sense resposta"
+
+#: src/gui/event-editor/gcal-attendee-summary-row.c:112
+#, c-format
+msgid "%1$u accepted"
+msgid_plural "%1$u accepted"
+msgstr[0] "%1$u ha acceptat"
+msgstr[1] "%1$u han acceptat"
+
+#: src/gui/event-editor/gcal-attendee-summary-row.c:113
+#, c-format
+msgid "%1$u maybe"
+msgid_plural "%1$u maybe"
+msgstr[0] "%1$u potser"
+msgstr[1] "%1$u potser"
+
+#: src/gui/event-editor/gcal-attendee-summary-row.c:114
+#, c-format
+msgid "%1$u declined"
+msgid_plural "%1$u declined"
+msgstr[0] "%1$u ha declinat"
+msgstr[1] "%1$u han declinat"
+
+#: src/gui/event-editor/gcal-attendee-summary-row.c:115
+#, c-format
+msgid "%1$u delegated"
+msgid_plural "%1$u delegated"
+msgstr[0] "%1$u ha delegat"
+msgstr[1] "%1$u han delegat"
+
+#: src/gui/event-editor/gcal-attendee-summary-row.c:116
+#, c-format
+msgid "%1$u not responded"
+msgid_plural "%1$u not responded"
+msgstr[0] "%1$u no ha respost"
+msgstr[1] "%1$u no han respost"
+
+#: src/gui/event-editor/gcal-attendees-section.blp:15
+msgid "Resources"
+msgstr "Recursos"
+
+#: src/gui/event-editor/gcal-date-chooser-row.blp:12
+msgid "Edit Date"
+msgstr "Edita la data"
+
+#: src/gui/event-editor/gcal-date-chooser-row.blp:33
+msgid "Edit date"
+msgstr "Edita la data"
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:6
+msgid "Date"
+msgstr "Data"
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:12
+msgid "Time"
+msgstr "Hora"
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:22
+msgid "Edit Time"
+msgstr "Edita l'hora"
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:55
+msgid ":"
+msgstr "."
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:73
+#: src/gui/event-editor/gcal-date-time-chooser.c:208
+#: src/gui/event-editor/gcal-date-time-chooser.c:273
+#: src/gui/views/gcal-week-hour-bar.c:57
+msgid "AM"
+msgstr "A. M."
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:78
+#: src/gui/event-editor/gcal-date-time-chooser.c:208
+#: src/gui/views/gcal-week-hour-bar.c:57
+msgid "PM"
+msgstr "P. M."
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:88
+#: src/gui/event-editor/gcal-date-time-chooser.blp:97
+msgid "Change Timezone"
+msgstr "Canvia el fus horari"
+
+#: src/gui/event-editor/gcal-date-time-chooser.blp:106
+msgid "Edit time"
+msgstr "Edita l'hora"
+
+#. Translators: "%1$s" is the timezone identifier (e.g. UTC, America/Sao_Paulo)
+#. * and "%2$s" is the timezone offset (e.g. UTC-3).
+#.
+#: src/gui/event-editor/gcal-date-time-chooser.c:144
+#, c-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.blp:25
+#: src/gui/event-editor/gcal-event-editor-dialog.c:124
+msgid "_Done"
+msgstr "_Fet"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.blp:36
+msgid "This event is in a read-only calendar. It cannot be edited or deleted."
+msgstr ""
+"Aquesta cita forma part d'un calendari de només lectura. No es pot suprimir "
+"o canviar aquesta cita."
+
+#: src/gui/event-editor/gcal-event-editor-dialog.blp:60
+msgid "Reminders"
+msgstr "Recordatoris"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.blp:72
+msgid "_Delete Event"
+msgstr "_Suprimeix la cita"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.c:124
+msgid "_Save"
+msgstr "Guar_da"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.c:155
+msgid "New Event"
+msgstr "Cita nova"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.c:157
+msgid "Event Details"
+msgstr "Detalls de la cita"
+
+#: src/gui/event-editor/gcal-event-editor-dialog.c:159
+msgid "Edit Event"
+msgstr "Edita una cita"
+
+#: src/gui/event-editor/gcal-notes-section.blp:40
+#: src/gui/event-editor/gcal-notes-section.blp:69
+msgid "Notes"
+msgstr "Anotacions"
+
+#: src/gui/event-editor/gcal-organizer-row.blp:5
+msgid "Organizer"
+msgstr "Organitzador"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:14
+msgid "Add Reminder"
+msgstr "Afig un recordatori"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:36
+msgid "Event start"
+msgstr "Inici de la cita"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:41
+msgid "5 Minutes"
+msgstr "5 minuts"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:46
+msgid "10 Minutes"
+msgstr "10 minuts"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:51
+msgid "15 Minutes"
+msgstr "15 minuts"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:56
+msgid "30 Minutes"
+msgstr "30 minuts"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:61
+msgid "1 Hour"
+msgstr "Una hora"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:66
+msgid "1 Day"
+msgstr "Un dia"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:71
+msgid "2 Days"
+msgstr "Dos dies"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:76
+msgid "3 Days"
+msgstr "Tres dies"
+
+#: src/gui/event-editor/gcal-reminders-section.blp:81
+msgid "1 Week"
+msgstr "Una setmana"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:16
+msgid "_All Day"
+msgstr "_Tot el dia"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:24
+#: src/gui/event-editor/gcal-schedule-section.blp:47
+msgid "Start Date"
+msgstr "Data d'inici"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:30
+#: src/gui/event-editor/gcal-schedule-section.blp:54
+msgid "End Date"
+msgstr "Data de finalització"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:38
+msgid "_Time Slot"
+msgstr "_Interval de temps"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:48
+msgid "Start Time"
+msgstr "Hora d'inici"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:55
+msgid "End Time"
+msgstr "Hora de finalització"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:68
+msgid "Repeat"
+msgstr "Repeteix"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:73
+msgid "No Repeat"
+msgstr "No repetisques"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:74
+msgid "Daily"
+msgstr "Diàriament"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:75
+msgid "Monday – Friday"
+msgstr "Dilluns – Divendres"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:76
+msgid "Weekly"
+msgstr "Setmanalment"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:77
+msgid "Monthly"
+msgstr "Mensualment"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:78
+msgid "Yearly"
+msgstr "Anualment"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:86
+msgid "End Repeat"
+msgstr "Fi de la repetició"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:91
+msgid "Forever"
+msgstr "Per sempre"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:92
+#: src/gui/event-editor/gcal-schedule-section.blp:102
+msgid "Number of Occurrences"
+msgstr "Nombre d'ocurrències"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:93
+msgid "Until Date"
+msgstr "Fins a una dara"
+
+#: src/gui/event-editor/gcal-schedule-section.blp:116
+msgid "End Repeat Date"
+msgstr "Data de fi de la repetició"
+
+#: src/gui/event-editor/gcal-summary-section.blp:6
+#: src/gui/gcal-quick-add-popover.blp:44
+#: src/gui/importer/gcal-import-file-row.c:175
+msgid "Title"
+msgstr "Títol"
+
+#: src/gui/event-editor/gcal-time-zone-dialog.blp:5
+msgid "Select Timezone"
+msgstr "Seleccioneu un fus horari"
+
+#: src/gui/event-editor/gcal-time-zone-dialog.blp:16
+msgid "Search Locations"
+msgstr "Cerca ubicacions"
+
+#: src/gui/event-editor/gcal-time-zone-dialog.blp:29
+msgid "Search for a Timezone"
+msgstr "Cerca un fus horari"
+
+#. Translators: "%1$s" is the city / region name, and
+#. * "%2$s" is the country name (already localized).
+#.
+#: src/gui/event-editor/gcal-time-zone-dialog.c:84
+#, c-format
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: src/gui/gcal-application.c:58
+msgid "Quit GNOME Calendar"
+msgstr "Ix del Calendari del GNOME"
+
+#: src/gui/gcal-application.c:63
 msgid "Display version number"
 msgstr "Mostra el número de versió"
 
-#: src/gcal-application.c:90
+#: src/gui/gcal-application.c:68
 msgid "Enable debug messages"
 msgstr "Habilita els missatges de depuració"
 
-#: src/gcal-application.c:95
+#: src/gui/gcal-application.c:73
 msgid "Open calendar on the passed date"
 msgstr "Obri el calendari a la data passada"
 
-#: src/gcal-application.c:100
+#: src/gui/gcal-application.c:78
 msgid "Open calendar showing the passed event"
 msgstr "Obri el calendari i mostra la cita passada"
 
-#: src/gcal-application.c:454
+#: src/gui/gcal-application.c:144
 #, c-format
-msgid "Copyright © %d The Calendar authors"
-msgstr "Copyright © %d els autors del Calendari"
+msgid "Copyright © 2012–%d The Calendar authors"
+msgstr "Copyright © 2012–%d els autors del Calendari"
 
-#: src/gcal-application.c:460
-#, c-format
-msgid "Copyright © %d–%d The Calendar authors"
-msgstr "Copyright © %d–%d els autors del Calendari"
-
-#: src/gcal-application.c:473
+#: src/gui/gcal-application.c:242
 msgid "translator-credits"
 msgstr "Jordi Mas i Hernàndez <jmas@softcatala.org>, 2013-2017"
 
-#: src/gcal-edit-dialog.c:275
-msgid "Save"
-msgstr "Guarda"
+#: src/gui/gcal-application.c:247 src/gui/gcal-window.blp:391
+msgid "Weather"
+msgstr "Meteorologia"
 
-#: src/gcal-edit-dialog.c:1000
-#, c-format
-msgid "%d minute before"
-msgid_plural "%d minutes before"
-msgstr[0] "%d minut abans"
-msgstr[1] "%d minuts abans"
+#.
+#. * Translators: %OB is the month name and %Y is the year.
+#. * More formats can be found on the doc:
+#. * https://docs.gtk.org/glib/method.DateTime.format.html
+#.
+#: src/gui/gcal-calendar-navigation-button.c:106
+msgid "%OB %Y"
+msgstr "%OB de %Y"
 
-#: src/gcal-edit-dialog.c:1008
-#, c-format
-msgid "%d hour before"
-msgid_plural "%d hours before"
-msgstr[0] "%d hora abans"
-msgstr[1] "%d hores abans"
+#: src/gui/gcal-event-popover.blp:59
+msgid ""
+"<b>This event is part of a read-only calendar</b>\n"
+"    You cannot delete or change this event."
+msgstr ""
+"<b>Aquest esdeveniment forma part d'un calendari de només lectura</b>\n"
+"    No es pot suprimir o canviar aquest esdeveniment."
 
-#: src/gcal-edit-dialog.c:1016
-#, c-format
-msgid "%d day before"
-msgid_plural "%d days before"
-msgstr[0] "%d dia abans"
-msgstr[1] "%d dies abans"
+#: src/gui/gcal-event-popover.blp:77 src/gui/gcal-event-popover.c:591
+msgid "Export Event"
+msgstr "Exporta la cita"
 
-#: src/gcal-edit-dialog.c:1024
-#, c-format
-msgid "%d week before"
-msgid_plural "%d weeks before"
-msgstr[0] "%d setmana abans"
-msgstr[1] "%d setmanes abans"
+#: src/gui/gcal-event-popover.blp:104
+msgid "No event notes"
+msgstr "No hi ha notes de la cita"
 
-#: src/gcal-edit-dialog.c:1327 src/gcal-quick-add-popover.c:680
-msgid "Unnamed event"
-msgstr "Cita sense nom"
+#: src/gui/gcal-event-popover.blp:170
+msgid "Open Location"
+msgstr "Obri la ubicació"
 
-#. Translators: %s is the location of the event (e.g. "Downtown, 3rd Avenue")
-#: src/gcal-event-widget.c:364
-#, c-format
-msgid "At %s"
-msgstr "El %s"
-
-#: src/gcal-quick-add-popover.c:119
-#, c-format
-msgid "%s (this calendar is read-only)"
-msgstr "%s (este calendari és només de lectura)"
-
-#: src/gcal-quick-add-popover.c:244
-msgid "from next Monday"
-msgstr "des de dilluns que ve"
-
-#: src/gcal-quick-add-popover.c:245
-msgid "from next Tuesday"
-msgstr "des de dimarts que ve"
-
-#: src/gcal-quick-add-popover.c:246
-msgid "from next Wednesday"
-msgstr "des de dimecres que ve"
-
-#: src/gcal-quick-add-popover.c:247
-msgid "from next Thursday"
-msgstr "des de dijous que ve"
-
-#: src/gcal-quick-add-popover.c:248
-msgid "from next Friday"
-msgstr "des de divendres que ve"
-
-#: src/gcal-quick-add-popover.c:249
-msgid "from next Saturday"
-msgstr "des de dissabte que ve"
-
-#: src/gcal-quick-add-popover.c:250
-msgid "from next Sunday"
-msgstr "des de diumenge que ve"
-
-#: src/gcal-quick-add-popover.c:255
-msgid "to next Monday"
-msgstr "fins dilluns que ve"
-
-#: src/gcal-quick-add-popover.c:256
-msgid "to next Tuesday"
-msgstr "fins dimarts que ve"
-
-#: src/gcal-quick-add-popover.c:257
-msgid "to next Wednesday"
-msgstr "fins dimecres que ve"
-
-#: src/gcal-quick-add-popover.c:258
-msgid "to next Thursday"
-msgstr "fins dijous que ve"
-
-#: src/gcal-quick-add-popover.c:259
-msgid "to next Friday"
-msgstr "fins divendres que ve"
-
-#: src/gcal-quick-add-popover.c:260
-msgid "to next Saturday"
-msgstr "fins dissabte que ve"
-
-#: src/gcal-quick-add-popover.c:261
-msgid "to next Sunday"
-msgstr "fins diumenge que ve"
-
-#: src/gcal-quick-add-popover.c:266
+#: src/gui/gcal-event-popover.c:125 src/gui/gcal-quick-add-popover.c:199
 msgid "January"
 msgstr "gener"
 
-#: src/gcal-quick-add-popover.c:267
+#: src/gui/gcal-event-popover.c:126 src/gui/gcal-quick-add-popover.c:200
 msgid "February"
 msgstr "febrer"
 
-#: src/gcal-quick-add-popover.c:268
+#: src/gui/gcal-event-popover.c:127 src/gui/gcal-quick-add-popover.c:201
 msgid "March"
 msgstr "març"
 
-#: src/gcal-quick-add-popover.c:269
+#: src/gui/gcal-event-popover.c:128 src/gui/gcal-quick-add-popover.c:202
 msgid "April"
 msgstr "abril"
 
-#: src/gcal-quick-add-popover.c:270
+#: src/gui/gcal-event-popover.c:129 src/gui/gcal-quick-add-popover.c:203
 msgid "May"
 msgstr "maig"
 
-#: src/gcal-quick-add-popover.c:271
+#: src/gui/gcal-event-popover.c:130 src/gui/gcal-quick-add-popover.c:204
 msgid "June"
 msgstr "juny"
 
-#: src/gcal-quick-add-popover.c:272
+#: src/gui/gcal-event-popover.c:131 src/gui/gcal-quick-add-popover.c:205
 msgid "July"
 msgstr "juliol"
 
-#: src/gcal-quick-add-popover.c:273
+#: src/gui/gcal-event-popover.c:132 src/gui/gcal-quick-add-popover.c:206
 msgid "August"
 msgstr "agost"
 
-#: src/gcal-quick-add-popover.c:274
+#: src/gui/gcal-event-popover.c:133 src/gui/gcal-quick-add-popover.c:207
 msgid "September"
 msgstr "setembre"
 
-#: src/gcal-quick-add-popover.c:275
+#: src/gui/gcal-event-popover.c:134 src/gui/gcal-quick-add-popover.c:208
 msgid "October"
 msgstr "octubre"
 
-#: src/gcal-quick-add-popover.c:276
+#: src/gui/gcal-event-popover.c:135 src/gui/gcal-quick-add-popover.c:209
 msgid "November"
 msgstr "novembre"
 
-#: src/gcal-quick-add-popover.c:277
+#: src/gui/gcal-event-popover.c:136 src/gui/gcal-quick-add-popover.c:210
 msgid "December"
 msgstr "desembre"
 
-#: src/gcal-quick-add-popover.c:286
+#: src/gui/gcal-event-popover.c:161
+#, c-format
+msgid "Today %s"
+msgstr "Hui %s"
+
+#: src/gui/gcal-event-popover.c:165
+#, c-format
+msgid "Tomorrow %s"
+msgstr "Demà %s"
+
+#: src/gui/gcal-event-popover.c:169
+#, c-format
+msgid "Yesterday %s"
+msgstr "Ahir %s"
+
+#.
+#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
+#. * of month, and %3$ is the hour. This format string results in dates
+#. * like "November 21, 22:00".
+#.
+#: src/gui/gcal-event-popover.c:178
+#, c-format
+msgid "%1$s %2$d, %3$s"
+msgstr "%2$d %1$s – %3$s"
+
+#.
+#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
+#. * of month, %3$d is the year, and %4$s is the hour. This format string
+#. * results in dates like "November 21, 2020, 22:00".
+#.
+#: src/gui/gcal-event-popover.c:190
+#, c-format
+msgid "%1$s %2$d, %3$d, %4$s"
+msgstr "%2$d %1$s de %3$d, %4$s"
+
+#: src/gui/gcal-event-popover.c:202 src/gui/gcal-event-popover.c:316
+#: src/gui/views/gcal-agenda-view-day-row.c:77
+msgid "Today"
+msgstr "Hui"
+
+#: src/gui/gcal-event-popover.c:206 src/gui/gcal-event-popover.c:320
+#: src/gui/gcal-window.c:286 src/gui/views/gcal-agenda-view-day-row.c:79
+msgid "Tomorrow"
+msgstr "Demà"
+
+#: src/gui/gcal-event-popover.c:210 src/gui/gcal-event-popover.c:324
+#: src/gui/gcal-window.c:255 src/gui/views/gcal-agenda-view-day-row.c:81
+msgid "Yesterday"
+msgstr "Ahir"
+
+#.
+#. * Translators: %1$s is a month name (e.g. November), and %2$d is
+#. * the day of month. This format string results in dates like
+#. * "November 21".
+#.
+#: src/gui/gcal-event-popover.c:219 src/gui/gcal-event-popover.c:333
+#, c-format
+msgid "%1$s %2$d"
+msgstr "%1$s %2$d"
+
+#.
+#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
+#. * of month, and %3$d is the year. This format string results in dates
+#. * like "November 21, 2020".
+#.
+#: src/gui/gcal-event-popover.c:230 src/gui/gcal-event-popover.c:344
+#, c-format
+msgid "%1$s %2$d, %3$d"
+msgstr "%2$d %1$s de %3$d"
+
+#.
+#. * Translators: %1$s is the start hour, and %2$s is the end hour, for
+#. * example: "Today, 19:00 – 22:00"
+#.
+#: src/gui/gcal-event-popover.c:264
+#, c-format
+msgid "Today, %1$s – %2$s"
+msgstr "Hui, %1$s – %2$s"
+
+#.
+#. * Translators: %1$s is the start hour, and %2$s is the end hour, for
+#. * example: "Tomorrow, 19:00 – 22:00"
+#.
+#: src/gui/gcal-event-popover.c:272
+#, c-format
+msgid "Tomorrow, %1$s – %2$s"
+msgstr "Demà, %1$s – %2$s"
+
+#.
+#. * Translators: %1$s is the start hour, and %2$s is the end hour, for
+#. * example: "Tomorrow, 19:00 – 22:00"
+#.
+#: src/gui/gcal-event-popover.c:280
+#, c-format
+msgid "Yesterday, %1$s – %2$s"
+msgstr "Ahir, %1$s – %2$s"
+
+#.
+#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
+#. * of month, %3$s is the start hour, and %4$s is the end hour. This
+#. * format string results in dates like "November 21, 19:00 – 22:00".
+#.
+#: src/gui/gcal-event-popover.c:289
+#, c-format
+msgid "%1$s %2$d, %3$s – %4$s"
+msgstr "%2$d %1$s, %3$s – %4$s"
+
+#.
+#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
+#. * of month, %3$d is the year, %4$s is the start hour, and %5$s is the
+#. * end hour. This format string results in dates like:
+#. *
+#. * "November 21, 2021, 19:00 – 22:00".
+#.
+#: src/gui/gcal-event-popover.c:304
+#, c-format
+msgid "%1$s %2$d, %3$d, %4$s – %5$s"
+msgstr "%2$d %1$s de %3$d, %4$s – %5$s"
+
+#: src/gui/gcal-event-popover.c:369
+msgid "View Additional Details"
+msgstr "Mostra els detalls addicionals"
+
+#: src/gui/gcal-event-popover.c:374
+msgid "Edit Additional Details"
+msgstr "Edita detalls addicionals"
+
+#. Translators: %s is the meeting service name for the event (e.g. "Google Meet")
+#: src/gui/gcal-event-widget.c:384
+#, c-format
+msgid ""
+"\n"
+"\n"
+"On %s"
+msgstr ""
+"\n"
+"\n"
+"A %s"
+
+#. Translators: %s is a URL informed as the location of the event
+#. Translators: %s is the location of the event (e.g. "Downtown, 3rd Avenue")
+#: src/gui/gcal-event-widget.c:398 src/gui/gcal-event-widget.c:404
+#, c-format
+msgid ""
+"\n"
+"\n"
+"At %s"
+msgstr ""
+"\n"
+"\n"
+"A %s"
+
+#.
+#. * Translators: %a is the abbreviated day name, %B is the month name
+#. * and %d is the day of the month as a number between 0 and 31.
+#. * More formats can be found on the doc:
+#. * https://docs.gtk.org/glib/method.DateTime.format.html
+#.
+#: src/gui/gcal-event-widget.c:465
+msgid "%a %B %d"
+msgstr "%a %d %B"
+
+#: src/gui/gcal-meeting-row.blp:34
+msgid "_Join"
+msgstr "_Uneix-m'hi"
+
+#: src/gui/gcal-meeting-row.c:72
+msgid "Unknown Service"
+msgstr "Servei desconegut"
+
+#: src/gui/gcal-quick-add-popover.blp:86
+msgid "_Edit Details"
+msgstr "_Edita els detalls"
+
+#: src/gui/gcal-quick-add-popover.blp:98
+msgid "_Save Event"
+msgstr "Guar_da la cita"
+
+#: src/gui/gcal-quick-add-popover.c:177
+msgid "from next Monday"
+msgstr "des de dilluns que ve"
+
+#: src/gui/gcal-quick-add-popover.c:178
+msgid "from next Tuesday"
+msgstr "des de dimarts que ve"
+
+#: src/gui/gcal-quick-add-popover.c:179
+msgid "from next Wednesday"
+msgstr "des de dimecres que ve"
+
+#: src/gui/gcal-quick-add-popover.c:180
+msgid "from next Thursday"
+msgstr "des de dijous que ve"
+
+#: src/gui/gcal-quick-add-popover.c:181
+msgid "from next Friday"
+msgstr "des de divendres que ve"
+
+#: src/gui/gcal-quick-add-popover.c:182
+msgid "from next Saturday"
+msgstr "des de dissabte que ve"
+
+#: src/gui/gcal-quick-add-popover.c:183
+msgid "from next Sunday"
+msgstr "des de diumenge que ve"
+
+#: src/gui/gcal-quick-add-popover.c:188
+msgid "to next Monday"
+msgstr "fins dilluns que ve"
+
+#: src/gui/gcal-quick-add-popover.c:189
+msgid "to next Tuesday"
+msgstr "fins dimarts que ve"
+
+#: src/gui/gcal-quick-add-popover.c:190
+msgid "to next Wednesday"
+msgstr "fins dimecres que ve"
+
+#: src/gui/gcal-quick-add-popover.c:191
+msgid "to next Thursday"
+msgstr "fins dijous que ve"
+
+#: src/gui/gcal-quick-add-popover.c:192
+msgid "to next Friday"
+msgstr "fins divendres que ve"
+
+#: src/gui/gcal-quick-add-popover.c:193
+msgid "to next Saturday"
+msgstr "fins dissabte que ve"
+
+#: src/gui/gcal-quick-add-popover.c:194
+msgid "to next Sunday"
+msgstr "fins diumenge que ve"
+
+#: src/gui/gcal-quick-add-popover.c:218
+#, c-format
 msgid "from Today"
 msgstr "des d'hui"
 
-#: src/gcal-quick-add-popover.c:290
+#: src/gui/gcal-quick-add-popover.c:222
+#, c-format
 msgid "from Tomorrow"
 msgstr "des de demà"
 
-#: src/gcal-quick-add-popover.c:294
+#: src/gui/gcal-quick-add-popover.c:226
+#, c-format
 msgid "from Yesterday"
 msgstr "des d'ahir"
 
@@ -733,20 +1252,23 @@ msgstr "des d'ahir"
 #. * this is the format string for representing a date consisting of a month
 #. * name and a date of month.
 #.
-#: src/gcal-quick-add-popover.c:312
+#: src/gui/gcal-quick-add-popover.c:244
 #, c-format
 msgid "from %1$s %2$s"
 msgstr "des de %1$s %2$s"
 
-#: src/gcal-quick-add-popover.c:323
+#: src/gui/gcal-quick-add-popover.c:253
+#, c-format
 msgid "to Today"
 msgstr "fins hui"
 
-#: src/gcal-quick-add-popover.c:327
+#: src/gui/gcal-quick-add-popover.c:257
+#, c-format
 msgid "to Tomorrow"
 msgstr "fins demà"
 
-#: src/gcal-quick-add-popover.c:331
+#: src/gui/gcal-quick-add-popover.c:261
+#, c-format
 msgid "to Yesterday"
 msgstr "fins ahir"
 
@@ -754,179 +1276,459 @@ msgstr "fins ahir"
 #. * this is the format string for representing a date consisting of a month
 #. * name and a date of month.
 #.
-#: src/gcal-quick-add-popover.c:349
+#: src/gui/gcal-quick-add-popover.c:279
 #, c-format
 msgid "to %1$s %2$s"
 msgstr "fins %1$s %2$s"
 
 #. Translators: %1$s is the start date (e.g. "from Today") and %2$s is the end date (e.g. "to Tomorrow")
-#: src/gcal-quick-add-popover.c:356
+#: src/gui/gcal-quick-add-popover.c:285
 #, c-format
 msgid "New Event %1$s %2$s"
 msgstr "Cita nova al %1$s %2$s"
 
-#: src/gcal-quick-add-popover.c:373
+#: src/gui/gcal-quick-add-popover.c:302
+#, c-format
 msgid "New Event Today"
 msgstr "Cita nova hui"
 
-#: src/gcal-quick-add-popover.c:377
+#: src/gui/gcal-quick-add-popover.c:306
+#, c-format
 msgid "New Event Tomorrow"
 msgstr "Cita nova demà"
 
-#: src/gcal-quick-add-popover.c:381
+#: src/gui/gcal-quick-add-popover.c:310
+#, c-format
 msgid "New Event Yesterday"
 msgstr "Cita nova ahir"
 
-#: src/gcal-quick-add-popover.c:387
+#: src/gui/gcal-quick-add-popover.c:316
 msgid "New Event next Monday"
 msgstr "Cita nova dilluns que ve"
 
-#: src/gcal-quick-add-popover.c:388
+#: src/gui/gcal-quick-add-popover.c:317
 msgid "New Event next Tuesday"
 msgstr "Cita nova dimarts que ve"
 
-#: src/gcal-quick-add-popover.c:389
+#: src/gui/gcal-quick-add-popover.c:318
 msgid "New Event next Wednesday"
 msgstr "Cita nova dimecres que ve"
 
-#: src/gcal-quick-add-popover.c:390
+#: src/gui/gcal-quick-add-popover.c:319
 msgid "New Event next Thursday"
 msgstr "Cita nova dijous que ve"
 
-#: src/gcal-quick-add-popover.c:391
+#: src/gui/gcal-quick-add-popover.c:320
 msgid "New Event next Friday"
 msgstr "Cita nova divendres que ve"
 
-#: src/gcal-quick-add-popover.c:392
+#: src/gui/gcal-quick-add-popover.c:321
 msgid "New Event next Saturday"
 msgstr "Cita nova dissabte que ve"
 
-#: src/gcal-quick-add-popover.c:393
+#: src/gui/gcal-quick-add-popover.c:322
 msgid "New Event next Sunday"
 msgstr "Cita nova diumenge que ve"
 
 #. Translators: %d is the numeric day of month
-#: src/gcal-quick-add-popover.c:405
+#: src/gui/gcal-quick-add-popover.c:334
 #, c-format
 msgid "New Event on January %d"
 msgstr "Cita nova el %d de gener"
 
-#: src/gcal-quick-add-popover.c:406
+#: src/gui/gcal-quick-add-popover.c:335
 #, c-format
 msgid "New Event on February %d"
 msgstr "Cita nova el %d de febrer"
 
-#: src/gcal-quick-add-popover.c:407
+#: src/gui/gcal-quick-add-popover.c:336
 #, c-format
 msgid "New Event on March %d"
 msgstr "Cita nova el %d de març"
 
-#: src/gcal-quick-add-popover.c:408
+#: src/gui/gcal-quick-add-popover.c:337
 #, c-format
 msgid "New Event on April %d"
 msgstr "Cita nova el %d d'abril"
 
-#: src/gcal-quick-add-popover.c:409
+#: src/gui/gcal-quick-add-popover.c:338
 #, c-format
 msgid "New Event on May %d"
 msgstr "Cita nova el %d de maig"
 
-#: src/gcal-quick-add-popover.c:410
+#: src/gui/gcal-quick-add-popover.c:339
 #, c-format
 msgid "New Event on June %d"
 msgstr "Cita nova el %d de juny"
 
-#: src/gcal-quick-add-popover.c:411
+#: src/gui/gcal-quick-add-popover.c:340
 #, c-format
 msgid "New Event on July %d"
 msgstr "Cita nova el %d de juliol"
 
-#: src/gcal-quick-add-popover.c:412
+#: src/gui/gcal-quick-add-popover.c:341
 #, c-format
 msgid "New Event on August %d"
 msgstr "Cita nova el %d d'agost"
 
-#: src/gcal-quick-add-popover.c:413
+#: src/gui/gcal-quick-add-popover.c:342
 #, c-format
 msgid "New Event on September %d"
 msgstr "Cita nova el %d de setembre"
 
-#: src/gcal-quick-add-popover.c:414
+#: src/gui/gcal-quick-add-popover.c:343
 #, c-format
 msgid "New Event on October %d"
 msgstr "Cita nova el %d d'octubre"
 
-#: src/gcal-quick-add-popover.c:415
+#: src/gui/gcal-quick-add-popover.c:344
 #, c-format
 msgid "New Event on November %d"
 msgstr "Cita nova el %d de novembre"
 
-#: src/gcal-quick-add-popover.c:416
+#: src/gui/gcal-quick-add-popover.c:345
 #, c-format
 msgid "New Event on December %d"
 msgstr "Cita nova el %d de desembre"
 
-#. Translators: %1$s is the event name, %2$s is the start hour, and %3$s is the end hour
-#: src/gcal-quick-add-popover.c:464
+#. Translators: %1$s is the event name, %2$s is the start hour, and %3$s is the end hour.
+#. * To avoid spurious line wrapping, use non-breaking space characters around the en dash.
+#: src/gui/gcal-quick-add-popover.c:415
 #, c-format
-msgid "%1$s, %2$s – %3$s"
-msgstr "%1$s, %2$s – %3$s"
+msgid "%1$s, %2$s – %3$s"
+msgstr "%1$s, %2$s – %3$s"
 
-#: src/gcal-search-view.c:358
-msgid "All day"
-msgstr "Tot el dia"
+#: src/gui/gcal-search-button.blp:26
+msgid "Search Events"
+msgstr "Cerqueu cites"
 
-#: src/gcal-search-view.c:563
-msgid "Use the entry above to search for events."
-msgstr "Useu l'entrada de dalt per buscar cites."
+#: src/gui/gcal-search-button.blp:44
+msgid "Search events"
+msgstr "Cerqueu cites"
 
-#. Dialog
-#: src/gcal-source-dialog.c:1108
-msgid "Select a calendar file"
-msgstr "Seleccioneu un fitxer de calendari"
+#: src/gui/gcal-search-button.c:169
+msgid "No results found"
+msgstr "No s'han trobat resultats"
 
-#: src/gcal-source-dialog.c:1112
-msgid "Open"
-msgstr "Obri"
-
-#: src/gcal-source-dialog.c:1119
-msgid "Calendar files"
-msgstr "Fitxers del calendari"
-
-#. update the source properties
-#: src/gcal-source-dialog.c:1153
-msgid "Unnamed Calendar"
-msgstr "Calendari sense nom"
-
-#. Update notification label
-#: src/gcal-source-dialog.c:1759
+#: src/gui/gcal-search-button.c:169
 #, c-format
-msgid "Calendar <b>%s</b> removed"
-msgstr "S'ha suprimit el calendari <b>%s</b>"
+msgid "One result found"
+msgid_plural "%u results found"
+msgstr[0] "S'ha trobat un resultat"
+msgstr[1] "S'han trobat %u resultats"
 
-#: src/gcal-source-dialog.c:1808 src/gcal-source-dialog.c:1864
-msgid "Off"
-msgstr "Apagat"
+#: src/gui/gcal-sync-indicator.blp:19
+msgctxt "tooltip"
+msgid "Synchronizing Remote Calendars"
+msgstr "S'estan sincronitzant els calendaris remots"
 
-#: src/gcal-source-dialog.c:1808 src/gcal-source-dialog.c:1864
-msgid "On"
-msgstr "Engegat"
+#: src/gui/gcal-weather-settings.blp:17
+msgid "Show Weather"
+msgstr "Mostra la meteorologia"
 
-#: src/gcal-source-dialog.c:1863
-msgid "Expired"
-msgstr "Ha vençut"
+#: src/gui/gcal-weather-settings.blp:31
+msgid "Automatic Location"
+msgstr "Ubicació automàtica"
 
-#: src/gcal-time-selector.c:84
+#: src/gui/gcal-weather-settings.blp:40
+msgid "Search locations"
+msgstr "Cerca ubicacions"
+
+#: src/gui/gcal-window.blp:126
+msgid "Drop Event Files to Import"
+msgstr "Deixeu anar ací els fitxers d'esdeveniments a importar"
+
+#: src/gui/gcal-window.blp:178
+msgid "Toggle Sidebar"
+msgstr "Commuta la barra lateral"
+
+#: src/gui/gcal-window.blp:203
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: src/gui/gcal-window.blp:209
+msgctxt "tooltip"
+msgid "Search"
+msgstr "Cerca"
+
+#: src/gui/gcal-window.blp:224
+msgid "_Month"
+msgstr "_Mes"
+
+#: src/gui/gcal-window.blp:238
+msgid "_Week"
+msgstr "_Setmana"
+
+#: src/gui/gcal-window.blp:251
+msgid "_Agenda"
+msgstr "_Agenda"
+
+#: src/gui/gcal-window.blp:286
+msgid "_Today"
+msgstr "_Avui"
+
+#: src/gui/gcal-window.blp:290
+msgid "Go to Today"
+msgstr "Ves a hui"
+
+#: src/gui/gcal-window.blp:306
+msgctxt "tooltip"
+msgid "Add Event"
+msgstr "Afig una cita"
+
+#: src/gui/gcal-window.blp:312
+msgid "Manage Calendars"
+msgstr "Gestiona els calendaris"
+
+#: src/gui/gcal-window.blp:374
+msgid "_Synchronize Calendars"
+msgstr "_Sincronitza els calendaris"
+
+#: src/gui/gcal-window.blp:381
+msgid "_Date & Time Settings…"
+msgstr "_Paràmetres de data i hora…"
+
+#: src/gui/gcal-window.blp:386
+msgid "_Online Accounts…"
+msgstr "_Comptes en línia…"
+
+#: src/gui/gcal-window.blp:401
+msgid "_Keyboard Shortcuts"
+msgstr "_Dreceres de teclat"
+
+#: src/gui/gcal-window.blp:406
+msgid "_About Calendar"
+msgstr "_Quant al Calendari"
+
+#: src/gui/gcal-window.c:251
+msgid "Previous Week"
+msgstr "Setmana anterior"
+
+#: src/gui/gcal-window.c:282
+msgid "Next Week"
+msgstr "Setmana següent"
+
+#: src/gui/gcal-window.c:405
+msgid "Week"
+msgstr "Setmana"
+
+#: src/gui/gcal-window.c:411
+msgid "Agenda"
+msgstr "Agenda"
+
+#: src/gui/gcal-window.c:1018
+msgid "Another event deleted"
+msgstr "S'ha suprimit una altra cita"
+
+#: src/gui/gcal-window.c:1018
+msgid "Event deleted"
+msgstr "S'ha suprimit la cita"
+
+#: src/gui/gcal-window.c:1083
+msgid "Could not import some files: Not ICS files"
+msgstr "No s'han pogut importar alguns fitxers: no són fitxers ICS"
+
+#: src/gui/gcal-window.c:1088
 #, c-format
-msgid "%s AM"
-msgstr "%s AM"
+msgid "Could not import “%s”: Not an ICS file"
+msgstr "No s'ha pogut importar «%s»: no és un fitxer ICS"
 
-#: src/gcal-time-selector.c:86
+#: src/gui/importer/gcal-import-dialog.blp:5
+msgid "Import Files…"
+msgstr "Importa fitxers…"
+
+#: src/gui/importer/gcal-import-dialog.blp:25
+msgid "_Import"
+msgstr "_Importa"
+
+#: src/gui/importer/gcal-import-dialog.blp:51
+msgid "C_alendar"
+msgstr "C_alendari"
+
+#: src/gui/importer/gcal-import-dialog.c:328
 #, c-format
-msgid "%s PM"
-msgstr "%s PM"
+msgid "Import %d event"
+msgid_plural "Import %d events"
+msgstr[0] "Importa %d cita"
+msgstr[1] "Importa %d cites"
 
-#: src/gcal-utils.c:1188
+#: src/gui/importer/gcal-import-file-row.c:177
+msgid "Starts"
+msgstr "Comença"
+
+#: src/gui/importer/gcal-import-file-row.c:178
+msgid "Ends"
+msgstr "Acaba"
+
+#: src/gui/importer/gcal-import-file-row.c:179
+msgid "Description"
+msgstr "Descripció"
+
+#: src/gui/importer/gcal-importer.c:34
+msgid "No error"
+msgstr "Sense errors"
+
+#: src/gui/importer/gcal-importer.c:37
+msgid "Bad argument to function"
+msgstr "Argument incorrecte a la funció"
+
+#: src/gui/importer/gcal-importer.c:41
+msgid "Failed to allocate a new object in memory"
+msgstr "No s'ha pogut assignar un objecte nou en memòria"
+
+#: src/gui/importer/gcal-importer.c:44
+msgid "File is malformed, invalid, or corrupted"
+msgstr "El fitxer està mal format, no és vàlid o està corrupte"
+
+#: src/gui/importer/gcal-importer.c:47
+msgid "Failed to parse the calendar contents"
+msgstr "No s'ha pogut analitzar el contingut del calendari"
+
+#: src/gui/importer/gcal-importer.c:50
+msgid "Failed to read file"
+msgstr "No s'ha pogut llegir el fitxer"
+
+#: src/gui/importer/gcal-importer.c:57
+msgid "Internal error"
+msgstr "Error intern"
+
+#: src/gui/importer/gcal-importer.c:112
+msgid "File is not an iCalendar (.ics) file"
+msgstr "El fitxer no és un fitxer iCalendar (.ics)"
+
+#: src/gui/shortcuts-dialog.blp:6
+msgctxt "shortcut dialog"
+msgid "General"
+msgstr "General"
+
+#: src/gui/shortcuts-dialog.blp:9
+msgctxt "shortcut dialog"
+msgid "Open Main Menu"
+msgstr "Obri el menú principal"
+
+#: src/gui/shortcuts-dialog.blp:14
+msgctxt "shortcut dialog"
+msgid "Toggle Sidebar"
+msgstr "Commuta la barra lateral"
+
+#: src/gui/shortcuts-dialog.blp:19
+msgctxt "shortcut dialog"
+msgid "New Event"
+msgstr "Cita nova"
+
+#: src/gui/shortcuts-dialog.blp:24
+msgctxt "shortcut dialog"
+msgid "Manage Calendars"
+msgstr "Gestiona els calendaris"
+
+#: src/gui/shortcuts-dialog.blp:29
+msgctxt "shortcut dialog"
+msgid "Synchronize Calendars"
+msgstr "Sincronitza els calendaris"
+
+#: src/gui/shortcuts-dialog.blp:34
+msgctxt "shortcut dialog"
+msgid "Close Window"
+msgstr "Tanca la finestra"
+
+#: src/gui/shortcuts-dialog.blp:39
+msgctxt "shortcut dialog"
+msgid "Search"
+msgstr "Cerca"
+
+#: src/gui/shortcuts-dialog.blp:44
+msgctxt "shortcut dialog"
+msgid "Show Help"
+msgstr "Mostra l'ajuda"
+
+#: src/gui/shortcuts-dialog.blp:49
+msgctxt "shortcut dialog"
+msgid "Shortcuts"
+msgstr "Dreceres"
+
+#: src/gui/shortcuts-dialog.blp:55
+msgctxt "shortcut dialog"
+msgid "Navigation"
+msgstr "Navegació"
+
+#: src/gui/shortcuts-dialog.blp:58
+msgctxt "shortcut dialog"
+msgid "Go Back"
+msgstr "Ves arrere"
+
+#: src/gui/shortcuts-dialog.blp:63
+msgctxt "shortcut dialog"
+msgid "Go Forward"
+msgstr "Ves avant"
+
+#: src/gui/shortcuts-dialog.blp:68
+msgctxt "shortcut dialog"
+msgid "Show Today"
+msgstr "Mostra hui"
+
+#: src/gui/shortcuts-dialog.blp:73
+msgctxt "shortcut dialog"
+msgid "Next View"
+msgstr "Vista següent"
+
+#: src/gui/shortcuts-dialog.blp:78
+msgctxt "shortcut dialog"
+msgid "Previous View"
+msgstr "Vista anterior"
+
+#: src/gui/shortcuts-dialog.blp:84
+msgctxt "shortcut dialog"
+msgid "View"
+msgstr "Vista"
+
+#: src/gui/shortcuts-dialog.blp:87
+msgctxt "shortcut dialog"
+msgid "Month View"
+msgstr "Vista mensual"
+
+#: src/gui/shortcuts-dialog.blp:92
+msgctxt "shortcut dialog"
+msgid "Week View"
+msgstr "Vista setmanal"
+
+#: src/gui/views/gcal-agenda-view-day-row.blp:25
+msgid "No events"
+msgstr "Sense cites"
+
+#.
+#. * Translators: %A is the full day name, %B is the month name
+#. * and %d is the day of the month as a number between 0 and 31.
+#. * More formats can be found on the doc:
+#. * https://docs.gtk.org/glib/method.DateTime.format.html
+#.
+#: src/gui/views/gcal-agenda-view-day-row.c:89
+msgid "%A %B %d"
+msgstr "%A %d %B"
+
+#: src/gui/views/gcal-month-popover.blp:58
+msgid "New Event…"
+msgstr "Cita nova…"
+
+#: src/gui/views/gcal-week-header.c:473
+#, c-format
+msgid "Other event"
+msgid_plural "Other %d events"
+msgstr[0] "Una altra cita"
+msgstr[1] "Altres %d cites"
+
+#: src/gui/views/gcal-week-view.c:235
+msgid "Hide Additional Events"
+msgstr "Amaga les cites addicionals"
+
+#: src/gui/views/gcal-week-view.c:237
+msgid "Show Additional Events"
+msgstr "Mostra les cites addicionals"
+
+#: src/utils/gcal-utils.c:1291
+msgid "Modify Multiple Events?"
+msgstr "Voleu modificar múltiples cites?"
+
+#: src/utils/gcal-utils.c:1292
 msgid ""
 "The event you are trying to modify is recurring. The changes you have "
 "selected should be applied to:"
@@ -934,127 +1736,72 @@ msgstr ""
 "La cita que esteu intentant modificar és recurrent. Els canvis que heu "
 "seleccionat s'aplicaran a:"
 
-#: src/gcal-utils.c:1191
-msgid "_Cancel"
-msgstr "_Cancel·la"
-
-#: src/gcal-utils.c:1193
+#: src/utils/gcal-utils.c:1296
 msgid "_Only This Event"
 msgstr "_Només esta cita"
 
-#: src/gcal-utils.c:1200
-msgid "_Subsequent events"
+#: src/utils/gcal-utils.c:1302
+msgid "_Subsequent Events"
 msgstr "_Cites subsegüents"
 
-#: src/gcal-utils.c:1202
-msgid "_All events"
+#: src/utils/gcal-utils.c:1305
+msgid "_All Events"
 msgstr "_Totes les cites"
 
-#: src/gcal-window.c:1123
-msgid "Another event deleted"
-msgstr "S'ha suprimit una altra cita"
+#. Conferencing
+#: src/utils/gcal-utils.c:1408
+msgid "BlueJeans"
+msgstr "BlueJeans"
 
-#: src/gcal-window.c:1127
-msgid "Event deleted"
-msgstr "S'ha suprimit la cita"
+#: src/utils/gcal-utils.c:1409 src/utils/gcal-utils.c:1410
+msgid "BigBlueButton"
+msgstr "BigBlueButton"
 
-#. Translators: This is a date format in the sidebar of the year
-#. * view when there is only one specified day selected.
-#. Translators: This is a date format in the sidebar of the year view.
-#: src/views/gcal-month-view.c:296 src/views/gcal-year-view.c:291
-#: src/views/gcal-year-view.c:513
-msgid "%B %d"
-msgstr "%d %B"
+#: src/utils/gcal-utils.c:1411
+msgid "Google Meet"
+msgstr "Google Meet"
 
-#: src/views/gcal-month-view.c:1627
-msgid "Other events"
-msgstr "Altres cites"
+#: src/utils/gcal-utils.c:1412 src/utils/gcal-utils.c:1413
+msgid "Jitsi"
+msgstr "Jitsi"
 
-#. TODO: Warning: in some languages this string can be too long and may overlap with the number
-#: src/views/gcal-month-view.c:2224 src/views/gcal-week-header.c:338
-#, c-format
-msgid "Other event"
-msgid_plural "Other %d events"
-msgstr[0] "Una altra cita"
-msgstr[1] "Altres %d cites"
+#: src/utils/gcal-utils.c:1414
+msgid "Uber Conference"
+msgstr "Uber Conference"
 
-#: src/views/gcal-week-grid.c:761 src/views/gcal-week-view.c:288
-msgid "00 AM"
-msgstr "00 AM"
+#: src/utils/gcal-utils.c:1415
+msgid "GNOME Meet"
+msgstr "GNOME Meet"
 
-#: src/views/gcal-week-header.c:871
-#, c-format
-msgid "week %d"
-msgstr "setmana %d"
+#: src/utils/gcal-utils.c:1416
+msgid "Microsoft Teams"
+msgstr "Microsoft Teams"
 
-#. Translators: This is a date format in the sidebar of the year
-#. * view when the selection starts at the specified day and the
-#. * end is unspecified.
-#: src/views/gcal-year-view.c:285
-msgid "%B %d…"
-msgstr "%d %B…"
+#: src/utils/gcal-utils.c:1417
+msgid "Whereby"
+msgstr "Whereby"
 
-#~ msgid "— Calendar management"
-#~ msgstr " - Gestió del calendari"
+#: src/utils/gcal-utils.c:1418
+msgid "Webex"
+msgstr "Webex"
 
-#~ msgid "%1$s %2$d"
-#~ msgstr "%1$s %2$d"
+#: src/utils/gcal-utils.c:1419
+msgid "Zoom"
+msgstr "Zoom"
 
-#~ msgid "New Event from %s to %s"
-#~ msgstr "Cita nova des de %s fins al %s"
+#. Map
+#: src/utils/gcal-utils.c:1422
+msgid "View Map"
+msgstr "Mostra el mapa"
 
-#~ msgid "New Event on %s, %s – %s"
-#~ msgstr "Cita nova al %s, %s – %s"
+#: src/utils/gcal-utils.c:1423
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
 
-#~ msgid "List of the disabled sources"
-#~ msgstr "Llista de fonts inhabilitades"
+#: src/utils/gcal-utils.c:1424 src/utils/gcal-utils.c:1425
+msgid "Google Maps"
+msgstr "Google Maps"
 
-#~ msgid "Sources disabled last time Calendar ran"
-#~ msgstr ""
-#~ "Les fonts estaven inhabilitades l'última vegada que es va executar el "
-#~ "calendari."
-
-#~ msgid "_Search…"
-#~ msgstr "_Cerca..."
-
-#~ msgid "_Calendars…"
-#~ msgstr "_Calendaris..."
-
-#~ msgid "week %d / %d"
-#~ msgstr "setmana %d / %d"
-
-#~ msgid "Midnight"
-#~ msgstr "Mitjanit"
-
-#~ msgid "Noon"
-#~ msgstr "Migdia"
-
-#~ msgid "00:00 PM"
-#~ msgstr "00.00 PM"
-
-#~ msgid "Starts"
-#~ msgstr "Comença"
-
-#~ msgid "Ends"
-#~ msgstr "Acaba"
-
-#~ msgid "Create"
-#~ msgstr "Crea"
-
-#~ msgid "Max Content Height"
-#~ msgstr "Alçada màx. de contingut"
-
-#~ msgid "The maximum height request that can be made."
-#~ msgstr "L'alçada màxima que es pot sol·licitar."
-
-#~ msgid "Max Content Width"
-#~ msgstr "Amplada màx. de contingut"
-
-#~ msgid "The maximum width request that can be made."
-#~ msgstr "L'amplada màxima que es pot sol·licitar."
-
-#~ msgid "%.2d:%.2d AM"
-#~ msgstr "%.2d.%.2d AM"
-
-#~ msgid "%.2d:%.2d PM"
-#~ msgstr "%.2d.%.2d PM"
+#: src/utils/gcal-utils.c:1426
+msgid "Bing Maps"
+msgstr "Bing Maps"
