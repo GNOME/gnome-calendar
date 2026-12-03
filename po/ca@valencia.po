@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: gnome-calendar master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
 "POT-Creation-Date: 2026-09-13 20:37+0000\n"
-"PO-Revision-Date: 2026-12-03 13:13+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Softcatalà\n"
 "Language: ca@valencia\n"
@@ -60,7 +60,8 @@ msgstr "Tipus de la vista activa"
 
 #: data/org.gnome.calendar.gschema.xml.in:17
 msgid "Type of the active window view, default value is: monthly view"
-msgstr "Tipus de vista de la finestra activa. El valor per defecte és per mesos"
+msgstr ""
+"Tipus de vista de la finestra activa. El valor per defecte és per mesos"
 
 #: data/org.gnome.calendar.gschema.xml.in:21
 msgid "Weather Service Configuration"
@@ -309,7 +310,7 @@ msgstr "URL de calendari"
 
 #: src/gui/calendar-management/gcal-edit-calendar-page.c:192
 msgid "On This Computer"
-msgstr "En aquest ordinador"
+msgstr "En este ordinador"
 
 #: src/gui/calendar-management/gcal-edit-calendar-page.c:338
 msgid "Export Calendar"
@@ -387,11 +388,11 @@ msgstr "L'URL que heu introduït no sembla vàlid."
 msgid "A valid user and password are required to connect to this calendar."
 msgstr ""
 "Es requereix un nom d'usuari vàlid i contrasenya vàlids per a connectar-se a "
-"aquest calendari."
+"este calendari."
 
 #: src/gui/common/gcal-calendar-row.c:72
 msgid "This calendar is hidden"
-msgstr "Aquest calendari està ocult"
+msgstr "Este calendari està ocult"
 
 #: src/gui/common/gcal-date-chooser.blp:15
 #: src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:408
@@ -707,8 +708,8 @@ msgstr "_Fet"
 #: src/gui/event-editor/gcal-event-editor-dialog.blp:36
 msgid "This event is in a read-only calendar. It cannot be edited or deleted."
 msgstr ""
-"Aquesta cita forma part d'un calendari de només lectura. No es pot suprimir "
-"o canviar aquesta cita."
+"Esta cita forma part d'un calendari de només lectura. No es pot suprimir o "
+"canviar esta cita."
 
 #: src/gui/event-editor/gcal-event-editor-dialog.blp:60
 msgid "Reminders"
@@ -939,8 +940,8 @@ msgid ""
 "<b>This event is part of a read-only calendar</b>\n"
 "    You cannot delete or change this event."
 msgstr ""
-"<b>Aquest esdeveniment forma part d'un calendari de només lectura</b>\n"
-"    No es pot suprimir o canviar aquest esdeveniment."
+"<b>Este esdeveniment forma part d'un calendari de només lectura</b>\n"
+"    No es pot suprimir o canviar este esdeveniment."
 
 #: src/gui/gcal-event-popover.blp:77 src/gui/gcal-event-popover.c:591
 msgid "Export Event"
@@ -1741,7 +1742,7 @@ msgstr ""
 
 #: src/utils/gcal-utils.c:1296
 msgid "_Only This Event"
-msgstr "_Només aquesta cita"
+msgstr "_Només esta cita"
 
 #: src/utils/gcal-utils.c:1302
 msgid "_Subsequent Events"
