@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: gnome-calendar master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
 "POT-Creation-Date: 2026-09-13 20:37+0000\n"
-"PO-Revision-Date: 2026-11-30 10:06+0000\n"
+"PO-Revision-Date: 2026-12-03 13:13+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Softcatalà\n"
 "Language: ca@valencia\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 1.16.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: data/org.gnome.Calendar.desktop.in.in:2
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:13
@@ -60,8 +60,7 @@ msgstr "Tipus de la vista activa"
 
 #: data/org.gnome.calendar.gschema.xml.in:17
 msgid "Type of the active window view, default value is: monthly view"
-msgstr ""
-"Tipus de vista de la finestra activa. El valor per defecte és per mesos."
+msgstr "Tipus de vista de la finestra activa. El valor per defecte és per mesos"
 
 #: data/org.gnome.calendar.gschema.xml.in:21
 msgid "Weather Service Configuration"
@@ -668,7 +667,7 @@ msgstr "Edita l'hora"
 
 #: src/gui/event-editor/gcal-date-time-chooser.blp:55
 msgid ":"
-msgstr "."
+msgstr ":"
 
 #: src/gui/event-editor/gcal-date-time-chooser.blp:73
 #: src/gui/event-editor/gcal-date-time-chooser.c:208
@@ -738,7 +737,7 @@ msgstr "Edita una cita"
 #: src/gui/event-editor/gcal-notes-section.blp:40
 #: src/gui/event-editor/gcal-notes-section.blp:69
 msgid "Notes"
-msgstr "Anotacions"
+msgstr "Notes"
 
 #: src/gui/event-editor/gcal-organizer-row.blp:5
 msgid "Organizer"
@@ -857,7 +856,7 @@ msgstr "Nombre d'ocurrències"
 
 #: src/gui/event-editor/gcal-schedule-section.blp:93
 msgid "Until Date"
-msgstr "Fins a una dara"
+msgstr "Fins a una data"
 
 #: src/gui/event-editor/gcal-schedule-section.blp:116
 msgid "End Repeat Date"
@@ -916,7 +915,11 @@ msgstr "Copyright © 2012–%d els autors del Calendari"
 
 #: src/gui/gcal-application.c:242
 msgid "translator-credits"
-msgstr "Jordi Mas i Hernàndez <jmas@softcatala.org>, 2013-2017"
+msgstr ""
+"Jordi Mas i Hernàndez <jmas@softcatala.org>, 2013-2025\n"
+"Miquel-Àngel Burgos i Fradeja <miquel.angel.burgos@gmail.com>, 2020\n"
+"Victor Dargallo <victordargallo@disroot.org>\n"
+"Xavi Ivars <xavi.ivars@gmail.com>, 2026"
 
 #: src/gui/gcal-application.c:247 src/gui/gcal-window.blp:391
 msgid "Weather"
@@ -953,51 +956,51 @@ msgstr "Obri la ubicació"
 
 #: src/gui/gcal-event-popover.c:125 src/gui/gcal-quick-add-popover.c:199
 msgid "January"
-msgstr "gener"
+msgstr "Gener"
 
 #: src/gui/gcal-event-popover.c:126 src/gui/gcal-quick-add-popover.c:200
 msgid "February"
-msgstr "febrer"
+msgstr "Febrer"
 
 #: src/gui/gcal-event-popover.c:127 src/gui/gcal-quick-add-popover.c:201
 msgid "March"
-msgstr "març"
+msgstr "Març"
 
 #: src/gui/gcal-event-popover.c:128 src/gui/gcal-quick-add-popover.c:202
 msgid "April"
-msgstr "abril"
+msgstr "Abril"
 
 #: src/gui/gcal-event-popover.c:129 src/gui/gcal-quick-add-popover.c:203
 msgid "May"
-msgstr "maig"
+msgstr "Maig"
 
 #: src/gui/gcal-event-popover.c:130 src/gui/gcal-quick-add-popover.c:204
 msgid "June"
-msgstr "juny"
+msgstr "Juny"
 
 #: src/gui/gcal-event-popover.c:131 src/gui/gcal-quick-add-popover.c:205
 msgid "July"
-msgstr "juliol"
+msgstr "Juliol"
 
 #: src/gui/gcal-event-popover.c:132 src/gui/gcal-quick-add-popover.c:206
 msgid "August"
-msgstr "agost"
+msgstr "Agost"
 
 #: src/gui/gcal-event-popover.c:133 src/gui/gcal-quick-add-popover.c:207
 msgid "September"
-msgstr "setembre"
+msgstr "Setembre"
 
 #: src/gui/gcal-event-popover.c:134 src/gui/gcal-quick-add-popover.c:208
 msgid "October"
-msgstr "octubre"
+msgstr "Octubre"
 
 #: src/gui/gcal-event-popover.c:135 src/gui/gcal-quick-add-popover.c:209
 msgid "November"
-msgstr "novembre"
+msgstr "Novembre"
 
 #: src/gui/gcal-event-popover.c:136 src/gui/gcal-quick-add-popover.c:210
 msgid "December"
-msgstr "desembre"
+msgstr "Desembre"
 
 #: src/gui/gcal-event-popover.c:161
 #, c-format
@@ -1057,7 +1060,7 @@ msgstr "Ahir"
 #: src/gui/gcal-event-popover.c:219 src/gui/gcal-event-popover.c:333
 #, c-format
 msgid "%1$s %2$d"
-msgstr "%1$s %2$d"
+msgstr "%2$d %1$s"
 
 #.
 #. * Translators: %1$s is a month name (e.g. November), %2$d is the day
@@ -1236,7 +1239,7 @@ msgstr "fins diumenge que ve"
 #: src/gui/gcal-quick-add-popover.c:218
 #, c-format
 msgid "from Today"
-msgstr "des d'hui"
+msgstr "des de hui"
 
 #: src/gui/gcal-quick-add-popover.c:222
 #, c-format
@@ -1465,7 +1468,7 @@ msgstr "_Agenda"
 
 #: src/gui/gcal-window.blp:286
 msgid "_Today"
-msgstr "_Avui"
+msgstr "_Hui"
 
 #: src/gui/gcal-window.blp:290
 msgid "Go to Today"
@@ -1738,7 +1741,7 @@ msgstr ""
 
 #: src/utils/gcal-utils.c:1296
 msgid "_Only This Event"
-msgstr "_Només esta cita"
+msgstr "_Només aquesta cita"
 
 #: src/utils/gcal-utils.c:1302
 msgid "_Subsequent Events"
