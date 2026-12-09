@@ -47,7 +47,7 @@ struct _GcalScheduleSection
   GtkWidget           *number_of_occurrences_row;
   GtkWidget           *repeat_combo;
   GtkWidget           *repeat_duration_combo;
-  GtkWidget           *until_date_selector;
+  GtkWidget           *until_date_row;
 };
 
 /* Desired state of the widgets, computed from GcalEventSchedule.
@@ -261,7 +261,7 @@ update_widgets (GcalScheduleSection *self,
 {
   g_signal_handlers_block_by_func (self->schedule_type_stack, on_schedule_type_changed_cb, self);
   g_signal_handlers_block_by_func (self->number_of_occurrences_row, on_number_of_occurrences_changed_cb, self);
-  g_signal_handlers_block_by_func (self->until_date_selector, on_until_date_changed_cb, self);
+  g_signal_handlers_block_by_func (self->until_date_row, on_until_date_changed_cb, self);
   block_date_signals (self);
 
   adw_view_stack_set_visible_child_name (self->schedule_type_stack,
@@ -289,11 +289,9 @@ update_widgets (GcalScheduleSection *self,
   adw_combo_row_set_selected (ADW_COMBO_ROW (self->repeat_combo), state->recurrence.frequency);
   adw_combo_row_set_selected (ADW_COMBO_ROW (self->repeat_duration_combo), state->recurrence.limit_type);
 
-  gtk_widget_set_visible (self->until_date_selector, state->recurrence.until_date_visible);
   if (state->recurrence.until_date_visible)
-    {
-      gcal_date_selector_set_date (GCAL_DATE_SELECTOR (self->until_date_selector), state->recurrence.limit_until);
-    }
+    gcal_date_chooser_row_set_date (GCAL_DATE_CHOOSER_ROW (self->until_date_row), state->recurrence.limit_until);
+  gtk_widget_set_visible (self->until_date_row, state->recurrence.until_date_visible);
 
   if (state->recurrence.number_of_occurrences_visible)
     {
@@ -303,7 +301,7 @@ update_widgets (GcalScheduleSection *self,
   gtk_widget_set_visible (self->number_of_occurrences_row, state->recurrence.number_of_occurrences_visible);
 
   unblock_date_signals (self);
-  g_signal_handlers_unblock_by_func (self->until_date_selector, on_until_date_changed_cb, self);
+  g_signal_handlers_unblock_by_func (self->until_date_row, on_until_date_changed_cb, self);
   g_signal_handlers_unblock_by_func (self->number_of_occurrences_row, on_number_of_occurrences_changed_cb, self);
   g_signal_handlers_unblock_by_func (self->schedule_type_stack, on_schedule_type_changed_cb, self);
 }
@@ -426,7 +424,7 @@ on_number_of_occurrences_changed_cb (GcalScheduleSection *self)
 static void
 on_until_date_changed_cb (GcalScheduleSection *self)
 {
-  GDateTime *until = gcal_date_selector_get_date (GCAL_DATE_SELECTOR (self->until_date_selector));
+  GDateTime *until = gcal_date_chooser_row_get_date (GCAL_DATE_CHOOSER_ROW (self->until_date_row));
   GcalEventSchedule *updated = gcal_event_schedule_set_recurrence_until (self->values, until);
   update_from_event_schedule (self, updated);
 }
@@ -554,7 +552,7 @@ gcal_schedule_section_class_init (GcalScheduleSectionClass *klass)
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, number_of_occurrences_row);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, repeat_combo);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, repeat_duration_combo);
-  gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, until_date_selector);
+  gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, until_date_row);
 
   gtk_widget_class_bind_template_callback (widget_class, on_start_date_changed_cb);
   gtk_widget_class_bind_template_callback (widget_class, on_end_date_changed_cb);
