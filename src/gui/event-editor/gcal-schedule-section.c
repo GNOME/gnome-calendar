@@ -44,7 +44,7 @@ struct _GcalScheduleSection
   GcalDateChooserRow  *end_date_row;
   GcalDateTimeChooser *start_date_time_chooser;
   GcalDateTimeChooser *end_date_time_chooser;
-  GtkWidget           *number_of_occurrences_spin;
+  GtkWidget           *number_of_occurrences_row;
   GtkWidget           *repeat_combo;
   GtkWidget           *repeat_duration_combo;
   GtkWidget           *until_date_selector;
@@ -260,7 +260,7 @@ update_widgets (GcalScheduleSection *self,
                 WidgetState         *state)
 {
   g_signal_handlers_block_by_func (self->schedule_type_stack, on_schedule_type_changed_cb, self);
-  g_signal_handlers_block_by_func (self->number_of_occurrences_spin, on_number_of_occurrences_changed_cb, self);
+  g_signal_handlers_block_by_func (self->number_of_occurrences_row, on_number_of_occurrences_changed_cb, self);
   g_signal_handlers_block_by_func (self->until_date_selector, on_until_date_changed_cb, self);
   block_date_signals (self);
 
@@ -295,16 +295,16 @@ update_widgets (GcalScheduleSection *self,
       gcal_date_selector_set_date (GCAL_DATE_SELECTOR (self->until_date_selector), state->recurrence.limit_until);
     }
 
-  gtk_widget_set_visible (self->number_of_occurrences_spin, state->recurrence.number_of_occurrences_visible);
   if (state->recurrence.number_of_occurrences_visible)
     {
       g_print ("update widgets: limit_count = %u\n", state->recurrence.limit_count);
-      gtk_spin_button_set_value (GTK_SPIN_BUTTON (self->number_of_occurrences_spin), state->recurrence.limit_count);
+      adw_spin_row_set_value (ADW_SPIN_ROW (self->number_of_occurrences_row), state->recurrence.limit_count);
     }
+  gtk_widget_set_visible (self->number_of_occurrences_row, state->recurrence.number_of_occurrences_visible);
 
   unblock_date_signals (self);
   g_signal_handlers_unblock_by_func (self->until_date_selector, on_until_date_changed_cb, self);
-  g_signal_handlers_unblock_by_func (self->number_of_occurrences_spin, on_number_of_occurrences_changed_cb, self);
+  g_signal_handlers_unblock_by_func (self->number_of_occurrences_row, on_number_of_occurrences_changed_cb, self);
   g_signal_handlers_unblock_by_func (self->schedule_type_stack, on_schedule_type_changed_cb, self);
 }
 
@@ -418,7 +418,7 @@ on_end_date_time_changed_cb (GtkWidget           *widget,
 static void
 on_number_of_occurrences_changed_cb (GcalScheduleSection *self)
 {
-  guint count = gtk_spin_button_get_value_as_int (GTK_SPIN_BUTTON (self->number_of_occurrences_spin));
+  int count = (int) adw_spin_row_get_value (ADW_SPIN_ROW (self->number_of_occurrences_row));
   GcalEventSchedule *updated = gcal_event_schedule_set_recurrence_count (self->values, count);
   update_from_event_schedule (self, updated);
 }
@@ -551,7 +551,7 @@ gcal_schedule_section_class_init (GcalScheduleSectionClass *klass)
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, end_date_row);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, start_date_time_chooser);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, end_date_time_chooser);
-  gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, number_of_occurrences_spin);
+  gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, number_of_occurrences_row);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, repeat_combo);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, repeat_duration_combo);
   gtk_widget_class_bind_template_child (widget_class, GcalScheduleSection, until_date_selector);

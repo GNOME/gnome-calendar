@@ -97,18 +97,12 @@ template $GcalScheduleSection: $GcalEventEditorSection {
       notify::selected-item => $on_repeat_duration_changed_cb();
     }
 
-    Adw.ActionRow {
-      visible: bind number_of_occurrences_spin.visible;
+    Adw.SpinRow number_of_occurrences_row {
       title: _("Number of Occurrences");
-      activatable-widget: number_of_occurrences_spin;
-
-      SpinButton number_of_occurrences_spin {
-        visible: false;
-        numeric: true;
-        adjustment: number_of_occurrences_adjustment;
-        valign: center;
-        value-changed => $on_number_of_occurrences_changed_cb() swapped;
-      }
+      visible: false;
+      numeric: true;
+      adjustment: number_of_occurrences_adjustment;
+      notify::value => $on_number_of_occurrences_changed_cb() swapped;
     }
 
     Adw.ActionRow {
