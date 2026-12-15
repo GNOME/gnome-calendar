@@ -150,7 +150,7 @@ read_variant_from_settings_portal (GcalContext  *self,
 
   if (internal_error) /* `ret` is also NULL in this case */
     {
-      g_propagate_error (error, internal_error);
+      g_propagate_error (error, g_steal_pointer (&internal_error));
       return FALSE;
     }
 

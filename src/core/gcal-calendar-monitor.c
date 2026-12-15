@@ -340,7 +340,7 @@ client_instance_generated_cb (ICalComponent  *icomponent,
   g_clear_object (&ecomponent);
   if (local_error)
     {
-      g_propagate_error (error, local_error);
+      g_propagate_error (error, g_steal_pointer (&local_error));
       return TRUE;
     }
 
