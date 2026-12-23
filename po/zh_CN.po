@@ -5,17 +5,16 @@
 # Cheng Lu <dawndiy.dev@gmail.com>, 2016.
 # Bin Li <binli@gnome.org>, 2016.
 # Qizhi Zhou <zhouqz@yahoo.com>, 2016.
-# Dinzhong Chen <wsxy162@gmail.com>, 2017.
 # Mingcong Bai <jeffbai@aosc.xyz>, 2018.
-# Dingzhong Chen <wsxy162@gmail.com>, 2019.
+# Dingzhong Chen <wsxy162@gmail.com>, 2017-2019.
 # lumingzh <lumingzh@qq.com>, 2022-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-calendar master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
-"POT-Creation-Date: 2026-07-31 09:46+0000\n"
-"PO-Revision-Date: 2026-08-03 09:45+0800\n"
+"POT-Creation-Date: 2026-12-11 12:21+0000\n"
+"PO-Revision-Date: 2026-12-23 09:00+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -24,12 +23,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Launchpad-Export-Date: 2016-03-22 14:52+0000\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 
 #: data/org.gnome.Calendar.desktop.in.in:2
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:13
 #: src/gui/common/gcal-calendar-combo-row.blp:5 src/gui/gcal-window.blp:5
-#: src/gui/gcal-window.c:414 src/main.c:35
+#: src/gui/gcal-window.c:419 src/main.c:36
 msgid "Calendar"
 msgstr "日历"
 
@@ -64,7 +63,7 @@ msgstr "活动视图类型"
 
 #: data/org.gnome.calendar.gschema.xml.in:17
 msgid "Type of the active window view, default value is: monthly view"
-msgstr "活动窗口视图类型，默认值为：月份视图"
+msgstr "当前窗口视图类型，默认值：月视图"
 
 #: data/org.gnome.calendar.gschema.xml.in:21
 msgid "Weather Service Configuration"
@@ -84,6 +83,14 @@ msgstr "周网格的缩放级别"
 msgid "The current zoom level of the week grid"
 msgstr "周网格的当前缩放级别"
 
+#: data/org.gnome.calendar.gschema.xml.in:32
+msgid "Number of week rows displayed by the Month view"
+msgstr "月视图显示的周行数"
+
+#: data/org.gnome.calendar.gschema.xml.in:33
+msgid "The current number of week rows displayed by the Month view"
+msgstr "月视图当前显示的周行数"
+
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:10
 msgid "The GNOME Project"
 msgstr "GNOME 项目"
@@ -99,8 +106,8 @@ msgid ""
 "meetings and appointments, public events, travel logistics, or other "
 "commitments in your life."
 msgstr ""
-"GNOME 日历是一个帮助您计划并对未来几天和几周的日程安排保持关注的优雅工具，无"
-"论您的月份里是否填满了会面预约、公共事件、旅行规划或您生活中的其他义务。"
+"GNOME 日历是一款简洁好用的工具，帮您规划日程、掌握近期安排，无论您的时间排满"
+"会议、约会、公开活动、出行计划，或是其他个人事务。"
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:22
 msgid ""
@@ -198,7 +205,7 @@ msgstr "事件编辑器"
 
 #. Translators: %1$s is the start date and %2$s is the end date.
 #. Translators: %1$s is the start date, and %2$s. For example: June 21 – November 29, 2022
-#: src/core/gcal-event.c:1937 src/gui/gcal-event-popover.c:422
+#: src/core/gcal-event.c:1944 src/gui/gcal-event-popover.c:422
 #, c-format
 msgid "%1$s – %2$s"
 msgstr "%1$s – %2$s"
@@ -207,13 +214,13 @@ msgstr "%1$s – %2$s"
 #. * Translators: %1$s is the start date, %2$s is the start time,
 #. * %3$s is the end date, and %4$s is the end time.
 #.
-#: src/core/gcal-event.c:1945
+#: src/core/gcal-event.c:1952
 #, c-format
 msgid "%1$s %2$s – %3$s %4$s"
 msgstr "%1$s %2$s – %3$s %4$s"
 
 #. Translators: %1$s is a date, %2$s is the start hour, and %3$s is the end hour
-#: src/core/gcal-event.c:1961
+#: src/core/gcal-event.c:1968
 #, c-format
 msgid "%1$s, %2$s – %3$s"
 msgstr "%1$s，%2$s – %3$s"
@@ -235,23 +242,35 @@ msgid "Calendar Settings"
 msgstr "日历设置"
 
 #: src/gui/calendar-management/gcal-calendars-page.blp:5
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:90
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:65
 msgid "Calendars"
 msgstr "日历"
 
-#: src/gui/calendar-management/gcal-calendars-page.blp:37
-msgid "_Add Calendar"
-msgstr "添加日历(_A)"
+#: src/gui/calendar-management/gcal-calendars-page.blp:14
+#: src/gui/calendar-management/gcal-new-local-calendar-page.c:72
+#: src/gui/calendar-management/gcal-new-online-calendar-page.c:93
+#, c-format
+msgid "Add Calendar"
+msgid_plural "Add %1$u Calendars"
+msgstr[0] "添加 %1$u 个日历"
+
+#: src/gui/calendar-management/gcal-calendars-page.blp:18
+msgid "New Local Calendar…"
+msgstr "新建本地日历…"
+
+#: src/gui/calendar-management/gcal-calendars-page.blp:19
+msgid "Add Remote Calendar…"
+msgstr "添加远程日历…"
 
 #. Create the new toast
 #. TRANSLATORS: %s is a calendar name.
-#: src/gui/calendar-management/gcal-calendars-page.c:349
+#: src/gui/calendar-management/gcal-calendars-page.c:356
 #, c-format
 msgid "Calendar “%s” removed"
 msgstr "日历“%s”已移除"
 
-#: src/gui/calendar-management/gcal-calendars-page.c:354
-#: src/gui/gcal-window.c:1020
+#: src/gui/calendar-management/gcal-calendars-page.c:361
+#: src/gui/gcal-window.c:1044
 msgid "_Undo"
 msgstr "撤消(_U)"
 
@@ -276,12 +295,12 @@ msgid "Location"
 msgstr "位置"
 
 #: src/gui/calendar-management/gcal-edit-calendar-page.blp:54
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:20
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:20
 msgid "Calendar Name"
 msgstr "日历名称"
 
 #: src/gui/calendar-management/gcal-edit-calendar-page.blp:58
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:25
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:25
 msgid "Color"
 msgstr "颜色"
 
@@ -309,19 +328,28 @@ msgstr "位于本机"
 msgid "Export Calendar"
 msgstr "导出日历"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:5
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:5
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:5
 msgid "New Calendar"
 msgstr "新建日历"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:17
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:17
 msgid "Create a Local Calendar"
 msgstr "创建本地日历"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:42
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:44
+#: src/gui/calendar-management/gcal-new-local-calendar-page.c:79
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:105
+#: src/gui/calendar-management/gcal-new-online-calendar-page.c:100
+msgctxt "button"
+msgid "Add Calendar"
+msgstr "添加日历"
+
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:17
 msgid "Connect to an Online Calendar"
 msgstr "连接至在线日历"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:50
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:25
 msgid ""
 "HTTPS, CalDAV, or Webcal URLs are supported. Online calendars that can only "
 "be updated by the provider will be added as read-only."
@@ -329,71 +357,59 @@ msgstr ""
 "支持 HTTPS、CalDAV 或 Webcal 地址。仅能由提供者更新的在线日历将添加为只读日"
 "历。"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:111
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:86
 msgid ""
 "If the calendar belongs to one of your online accounts, you can add it "
 "through the <a href=\"GOA\">online account settings</a>."
 msgstr ""
 "如果日历属于您的在线账户，可以通过<a href=\"GOA\">在线账户设置</a>来添加。"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:130
-#: src/gui/calendar-management/gcal-new-calendar-page.c:116
-msgctxt "button"
-msgid "Add Calendar"
-msgstr "添加日历"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:145
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:120
 msgid "Credentials"
 msgstr "凭据"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:151
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:126
 msgid "User"
 msgstr "用户"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:155
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:130
 msgid "Password"
 msgstr "密码"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:165
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:140
 #: src/gui/event-editor/gcal-event-editor-dialog.blp:18
-#: src/gui/importer/gcal-import-dialog.blp:18 src/utils/gcal-utils.c:1295
+#: src/gui/importer/gcal-import-dialog.blp:18 src/utils/gcal-utils.c:879
 msgid "_Cancel"
 msgstr "取消(_C)"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:166
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:141
 msgid "_Connect"
 msgstr "连接(_C)"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:109
-#, c-format
-msgid "Add Calendar"
-msgid_plural "Add %1$u Calendars"
-msgstr[0] "添加 %1$u 个日历"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.c:324
+#: src/gui/calendar-management/gcal-new-online-calendar-page.c:271
 msgid "The URL you have entered appears to be invalid."
 msgstr "您输入的 URL 似乎是无效的。"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:379
+#: src/gui/calendar-management/gcal-new-online-calendar-page.c:321
 msgid "A valid user and password are required to connect to this calendar."
-msgstr "连接至该日历需要有效的用户和密码。"
+msgstr "连接此日历需要有效的用户名和密码。"
 
 #: src/gui/common/gcal-calendar-row.c:72
 msgid "This calendar is hidden"
 msgstr "此日历是隐藏的"
 
 #: src/gui/common/gcal-date-chooser.blp:15
-#: src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:408
+#: src/gui/common/gcal-date-chooser.blp:54 src/gui/gcal-window.c:413
 msgid "Month"
 msgstr "月"
 
 #: src/gui/common/gcal-date-chooser.blp:16
-#: src/gui/common/gcal-date-chooser.blp:56 src/gui/gcal-window.c:253
+#: src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:260
 msgid "Previous Month"
 msgstr "上个月"
 
 #: src/gui/common/gcal-date-chooser.blp:17
-#: src/gui/common/gcal-date-chooser.blp:57 src/gui/gcal-window.c:284
+#: src/gui/common/gcal-date-chooser.blp:56 src/gui/gcal-window.c:291
 msgid "Next Month"
 msgstr "下个月"
 
@@ -417,43 +433,43 @@ msgstr "下一年"
 #. * Please make sure these abbreviations match GNOME Shell's
 #. * abbreviations for your language.
 #.
-#: src/gui/common/gcal-date-chooser.c:333
+#: src/gui/common/gcal-date-chooser.c:332
 msgctxt "grid sunday"
 msgid "S"
 msgstr "日"
 
 #. Translators: Calendar grid abbreviation for Monday
-#: src/gui/common/gcal-date-chooser.c:338
+#: src/gui/common/gcal-date-chooser.c:337
 msgctxt "grid monday"
 msgid "M"
 msgstr "一"
 
 #. Translators: Calendar grid abbreviation for Tuesday
-#: src/gui/common/gcal-date-chooser.c:343
+#: src/gui/common/gcal-date-chooser.c:342
 msgctxt "grid tuesday"
 msgid "T"
 msgstr "二"
 
 #. Translators: Calendar grid abbreviation for Wednesday
-#: src/gui/common/gcal-date-chooser.c:348
+#: src/gui/common/gcal-date-chooser.c:347
 msgctxt "grid wednesday"
 msgid "W"
 msgstr "三"
 
 #. Translators: Calendar grid abbreviation for Thursday
-#: src/gui/common/gcal-date-chooser.c:353
+#: src/gui/common/gcal-date-chooser.c:352
 msgctxt "grid thursday"
 msgid "T"
 msgstr "四"
 
 #. Translators: Calendar grid abbreviation for Friday
-#: src/gui/common/gcal-date-chooser.c:358
+#: src/gui/common/gcal-date-chooser.c:357
 msgctxt "grid friday"
 msgid "F"
 msgstr "五"
 
 #. Translators: Calendar grid abbreviation for Saturday
-#: src/gui/common/gcal-date-chooser.c:363
+#: src/gui/common/gcal-date-chooser.c:362
 msgctxt "grid saturday"
 msgid "S"
 msgstr "六"
@@ -677,7 +693,7 @@ msgstr "完成(_D)"
 
 #: src/gui/event-editor/gcal-event-editor-dialog.blp:36
 msgid "This event is in a read-only calendar. It cannot be edited or deleted."
-msgstr "此事件在只读日历中。无法编辑或删除。"
+msgstr "此事件位于只读日历中，无法编辑或删除。"
 
 #: src/gui/event-editor/gcal-event-editor-dialog.blp:60
 msgid "Reminders"
@@ -702,6 +718,10 @@ msgstr "事件详情"
 #: src/gui/event-editor/gcal-event-editor-dialog.c:159
 msgid "Edit Event"
 msgstr "编辑事件"
+
+#: src/gui/event-editor/gcal-notes-section.blp:9
+msgid "Notes"
+msgstr "备注"
 
 #: src/gui/event-editor/gcal-organizer-row.blp:5
 msgid "Organizer"
@@ -814,7 +834,7 @@ msgid "Forever"
 msgstr "总是"
 
 #: src/gui/event-editor/gcal-schedule-section.blp:92
-#: src/gui/event-editor/gcal-schedule-section.blp:102
+#: src/gui/event-editor/gcal-schedule-section.blp:101
 msgid "Number of Occurrences"
 msgstr "重复次数"
 
@@ -822,7 +842,7 @@ msgstr "重复次数"
 msgid "Until Date"
 msgstr "截止日期"
 
-#: src/gui/event-editor/gcal-schedule-section.blp:116
+#: src/gui/event-editor/gcal-schedule-section.blp:109
 msgid "End Repeat Date"
 msgstr "结束重复日期"
 
@@ -852,52 +872,60 @@ msgstr "搜索时区"
 msgid "%1$s, %2$s"
 msgstr "%1$s, %2$s"
 
-#: src/gui/gcal-application.c:58
+#: src/gui/gcal-application.c:68
 msgid "Quit GNOME Calendar"
 msgstr "退出 GNOME 日历"
 
-#: src/gui/gcal-application.c:63
+#: src/gui/gcal-application.c:73
 msgid "Display version number"
 msgstr "显示版本号"
 
-#: src/gui/gcal-application.c:68
-msgid "Enable debug messages"
-msgstr "显示调试消息"
+#: src/gui/gcal-application.c:78
+msgid "Increase verbosity level. Can be used multiple times."
+msgstr "提高日志详细级别，可同时使用多个以提高级别。"
 
-#: src/gui/gcal-application.c:73
+#: src/gui/gcal-application.c:83
 msgid "Open calendar on the passed date"
 msgstr "打开日历显示过去的日期"
 
-#: src/gui/gcal-application.c:78
+#: src/gui/gcal-application.c:88
 msgid "Open calendar showing the passed event"
 msgstr "打开日历显示过去的事件"
 
-#: src/gui/gcal-application.c:144
+#: src/gui/gcal-application.c:154
 #, c-format
 msgid "Copyright © 2012–%d The Calendar authors"
 msgstr "版权所有 © 2012–%d 日历的作者们"
 
-#: src/gui/gcal-application.c:242
+#: src/gui/gcal-application.c:252
 msgid "translator-credits"
 msgstr ""
-"tuhaihe <1132321739qq@gmail.com>, 2013, 2020\n"
-"Cheng Lu <dawndiy.dev@gmail.com>, 2016\n"
-"Bin Li <binli@gnome.org>, 2016\n"
-"Qizhi Zhou <zhouqz@yahoo.com>, 2016\n"
-"Mingcong Bai <jeffbai@aosc.io>, 2018\n"
-"Dinzhong Chen <wsxy162@gmail.com>, 2017, 2019\n"
-"lumingzh <lumingzh@qq.com>, 2022-2026"
+"tuhaihe <1132321739qq@gmail.com>, 2013.\n"
+"Cheng Lu <dawndiy.dev@gmail.com>, 2016.\n"
+"Bin Li <binli@gnome.org>, 2016.\n"
+"Qizhi Zhou <zhouqz@yahoo.com>, 2016.\n"
+"Mingcong Bai <jeffbai@aosc.xyz>, 2018.\n"
+"Dingzhong Chen <wsxy162@gmail.com>, 2017-2019.\n"
+"lumingzh <lumingzh@qq.com>, 2022-2026."
 
-#: src/gui/gcal-application.c:246 src/gui/gcal-window.blp:391
+#: src/gui/gcal-application.c:257 src/gui/gcal-window.blp:406
 msgid "Weather"
 msgstr "天气"
+
+#: src/gui/gcal-calendar-navigation-button.blp:13
+msgid "_Choose Date"
+msgstr "选择日期(_C)"
+
+#: src/gui/gcal-calendar-navigation-button.blp:16
+msgid "Choose a Date"
+msgstr "选择日期"
 
 #.
 #. * Translators: %OB is the month name and %Y is the year.
 #. * More formats can be found on the doc:
 #. * https://docs.gtk.org/glib/method.DateTime.format.html
 #.
-#: src/gui/gcal-calendar-navigation-button.c:106
+#: src/gui/gcal-calendar-navigation-button.c:109
 msgid "%OB %Y"
 msgstr "%Y年 %m月"
 
@@ -1005,17 +1033,17 @@ msgid "%1$s %2$d, %3$d, %4$s"
 msgstr "%1$s %2$d, %3$d, %4$s"
 
 #: src/gui/gcal-event-popover.c:202 src/gui/gcal-event-popover.c:316
-#: src/gui/views/gcal-agenda-view-day-row.c:77
+#: src/gui/views/gcal-agenda-view.c:88
 msgid "Today"
 msgstr "今天"
 
 #: src/gui/gcal-event-popover.c:206 src/gui/gcal-event-popover.c:320
-#: src/gui/gcal-window.c:286 src/gui/views/gcal-agenda-view-day-row.c:79
+#: src/gui/gcal-window.c:293 src/gui/views/gcal-agenda-view.c:90
 msgid "Tomorrow"
 msgstr "明天"
 
 #: src/gui/gcal-event-popover.c:210 src/gui/gcal-event-popover.c:324
-#: src/gui/gcal-window.c:255 src/gui/views/gcal-agenda-view-day-row.c:81
+#: src/gui/gcal-window.c:262 src/gui/views/gcal-agenda-view.c:92
 msgid "Yesterday"
 msgstr "昨天"
 
@@ -1376,11 +1404,11 @@ msgstr "搜索事件"
 msgid "Search events"
 msgstr "搜索事件"
 
-#: src/gui/gcal-search-button.c:169
+#: src/gui/gcal-search-button.c:172
 msgid "No results found"
 msgstr "未发现结果"
 
-#: src/gui/gcal-search-button.c:169
+#: src/gui/gcal-search-button.c:172
 #, c-format
 msgid "One result found"
 msgid_plural "%u results found"
@@ -1403,101 +1431,97 @@ msgstr "自动定位"
 msgid "Search locations"
 msgstr "搜索位置"
 
-#: src/gui/gcal-window.blp:126
+#: src/gui/gcal-window.blp:146
 msgid "Drop Event Files to Import"
 msgstr "拖放事件文件以导入"
 
-#: src/gui/gcal-window.blp:178
+#: src/gui/gcal-window.blp:198
 msgid "Toggle Sidebar"
 msgstr "开关侧边栏"
 
-#: src/gui/gcal-window.blp:203
+#: src/gui/gcal-window.blp:223
 msgid "Main Menu"
 msgstr "主菜单"
 
-#: src/gui/gcal-window.blp:209
+#: src/gui/gcal-window.blp:229
 msgctxt "tooltip"
 msgid "Search"
 msgstr "搜索"
 
-#: src/gui/gcal-window.blp:224
+#: src/gui/gcal-window.blp:244
 msgid "_Month"
 msgstr "月(_M)"
 
-#: src/gui/gcal-window.blp:238
+#: src/gui/gcal-window.blp:258
 msgid "_Week"
 msgstr "周(_W)"
 
-#: src/gui/gcal-window.blp:251
+#: src/gui/gcal-window.blp:271
 msgid "_Agenda"
 msgstr "日程(_A)"
 
-#: src/gui/gcal-window.blp:286
+#: src/gui/gcal-window.blp:306
 msgid "_Today"
 msgstr "今天(_T)"
 
-#: src/gui/gcal-window.blp:290
+#: src/gui/gcal-window.blp:310
 msgid "Go to Today"
 msgstr "转到今天"
 
-#: src/gui/gcal-window.blp:306
+#: src/gui/gcal-window.blp:326
 msgctxt "tooltip"
 msgid "Add Event"
 msgstr "添加事件"
 
-#: src/gui/gcal-window.blp:312
+#: src/gui/gcal-window.blp:332
 msgid "Manage Calendars"
 msgstr "管理日历"
 
-#: src/gui/gcal-window.blp:374
+#: src/gui/gcal-window.blp:394
 msgid "_Synchronize Calendars"
 msgstr "同步日历(_S)"
 
-#: src/gui/gcal-window.blp:381
+#: src/gui/gcal-window.blp:401
 msgid "_Date & Time Settings…"
 msgstr "日期和时间设置(_D)…"
 
-#: src/gui/gcal-window.blp:386
-msgid "_Online Accounts…"
-msgstr "在线账户(_O)…"
-
-#: src/gui/gcal-window.blp:401
+#: src/gui/gcal-window.blp:416
 msgid "_Keyboard Shortcuts"
 msgstr "键盘快捷键(_K)"
 
-#: src/gui/gcal-window.blp:406
+#: src/gui/gcal-window.blp:421
 msgid "_About Calendar"
 msgstr "关于日历(_A)"
 
-#: src/gui/gcal-window.c:251
+#: src/gui/gcal-window.c:258
 msgid "Previous Week"
 msgstr "上周"
 
-#: src/gui/gcal-window.c:282
+#: src/gui/gcal-window.c:289
 msgid "Next Week"
 msgstr "下周"
 
-#: src/gui/gcal-window.c:405
+#: src/gui/gcal-window.c:410
 msgid "Week"
 msgstr "周"
 
-#: src/gui/gcal-window.c:411
+#: src/gui/gcal-window.c:416
 msgid "Agenda"
 msgstr "日程"
 
-#: src/gui/gcal-window.c:1018
+#: src/gui/gcal-window.c:1042
 msgid "Another event deleted"
 msgstr "另一个事件已删除"
 
-#: src/gui/gcal-window.c:1018
+#: src/gui/gcal-window.c:1042
 msgid "Event deleted"
 msgstr "事件已删除"
 
-#: src/gui/gcal-window.c:1083
+#: src/gui/gcal-window.c:1107
 msgid "Could not import some files: Not ICS files"
 msgstr "无法导入一些文件：不是 ICS 文件"
 
-#: src/gui/gcal-window.c:1088
+#: src/gui/gcal-window.c:1112
 #, c-format
 msgid "Could not import “%s”: Not an ICS file"
 msgstr "无法导入“%s”：不是 ICS 文件"
@@ -1644,24 +1668,30 @@ msgctxt "shortcut dialog"
 msgid "Previous View"
 msgstr "上一视图"
 
-#: src/gui/shortcuts-dialog.blp:84
+#: src/gui/shortcuts-dialog.blp:83
+msgctxt "shortcut dialog"
+msgid "Zoom In"
+msgstr "放大"
+
+#: src/gui/shortcuts-dialog.blp:88
+msgctxt "shortcut dialog"
+msgid "Zoom Out"
+msgstr "缩小"
+
+#: src/gui/shortcuts-dialog.blp:94
 msgctxt "shortcut dialog"
 msgid "View"
 msgstr "视图"
 
-#: src/gui/shortcuts-dialog.blp:87
+#: src/gui/shortcuts-dialog.blp:97
 msgctxt "shortcut dialog"
 msgid "Month View"
 msgstr "月视图"
 
-#: src/gui/shortcuts-dialog.blp:92
+#: src/gui/shortcuts-dialog.blp:102
 msgctxt "shortcut dialog"
 msgid "Week View"
 msgstr "周视图"
-
-#: src/gui/views/gcal-agenda-view-day-row.blp:25
-msgid "No events"
-msgstr "无事件"
 
 #.
 #. * Translators: %A is the full day name, %B is the month name
@@ -1669,15 +1699,19 @@ msgstr "无事件"
 #. * More formats can be found on the doc:
 #. * https://docs.gtk.org/glib/method.DateTime.format.html
 #.
-#: src/gui/views/gcal-agenda-view-day-row.c:89
+#: src/gui/views/gcal-agenda-view.c:100
 msgid "%A %B %d"
 msgstr "%m月 %d日 %A"
+
+#: src/gui/views/gcal-month-cell.blp:78
+msgid "All Events"
+msgstr "所有事件"
 
 #: src/gui/views/gcal-month-popover.blp:58
 msgid "New Event…"
 msgstr "新建事件…"
 
-#: src/gui/views/gcal-week-header.c:473
+#: src/gui/views/gcal-week-header.c:468
 #, c-format
 msgid "Other event"
 msgid_plural "Other %d events"
@@ -1691,88 +1725,97 @@ msgstr "隐藏附加事件"
 msgid "Show Additional Events"
 msgstr "显示附加事件"
 
-#: src/utils/gcal-utils.c:1291
+#: src/utils/gcal-utils.c:875
 msgid "Modify Multiple Events?"
 msgstr "修改多个事件？"
 
-#: src/utils/gcal-utils.c:1292
+#: src/utils/gcal-utils.c:876
 msgid ""
 "The event you are trying to modify is recurring. The changes you have "
 "selected should be applied to:"
-msgstr "您正在修改的事件是重复事件。您所作的修改会应用到："
+msgstr "您要修改的是重复事件，所选的更改会应用到："
 
-#: src/utils/gcal-utils.c:1296
+#: src/utils/gcal-utils.c:880
 msgid "_Only This Event"
 msgstr "仅此事件(_O)"
 
-#: src/utils/gcal-utils.c:1302
+#: src/utils/gcal-utils.c:886
 msgid "_Subsequent Events"
 msgstr "后续事件(_S)"
 
-#: src/utils/gcal-utils.c:1305
+#: src/utils/gcal-utils.c:889
 msgid "_All Events"
 msgstr "所有事件(_A)"
 
 #. Conferencing
-#: src/utils/gcal-utils.c:1408
+#: src/utils/gcal-utils.c:957
 msgid "BlueJeans"
 msgstr "BlueJeans"
 
-#: src/utils/gcal-utils.c:1409 src/utils/gcal-utils.c:1410
+#: src/utils/gcal-utils.c:958 src/utils/gcal-utils.c:959
 msgid "BigBlueButton"
 msgstr "BigBlueButton"
 
-#: src/utils/gcal-utils.c:1411
+#: src/utils/gcal-utils.c:960
 msgid "Google Meet"
 msgstr "谷歌 Meet"
 
-#: src/utils/gcal-utils.c:1412 src/utils/gcal-utils.c:1413
+#: src/utils/gcal-utils.c:961 src/utils/gcal-utils.c:962
 msgid "Jitsi"
 msgstr "Jitsi"
 
-#: src/utils/gcal-utils.c:1414
+#: src/utils/gcal-utils.c:963
 msgid "Uber Conference"
 msgstr "Uber Conference"
 
-#: src/utils/gcal-utils.c:1415
+#: src/utils/gcal-utils.c:964
 msgid "GNOME Meet"
 msgstr "GNOME Meet"
 
-#: src/utils/gcal-utils.c:1416
+#: src/utils/gcal-utils.c:965
 msgid "Microsoft Teams"
 msgstr "微软 Teams"
 
-#: src/utils/gcal-utils.c:1417
+#: src/utils/gcal-utils.c:966
 msgid "Whereby"
 msgstr "Whereby"
 
-#: src/utils/gcal-utils.c:1418
+#: src/utils/gcal-utils.c:967
 msgid "Webex"
 msgstr "Webex"
 
-#: src/utils/gcal-utils.c:1419
+#: src/utils/gcal-utils.c:968
 msgid "Zoom"
 msgstr "Zoom"
 
 #. Map
-#: src/utils/gcal-utils.c:1422
+#: src/utils/gcal-utils.c:971
 msgid "View Map"
 msgstr "查看地图"
 
-#: src/utils/gcal-utils.c:1423
+#: src/utils/gcal-utils.c:972
 msgid "OpenStreetMap"
 msgstr "OpenStreetMap"
 
-#: src/utils/gcal-utils.c:1424 src/utils/gcal-utils.c:1425
+#: src/utils/gcal-utils.c:973 src/utils/gcal-utils.c:974
 msgid "Google Maps"
 msgstr "谷歌地图"
 
-#: src/utils/gcal-utils.c:1426
+#: src/utils/gcal-utils.c:975
 msgid "Bing Maps"
 msgstr "必应地图"
 
-#~ msgid "Notes"
-#~ msgstr "备注"
+#~ msgid "_Add Calendar"
+#~ msgstr "添加日历(_A)"
+
+#~ msgid "Enable debug messages"
+#~ msgstr "显示调试消息"
+
+#~ msgid "_Online Accounts…"
+#~ msgstr "在线账户(_O)…"
+
+#~ msgid "No events"
+#~ msgstr "无事件"
 
 #~ msgid "On-going"
 #~ msgstr "进行中"
@@ -1857,9 +1900,6 @@ msgstr "必应地图"
 
 #~ msgid "Calendar files"
 #~ msgstr "日历文件"
-
-#~ msgid "_Add Calendar…"
-#~ msgstr "添加日历(_A)…"
 
 #~ msgid "No event information"
 #~ msgstr "无事件信息"
