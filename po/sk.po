@@ -1,15 +1,16 @@
-# Slovak translation for gnome-calendar.
-# Copyright (C) 2015 gnome-calendar's COPYRIGHT HOLDER
-# This file is distributed under the same license as the gnome-calendar package.
-# Dušan Kazik <prescott66@gmail.com>, 2015-2022.
-# Jose Riha <jose1711@gmail.com>, 2024.
+# Slovak translation for gnome-contacts.
+# Copyright (C) 2011-2013 Free Software Foundation, Inc.
+# This file is distributed under the same license as the gnome-contacts package.
+# Pavol Klačanský <pavol@klacansky.com>, 2011.
+# Marián Čavojský <cavo+gnomel10n@cavo.sk>, 2011-2013.
+# Dušan Kazik <prescott66@gmail.com>, 2015-2021.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-calendar master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
-"POT-Creation-Date: 2026-03-14 15:24+0000\n"
-"PO-Revision-Date: 2026-04-21 11:18+0200\n"
+"Project-Id-Version: gnome-contacts\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-contacts/issues\n"
+"POT-Creation-Date: 2026-09-13 08:44+0000\n"
+"PO-Revision-Date: 2026-04-24 13:03+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -17,2107 +18,1473 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.9\n"
 
-#: data/org.gnome.Calendar.desktop.in.in:2
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:13
-#: src/gui/common/gcal-calendar-combo-row.blp:5 src/gui/gcal-window.blp:5
-#: src/gui/gcal-window.c:417 src/main.c:35
-msgid "Calendar"
-msgstr "Kalendár"
+# desktop entry name
+#: data/org.gnome.Contacts.desktop.in.in:2
+#: data/org.gnome.Contacts.metainfo.xml.in.in:6
+#: data/ui/contacts-main-window.blp:135 src/contacts-app.vala:249
+#: src/contacts-main-window.vala:183 src/contacts-main-window.vala:206
+msgid "Contacts"
+msgstr "Kontakty"
 
-#: data/org.gnome.Calendar.desktop.in.in:3
-msgid "Access and manage your calendars"
-msgstr "Zobrazujte a spravujte svoje kalendáre"
+# placeholder
+#: data/org.gnome.Contacts.desktop.in.in:3
+#: data/org.gnome.Contacts.metainfo.xml.in.in:7
+msgid "Manage your contacts"
+msgstr "Spravujte vaše kontakty"
 
+# desktop entry keywords
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Calendar.desktop.in.in:12
-msgid "Calendar;Event;Reminder;"
-msgstr "kalendár;udalosť;pripomienka;pripomenutie;"
+#: data/org.gnome.Contacts.desktop.in.in:5
+msgid "friends;address book;"
+msgstr "priatelia;adresár kontaktov;"
 
-#: data/org.gnome.calendar.gschema.xml.in:6
-msgid "Window maximized"
-msgstr "Maximalizované okno"
-
-#: data/org.gnome.calendar.gschema.xml.in:7
-msgid "Window maximized state"
-msgstr "Maximalizovaný stav okna"
-
-#: data/org.gnome.calendar.gschema.xml.in:11
-msgid "Window size"
-msgstr "Veľkosť okna"
-
-#: data/org.gnome.calendar.gschema.xml.in:12
-msgid "Window size (width and height)."
-msgstr "Veľkosť okna (šírka a výška)."
-
-#: data/org.gnome.calendar.gschema.xml.in:16
-msgid "Type of the active view"
-msgstr "Typ aktívneho zobrazenia"
-
-#: data/org.gnome.calendar.gschema.xml.in:17
-msgid "Type of the active window view, default value is: monthly view"
-msgstr ""
-"Typ zobrazenia aktívneho okna, predvolená hodnota je monthly view (zobrazenie mesiaca)"
-
-#: data/org.gnome.calendar.gschema.xml.in:21
-msgid "Weather Service Configuration"
-msgstr "Konfigurácia služby počasia"
-
-#: data/org.gnome.calendar.gschema.xml.in:22
+#: data/org.gnome.Contacts.metainfo.xml.in.in:9
 msgid ""
-"Whether weather reports are shown, automatic locations are used and a "
-"location-name"
+"Contacts keeps and organize your contacts information. You can create, edit, "
+"delete and link together pieces of information about your contacts. Contacts "
+"aggregates the details from all your sources providing a centralized place "
+"for managing your contacts."
 msgstr ""
-"Či majú byť zobrazené hlásenia o počasí, použité automatické polohy a názvy "
-"umiestnení"
+"Aplikácia Kontakty udržiava a organizuje informácie o vašich kontaktoch. "
+"Môžete vytvárať, upravovať, mazať a spájať informácie o vašich kontaktoch. "
+"Aplikácia Kontakty zhromažďuje podrobnosti zo všetkých vašich zdrojov a "
+"umožňuje centralizovanú správu kontaktov."
 
-#: data/org.gnome.calendar.gschema.xml.in:26
-msgid "Zoom level of the week grid"
-msgstr "Úroveň priblíženia mriežky týždňa"
-
-#: data/org.gnome.calendar.gschema.xml.in:27
-msgid "The current zoom level of the week grid"
-msgstr "Aktuálna úroveň priblíženia mriežky týždňa"
-
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:14
-msgid "Manage your schedule"
-msgstr "Spravujte svoj rozvrh"
-
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:17
+#: data/org.gnome.Contacts.metainfo.xml.in.in:15
 msgid ""
-"GNOME Calendar is an elegant tool to help you plan and stay on top of your "
-"schedule for upcoming days and weeks, whether your months are filled with "
-"meetings and appointments, public events, travel logistics, or other "
-"commitments in your life."
+"Contacts will also integrate with online address books and automatically "
+"link contacts from different online sources."
 msgstr ""
-"Kalendár GNOME je elegantný nástroj, ktorý vám pomôže s plánovaním a "
-"udržaním prehľadu o vašich aktivitách v nadchádzajúcich dňoch a týždňoch, či "
-"už sú vaše mesiace plné stretnutí, verejných udalostí, cestovnej logistiky "
-"alebo iných záväzkov vo vašom živote."
+"Aplikácia Kontakty sa dokáže spojiť s mnohými adresárovými službami a dokáže "
+"prepájať kontakty z viacerých zdrojov."
 
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:22
-msgid ""
-"Easily create and manage unlimited calendars and events with GNOME "
-"Calendar's infinite scrolling month view, week timetable, and scheduling "
-"list view."
-msgstr ""
-"Jednoducho vytvárajte a spravujte neobmedzené množstvo kalendárov a udalosti "
-"pomocou nekonečného rolovacieho zobrazenia mesiaca, týždenného rozvrhu a "
-"zoznamu rozvrhov Kalendára GNOME."
+#: data/org.gnome.Contacts.metainfo.xml.in.in:22
+msgid "Contacts with no contacts"
+msgstr "Aplikácia Kontakty bez kontaktov"
 
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:26
-msgid ""
-"Integrating the latest GNOME technologies and design best practices, GNOME "
-"Calendar builds on top of the mature Evolution data server to manage large "
-"quantities of events and to provide integration with other applications. You "
-"can add calendars from various online calendaring services (like NextCloud, "
-"Google Calendar, and CalDAV / WebDAV servers), enabling you to synchronize "
-"your events across multiple devices and platforms. GNOME Calendar also "
-"supports local and offline calendaring, so you can use it anywhere and "
-"anytime while travelling (or after civilization's collapse.)"
-msgstr ""
-"Kalendár GNOME integruje najnovšie technológie GNOME a osvedčené postupy "
-"návrhu. Je postavený na vyspelom dátovom serveri Evolution, vďaka čomu "
-"dokáže spracovávať veľké množstvo udalostí a poskytovať integráciu s ďalšími "
-"aplikáciami. Môžete pridávať kalendáre z rôznych kalendárových služieb (ako "
-"napríklad Nextcloud, Google Calendar a servery CalDAV/WebDAV), čo vám "
-"umožňuje synchronizovať vaše udalosti medzi viacerými zariadeniami a "
-"platformami. Kalendár GNOME tiež podporuje miestny a offline kalendár, takže "
-"ho môžete používať kdekoľvek a kedykoľvek na cestách (alebo po rozpade "
-"civilizácie.)"
+#: data/org.gnome.Contacts.metainfo.xml.in.in:26
+msgid "Contacts filled with contacts"
+msgstr "Aplikácia Kontakty s kontaktmi"
 
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:63
-msgid "Month view"
-msgstr "Prehľad mesiaca"
+# notification label
+#: data/org.gnome.Contacts.metainfo.xml.in.in:30
+msgid "Contacts in selection mode"
+msgstr "Aplikácia Kontakty v režime výberu"
 
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:67
-msgid "Week view"
-msgstr "Prehľad týždňa"
+# desktop entry name
+#: data/org.gnome.Contacts.metainfo.xml.in.in:34
+msgid "Contacts setup view"
+msgstr "Zobrazenie nastavenia aplikácie Kontakty"
 
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:71
-msgid "Event editor"
-msgstr "Editor udalostí"
+# desktop entry name
+#: data/org.gnome.Contacts.metainfo.xml.in.in:38
+msgid "Contacts edit view"
+msgstr "Zobrazenie úprav aplikácie Kontakty"
 
-#. Translators: %1$s is the start date and %2$s is the end date.
-#. Translators: %1$s is the start date, and %2$s. For example: June 21 - November 29, 2022
-#: src/core/gcal-event.c:1786 src/gui/gcal-event-popover.c:423
-#, c-format
-msgid "%1$s — %2$s"
-msgstr "%1$s — %2$s"
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Contacts.metainfo.xml.in.in:1257
+#: data/org.gnome.Contacts.metainfo.xml.in.in:1260 src/contacts-app.vala:141
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
 
-#.
-#. * Translators: %1$s is the start date, %2$s is the start time,
-#. * %3$s is the end date, and %4$s is the end time.
-#.
-#: src/core/gcal-event.c:1794
-#, c-format
-msgid "%1$s %2$s — %3$s %4$s"
-msgstr "%1$s %2$s — %3$s %4$s"
+# dialog title
+#: data/ui/contacts-avatar-selector.blp:8
+msgid "Select a new avatar"
+msgstr "Vybrať novú podobizeň"
 
-#. Translators: %1$s is a date, %2$s is the start hour, and %3$s is the end hour
-#: src/core/gcal-event.c:1810
-#, c-format
-msgid "%1$s, %2$s – %3$s"
-msgstr "%1$s, %2$s – %3$s"
-
-#: src/gui/calendar-management/calendar-row.blp:20
-msgid "Read-Only Calendar"
-msgstr "Kalendár iba na čítanie"
-
-#: src/gui/calendar-management/calendar-row.blp:29
-msgid "Display Calendar"
-msgstr "Zobraziť kalendár"
-
-#: src/gui/calendar-management/calendar-row.blp:39
-msgid "Edit calendar"
-msgstr "Upraviť kalendár"
-
-#: src/gui/calendar-management/gcal-calendar-management-dialog.blp:5
-msgid "Calendar Settings"
-msgstr "Nastavenia kalendára"
-
-#: src/gui/calendar-management/gcal-calendars-page.blp:5
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:88
-msgid "Calendars"
-msgstr "Kalendáre"
-
-#: src/gui/calendar-management/gcal-calendars-page.blp:37
-msgid "_Add Calendar"
-msgstr "_Pridať kalendár"
-
-#. Create the new toast
-#. TRANSLATORS: %s is a calendar name.
-#: src/gui/calendar-management/gcal-calendars-page.c:351
-#, c-format
-msgid "Calendar “%s” removed"
-msgstr "Kalendár „%s“ bol odstránený"
-
-#: src/gui/calendar-management/gcal-calendars-page.c:356
-#: src/gui/gcal-window.c:994
-msgid "_Undo"
-msgstr "Vrátiť _späť"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:5
-msgid "Edit Calendar"
-msgstr "Upraviť kalendár"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:19
-msgid "Account"
-msgstr "Účet"
-
-# tooltip
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:27
-msgid "Open in Settings"
-msgstr "Otvorí v Nastaveniach"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:43
-#: src/gui/calendar-management/gcal-edit-calendar-page.c:197
-#: src/gui/event-editor/gcal-summary-section.blp:18
-#: src/gui/gcal-event-popover.blp:144
-#: src/gui/importer/gcal-import-file-row.c:180
-msgid "Location"
-msgstr "Umiestnenie"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:54
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:20
-msgid "Calendar Name"
-msgstr "Názov kalendára"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:58
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:25
-msgid "Color"
-msgstr "Farba"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:74
-msgid "_Display Calendar"
-msgstr "_Zobraziť kalendár"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:82
-#| msgid "Import a Calendar"
-msgid "_Export Calendar"
-msgstr "_Exportovať kalendár"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:89
-msgid "_Remove Calendar"
-msgstr "O_dstrániť kalendár"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.c:180
-msgid "Calendar URL"
-msgstr "URL adresa kalendára"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.c:198
-msgid "On This Computer"
-msgstr "V tomto počítači"
-
-#: src/gui/calendar-management/gcal-edit-calendar-page.c:344
-#| msgid "Import a Calendar"
-msgid "Export Calendar"
-msgstr "Export kalendára"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:5
-msgid "New Calendar"
-msgstr "Nový kalendár"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:17
-msgid "Create a Local Calendar"
-msgstr "Vytvorenie miestneho kalendára"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:42
-msgid "Connect to an Online Calendar"
-msgstr "Pripojenie k online kalendáru"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:49
-msgid ""
-"HTTPS, CalDAV, or Webcal URLs are supported. Online calendars that can only "
-"be updated by the provider will be added as read-only."
-msgstr ""
-"Podporované sú adresy HTTPS, CalDAV alebo Webcal. Online kalendáre, ktoré "
-"môže aktualizovať iba poskytovateľ, budú pridané ako kalendáre iba na "
-"čítanie."
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:108
-msgid ""
-"If the calendar belongs to one of your online accounts, you can add it "
-"through the <a href=\"GOA\">online account settings</a>."
-msgstr ""
-"Ak kalendár patrí do jedného z vašich účtov služieb, môžete ho pridať cez <a "
-"href=\"GOA\">nastavenia účtov služieb</a>."
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:126
-#: src/gui/calendar-management/gcal-new-calendar-page.c:124
-msgctxt "button"
-msgid "Add Calendar"
-msgstr "Pridať kalendár"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:141
-msgid "Credentials"
-msgstr "Poverenia"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:147
-msgid "User"
-msgstr "Používateľ"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:151
-msgid "Password"
-msgstr "Heslo"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:161
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:18
-#: src/gui/importer/gcal-import-dialog.blp:18 src/utils/gcal-utils.c:1213
+# button
+#: data/ui/contacts-avatar-selector.blp:18
+#: data/ui/contacts-birthday-editor.blp:17 data/ui/contacts-crop-dialog.blp:19
+#: data/ui/contacts-import-dialog.blp:18 data/ui/contacts-main-window.blp:166
+#: data/ui/contacts-main-window.blp:279 src/contacts-app.vala:233
+#: src/contacts-main-window.vala:461 src/contacts-main-window.vala:564
 msgid "_Cancel"
 msgstr "_Zrušiť"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:162
-msgid "_Connect"
-msgstr "Pr_ipojiť"
+#: data/ui/contacts-avatar-selector.blp:27 data/ui/contacts-crop-dialog.blp:28
+#: data/ui/contacts-main-window.blp:309 data/ui/contacts-setup-window.blp:27
+#: src/contacts-main-window.vala:215
+msgid "_Done"
+msgstr "_Dokončiť"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:117
-#, c-format
-msgid "Add Calendar"
-msgid_plural "Add %1$u Calendars"
-msgstr[0] "Pridať %1$u kalendárov"
-msgstr[1] "Pridať %1$u kalendár"
-msgstr[2] "Pridať %1$u kalendáre"
+#: data/ui/contacts-avatar-selector.blp:72
+msgid "_Take a Picture…"
+msgstr "Zachytiť _fotografiu…"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:332
-msgid "The URL you have entered appears to be invalid."
-msgstr "URL adresa, ktorú ste zadali vyzerá byť neplatná."
+# title
+#: data/ui/contacts-avatar-selector.blp:80
+msgid "_Select a File…"
+msgstr "Vybrať _súbor…"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:385
-msgid "A valid user and password are required to connect to this calendar."
-msgstr ""
-"Na pripojenie k tomuto kalendáru je potrebné zadať platné meno používateľa a "
-"heslo."
+# buton label
+#: data/ui/contacts-birthday-editor.blp:6
+msgid "Set Birthday"
+msgstr "Nastaviť narodeniny"
 
-#: src/gui/common/gcal-calendar-row.c:72
-msgid "This calendar is hidden"
-msgstr "Tento kalendár je skrytý"
+#: data/ui/contacts-birthday-editor.blp:26
+msgid "_Set"
+msgstr "_Nastaviť"
 
-#: src/gui/common/gcal-date-chooser.blp:15
-#: src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:411
+#: data/ui/contacts-birthday-editor.blp:40
+msgid "Day"
+msgstr "Deň"
+
+#: data/ui/contacts-birthday-editor.blp:52
 msgid "Month"
 msgstr "Mesiac"
 
-#: src/gui/common/gcal-date-chooser.blp:16
-#: src/gui/common/gcal-date-chooser.blp:56 src/gui/gcal-window.c:257
-msgid "Previous Month"
-msgstr "Minulý mesiac"
-
-#: src/gui/common/gcal-date-chooser.blp:17
-#: src/gui/common/gcal-date-chooser.blp:57 src/gui/gcal-window.c:288
-msgid "Next Month"
-msgstr "Budúci mesiac"
-
-#: src/gui/common/gcal-date-chooser.blp:34
+#: data/ui/contacts-birthday-editor.blp:57
 msgid "Year"
 msgstr "Rok"
 
-#: src/gui/common/gcal-date-chooser.blp:35
-#| msgid "Previous Week"
-msgid "Previous Year"
-msgstr "Minulý rok"
-
-#: src/gui/common/gcal-date-chooser.blp:36
-#| msgid "Next Week"
-msgid "Next Year"
-msgstr "Budúci rok"
-
-#. Translators: Calendar grid abbreviation for Sunday.
-#. *
-#. * NOTE: These grid abbreviations are always shown together
-#. * and in order, e.g. "S M T W T F S".
-#. *
-#. * Please make sure these abbreviations match GNOME Shell's
-#. * abbreviations for your language.
-#.
-#: src/gui/common/gcal-date-chooser.c:336
-msgctxt "grid sunday"
-msgid "S"
-msgstr "Ne"
-
-#. Translators: Calendar grid abbreviation for Monday
-#: src/gui/common/gcal-date-chooser.c:341
-msgctxt "grid monday"
-msgid "M"
-msgstr "Po"
-
-#. Translators: Calendar grid abbreviation for Tuesday
-#: src/gui/common/gcal-date-chooser.c:346
-msgctxt "grid tuesday"
-msgid "T"
-msgstr "Ut"
-
-#. Translators: Calendar grid abbreviation for Wednesday
-#: src/gui/common/gcal-date-chooser.c:351
-msgctxt "grid wednesday"
-msgid "W"
-msgstr "St"
-
-#. Translators: Calendar grid abbreviation for Thursday
-#: src/gui/common/gcal-date-chooser.c:356
-msgctxt "grid thursday"
-msgid "T"
-msgstr "Št"
-
-#. Translators: Calendar grid abbreviation for Friday
-#: src/gui/common/gcal-date-chooser.c:361
-msgctxt "grid friday"
-msgid "F"
-msgstr "Pi"
-
-#. Translators: Calendar grid abbreviation for Saturday
-#: src/gui/common/gcal-date-chooser.c:366
-msgctxt "grid saturday"
-msgid "S"
-msgstr "So"
-
-# tooltip
-#: src/gui/event-editor/gcal-alarm-row.blp:8
-msgid "Remove Alarm"
-msgstr "Odstráni upozornenie"
-
-#: src/gui/event-editor/gcal-alarm-row.c:84
-#, c-format
-msgid "%1$u day, %2$u hour, and %3$u minute before"
-msgid_plural "%1$u day, %2$u hour, and %3$u minutes before"
-msgstr[0] "Pred %1$u dňom, %2$u hodinou a %3$u minútami"
-msgstr[1] "Pred %1$u dňom, %2$u hodinou a %3$u minútou"
-msgstr[2] "Pred %1$u dňom, %2$u hodinou a %3$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:88
-#, c-format
-msgid "%1$u day, %2$u hours, and %3$u minute before"
-msgid_plural "%1$u day, %2$u hours, and %3$u minutes before"
-msgstr[0] "Pred %1$u dňom, %2$u hodinami a %3$u minútami"
-msgstr[1] "Pred %1$u dňom, %2$u hodinami a %3$u minútou"
-msgstr[2] "Pred %1$u dňom, %2$u hodinami a %3$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:94
-#, c-format
-msgid "%1$u days, %2$u hour, and %3$u minute before"
-msgid_plural "%1$u days, %2$u hour, and %3$u minutes before"
-msgstr[0] "Pred %1$u dňami, %2$u hodinou a %3$u minútami"
-msgstr[1] "Pred %1$u dňami, %2$u hodinou a %3$u minútou"
-msgstr[2] "Pred %1$u dňami, %2$u hodinou a %3$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:98
-#, c-format
-msgid "%1$u days, %2$u hours, and %3$u minute before"
-msgid_plural "%1$u days, %2$u hours, and %3$u minutes before"
-msgstr[0] "Pred %1$u dňami, %2$u hodinami a %3$u minútami"
-msgstr[1] "Pred %1$u dňami, %2$u hodinami a %3$u minútou"
-msgstr[2] "Pred %1$u dňami, %2$u hodinami a %3$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:113
-#, c-format
-msgid "%1$u day and %2$u hour before"
-msgid_plural "%1$u day and %2$u hours before"
-msgstr[0] "Pred %1$u dňom a %2$u hodinami"
-msgstr[1] "Pred %1$u dňom a %2$u hodinou"
-msgstr[2] "Pred %1$u dňom a %2$u hodinami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:117
-#, c-format
-msgid "%1$u days and %2$u hour before"
-msgid_plural "%1$u days and %2$u hours before"
-msgstr[0] "Pred %1$u dňami a %2$u hodinami"
-msgstr[1] "Pred %1$u dňami a %2$u hodinou"
-msgstr[2] "Pred %1$u dňami a %2$u hodinami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:133
-#, c-format
-msgid "%1$u day and %2$u minute before"
-msgid_plural "%1$u day and %2$u minutes before"
-msgstr[0] "Pred %1$u dňom a %2$u minútami"
-msgstr[1] "Pred %1$u dňom a %2$u minútou"
-msgstr[2] "Pred %1$u dňom a %2$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:137
-#, c-format
-msgid "%1$u days and %2$u minute before"
-msgid_plural "%1$u days and %2$u minutes before"
-msgstr[0] "Pred %1$u dňami a %2$u minútami"
-msgstr[1] "Pred %1$u dňami a %2$u minútou"
-msgstr[2] "Pred %1$u dňami a %2$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:147
-#, c-format
-msgid "%1$u day before"
-msgid_plural "%1$u days before"
-msgstr[0] "Pred %1$u dňami"
-msgstr[1] "Pred %1$u dňom"
-msgstr[2] "Pred %1$u dňami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:165
-#, c-format
-msgid "%1$u hour and %2$u minute before"
-msgid_plural "%1$u hour and %2$u minutes before"
-msgstr[0] "Pred %1$u hodinou a %2$u minútami"
-msgstr[1] "Pred %1$u hodinou a %2$u minútou"
-msgstr[2] "Pred %1$u hodinou a %2$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:169
-#, c-format
-msgid "%1$u hours and %2$u minute before"
-msgid_plural "%1$u hours and %2$u minutes before"
-msgstr[0] "Pred %1$u hodinami a %2$u minútami"
-msgstr[1] "Pred %1$u hodinami a %2$u minútou"
-msgstr[2] "Pred %1$u hodinami a %2$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:179
-#, c-format
-msgid "%1$u hour before"
-msgid_plural "%1$u hours before"
-msgstr[0] "Pred %1$u hodinami"
-msgstr[1] "Pred %1$u hodinou"
-msgstr[2] "Pred %1$u hodinami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:191
-#, c-format
-msgid "%1$u minute before"
-msgid_plural "%1$u minutes before"
-msgstr[0] "Pred %1$u minútami"
-msgstr[1] "Pred %1$u minútou"
-msgstr[2] "Pred %1$u minútami"
-
-#: src/gui/event-editor/gcal-alarm-row.c:198
-msgid "Event start time"
-msgstr "Čas začiatku udalosti"
-
-#: src/gui/event-editor/gcal-attendee-row.blp:29
-#: src/gui/event-editor/gcal-organizer-row.blp:25
-msgid "Copy email"
-msgstr "Kopírovať e-mail"
-
-#: src/gui/event-editor/gcal-attendee-row.c:108
-#| msgid "Delete Event"
-msgid "Delegated to: "
-msgstr "Delegované na: "
-
-#: src/gui/event-editor/gcal-attendee-row.c:124
-#| msgid "Location"
-msgid "optional"
-msgstr "voliteľné"
-
-#: src/gui/event-editor/gcal-attendee-details-page.blp:5
-#: src/gui/event-editor/gcal-attendees-section.blp:22
-msgid "Participants"
-msgstr "Účastníci"
-
-#: src/gui/event-editor/gcal-attendee-details-page.blp:16
-msgid "Accepted"
-msgstr "Prijaté"
-
-#: src/gui/event-editor/gcal-attendee-details-page.blp:29
-msgid "Tentative"
-msgstr "Predbežné"
-
-#: src/gui/event-editor/gcal-attendee-details-page.blp:42
-msgid "Declined"
-msgstr "Odmietnuté"
-
-#: src/gui/event-editor/gcal-attendee-details-page.blp:55
-msgid "Delegated"
-msgstr "Delegované"
-
-#: src/gui/event-editor/gcal-attendee-details-page.blp:68
-#| msgid "No results found"
-msgid "Not responded"
-msgstr "Neodpovedal(a)"
-
-#: src/gui/event-editor/gcal-attendee-summary-row.c:112
-#, c-format
-msgid "%1$u accepted"
-msgid_plural "%1$u accepted"
-msgstr[0] "%1$u prijali"
-msgstr[1] "%1$u prijal"
-msgstr[2] "%1$u prijali"
-
-#: src/gui/event-editor/gcal-attendee-summary-row.c:113
-#, c-format
-#| msgid "%1$u day before"
-#| msgid_plural "%1$u days before"
-msgid "%1$u maybe"
-msgid_plural "%1$u maybe"
-msgstr[0] "%1$u možných"
-msgstr[1] "%1$u možný"
-msgstr[2] "%1$u možných"
-
-#: src/gui/event-editor/gcal-attendee-summary-row.c:114
-#, c-format
-msgid "%1$u declined"
-msgid_plural "%1$u declined"
-msgstr[0] "%1$u odmietli"
-msgstr[1] "%1$u odmietol"
-msgstr[2] "%1$u odmietli"
-
-#: src/gui/event-editor/gcal-attendee-summary-row.c:115
-#, c-format
-msgid "%1$u delegated"
-msgid_plural "%1$u delegated"
-msgstr[0] "%1$u delegovali"
-msgstr[1] "%1$u delegoval"
-msgstr[2] "%1$u delegovali"
-
-#: src/gui/event-editor/gcal-attendee-summary-row.c:116
-#, c-format
-#| msgid "%1$u minute before"
-#| msgid_plural "%1$u minutes before"
-msgid "%1$u not responded"
-msgid_plural "%1$u not responded"
-msgstr[0] "%1$u bez odpovede"
-msgstr[1] "%1$u bez odpovede"
-msgstr[2] "%1$u bez odpovede"
-
-#: src/gui/event-editor/gcal-attendees-section.blp:28
-msgid "Resources"
-msgstr "Zdroje"
-
-#: src/gui/event-editor/gcal-date-chooser-row.blp:12
-msgid "Edit Date"
-msgstr "Upraviť dátum"
-
-#: src/gui/event-editor/gcal-date-chooser-row.blp:32
-msgid "Edit date"
-msgstr "Upraviť dátum"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:6
-msgid "Date"
-msgstr "Dátum"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:11
-msgid "Time"
-msgstr "Čas"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:20
-#: src/gui/event-editor/gcal-time-chooser-row.blp:12
-msgid "Edit Time"
-msgstr "Upraviť čas"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:52
-msgid ":"
-msgstr ":"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:70
-#: src/gui/event-editor/gcal-date-time-chooser.c:205
-#: src/gui/event-editor/gcal-date-time-chooser.c:270
-#: src/gui/views/gcal-week-hour-bar.c:57
-msgid "AM"
-msgstr "Dopoludnia"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:75
-#: src/gui/event-editor/gcal-date-time-chooser.c:205
-#: src/gui/views/gcal-week-hour-bar.c:57
-msgid "PM"
-msgstr "Popoludní"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:85
-#: src/gui/event-editor/gcal-date-time-chooser.blp:94
-msgid "Change Timezone"
-msgstr "Zmeniť časové pásmo"
-
-#: src/gui/event-editor/gcal-date-time-chooser.blp:103
-#: src/gui/event-editor/gcal-time-chooser-row.blp:29
-msgid "Edit time"
-msgstr "Upraviť čas"
-
-#. Translators: "%1$s" is the timezone identifier (e.g. UTC, America/Sao_Paulo)
-#. * and "%2$s" is the timezone offset (e.g. UTC-3).
-#.
-#: src/gui/event-editor/gcal-date-time-chooser.c:141
-#, c-format
-msgid "%1$s (%2$s)"
-msgstr "%1$s (%2$s)"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:25
-#: src/gui/event-editor/gcal-event-editor-dialog.c:129
-msgid "_Done"
-msgstr "_Hotovo"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:38
-msgid "This event is in a read-only calendar. It cannot be edited or deleted."
-msgstr ""
-"Táto udalosť je v kalendári s právami iba na čítanie. Nie je možné ju "
-"upraviť alebo odstrániť."
-
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:70
-msgid "Reminders"
-msgstr "Pripomienky"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:78
-msgid "Notes"
-msgstr "Poznámky"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:89
-#| msgid "Delete Event"
-msgid "_Delete Event"
-msgstr "O_dstrániť udalosť"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.c:129
-msgid "_Save"
-msgstr "_Uložiť"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.c:705
-msgid "New Event"
-msgstr "Nová udalosť"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.c:707
-msgid "Event Details"
-msgstr "Podrobnosti o udalosti"
-
-#: src/gui/event-editor/gcal-event-editor-dialog.c:709
-msgid "Edit Event"
-msgstr "Upraviť udalosť"
-
-#: src/gui/event-editor/gcal-organizer-row.blp:5
-msgid "Organizer"
-msgstr "Organizátor"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:16
-msgid "Add Reminder"
-msgstr "Pridať pripomienku"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:38
-msgid "Event start"
-msgstr "Začiatok udalosti"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:43
-msgid "5 Minutes"
-msgstr "5 minút"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:48
-msgid "10 Minutes"
-msgstr "10 minút"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:53
-msgid "15 Minutes"
-msgstr "15 minút"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:58
-msgid "30 Minutes"
-msgstr "30 minút"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:63
-msgid "1 Hour"
-msgstr "1 hodina"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:68
-msgid "1 Day"
-msgstr "1 deň"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:73
-msgid "2 Days"
-msgstr "2 dni"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:78
-msgid "3 Days"
-msgstr "3 dni"
-
-#: src/gui/event-editor/gcal-reminders-section.blp:83
-msgid "1 Week"
-msgstr "1 týždeň"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:13
-msgid "_All Day"
-msgstr "_Celý deň"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:19
-msgid "_Time Slot"
-msgstr "Ča_sové okno"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:27
-#: src/gui/event-editor/gcal-schedule-section.blp:40
-msgid "Start Date"
-msgstr "Dátum začiatku"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:34
-#: src/gui/event-editor/gcal-schedule-section.blp:46
-msgid "End Date"
-msgstr "Dátum ukončenia"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:41
-msgid "Start Time"
-msgstr "Čas začiatku"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:47
-msgid "End Time"
-msgstr "Čas ukončenia"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:55
-msgid "Repeat"
-msgstr "Opakovanie"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:60
-msgid "No Repeat"
-msgstr "Bez opakovania"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:61
-msgid "Daily"
-msgstr "Denne"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:62
-msgid "Monday – Friday"
-msgstr "Od pondelka do piatku"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:63
-msgid "Weekly"
-msgstr "Týždenne"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:64
-msgid "Monthly"
-msgstr "Mesačne"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:65
-msgid "Yearly"
-msgstr "Ročne"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:73
-msgid "End Repeat"
-msgstr "Koniec opakovania"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:78
-msgid "Forever"
-msgstr "Navždy"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:79
-#: src/gui/event-editor/gcal-schedule-section.blp:89
-msgid "Number of Occurrences"
-msgstr "Počet výskytov"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:80
-msgid "Until Date"
-msgstr "Do dátumu"
-
-#: src/gui/event-editor/gcal-schedule-section.blp:103
-msgid "End Repeat Date"
-msgstr "Dátum konca opakovania"
-
-#: src/gui/event-editor/gcal-summary-section.blp:13
-#: src/gui/gcal-quick-add-popover.blp:44
-#: src/gui/importer/gcal-import-file-row.c:179
-msgid "Title"
-msgstr "Názov"
-
-#: src/gui/event-editor/gcal-time-zone-dialog.blp:5
-msgid "Select Timezone"
-msgstr "Vybrať časové pásmo"
-
-# placeholder
-#: src/gui/event-editor/gcal-time-zone-dialog.blp:16
-msgid "Search Locations"
-msgstr "Vyhľadajte umiestnenia"
-
-#: src/gui/event-editor/gcal-time-zone-dialog.blp:29
-msgid "Search for a Timezone"
-msgstr "Hľadať časové pásmo"
-
-#. Translators: "%1$s" is the city / region name, and
-#. * "%2$s" is the country name (already localized).
-#.
-#: src/gui/event-editor/gcal-time-zone-dialog.c:84
-#, c-format
-msgid "%1$s, %2$s"
-msgstr "%1$s, %2$s"
-
-#: src/gui/gcal-application.c:58
-msgid "Quit GNOME Calendar"
-msgstr "Ukončí Kalendár prostredia GNOME"
-
-#: src/gui/gcal-application.c:63
-msgid "Display version number"
-msgstr "Vypíše číslo verzie"
-
-#: src/gui/gcal-application.c:68
-msgid "Enable debug messages"
-msgstr "Povolí ladiace správy"
-
-#: src/gui/gcal-application.c:73
-msgid "Open calendar on the passed date"
-msgstr "Otvorí kalendár na určenom dátume"
-
-#: src/gui/gcal-application.c:78
-msgid "Open calendar showing the passed event"
-msgstr "Otvorí kalendár zobrazujúc určenú udalosť"
-
-#: src/gui/gcal-application.c:144
-#, c-format
-msgid "Copyright © 2012–%d The Calendar authors"
-msgstr "Autorské práva © 2012–%d Autori aplikácie Kalendár"
-
-#: src/gui/gcal-application.c:241
-msgid "translator-credits"
-msgstr ""
-"Dušan Kazik <prescott66@gmail.com>\n"
-"Jose Riha <jose1711@gmail.com>"
-
-#: src/gui/gcal-application.c:245 src/gui/gcal-window.blp:389
-msgid "Weather"
-msgstr "Počasie"
-
-#.
-#. * Translators: %B is the month name and %Y is the year.
-#. * More formats can be found on the doc:
-#. * https://docs.gtk.org/glib/method.DateTime.format.html
-#.
-#: src/gui/gcal-calendar-navigation-button.c:106
-msgid "%B %Y"
-msgstr "%B %Y"
-
-#: src/gui/gcal-event-popover.blp:54
-msgid ""
-"<b>This event is part of a read-only calendar</b>\n"
-"    You cannot delete or change this event."
-msgstr ""
-"<b>Táto udalosť je súčasťou kalendára iba na čítanie</b>\n"
-"    Túto udalosť nie je možné vymazať alebo zmeniť."
+#: data/ui/contacts-birthday-editor.blp:71
+msgid "Remove Birthday"
+msgstr "Odstrániť narodeniny"
+
+# MČ: zobrazí sa, keď nie je vybraný kontakt
+# label
+#. clearing right_header
+#: data/ui/contacts-contact-pane.blp:15 data/ui/contacts-main-window.blp:269
+#: src/contacts-main-window.vala:355 src/contacts-main-window.vala:386
+#: src/contacts-main-window.vala:499
+msgid "Select a Contact"
+msgstr "Vyberte kontakt"
 
 # dialog title
-#: src/gui/gcal-event-popover.blp:71 src/gui/gcal-event-popover.c:593
-msgid "Export Event"
-msgstr "Export udalosti"
-
-#: src/gui/gcal-event-popover.blp:98
-msgid "No event notes"
-msgstr "Žiadne poznámky udalosti"
-
-#: src/gui/gcal-event-popover.c:126 src/gui/gcal-quick-add-popover.c:211
-msgid "January"
-msgstr "Január"
-
-#: src/gui/gcal-event-popover.c:127 src/gui/gcal-quick-add-popover.c:212
-msgid "February"
-msgstr "Február"
-
-#: src/gui/gcal-event-popover.c:128 src/gui/gcal-quick-add-popover.c:213
-msgid "March"
-msgstr "Marec"
-
-#: src/gui/gcal-event-popover.c:129 src/gui/gcal-quick-add-popover.c:214
-msgid "April"
-msgstr "Apríl"
-
-#: src/gui/gcal-event-popover.c:130 src/gui/gcal-quick-add-popover.c:215
-msgid "May"
-msgstr "Máj"
-
-#: src/gui/gcal-event-popover.c:131 src/gui/gcal-quick-add-popover.c:216
-msgid "June"
-msgstr "Jún"
-
-#: src/gui/gcal-event-popover.c:132 src/gui/gcal-quick-add-popover.c:217
-msgid "July"
-msgstr "Júl"
-
-#: src/gui/gcal-event-popover.c:133 src/gui/gcal-quick-add-popover.c:218
-msgid "August"
-msgstr "August"
-
-#: src/gui/gcal-event-popover.c:134 src/gui/gcal-quick-add-popover.c:219
-msgid "September"
-msgstr "September"
-
-#: src/gui/gcal-event-popover.c:135 src/gui/gcal-quick-add-popover.c:220
-msgid "October"
-msgstr "Október"
-
-#: src/gui/gcal-event-popover.c:136 src/gui/gcal-quick-add-popover.c:221
-msgid "November"
-msgstr "November"
-
-#: src/gui/gcal-event-popover.c:137 src/gui/gcal-quick-add-popover.c:222
-msgid "December"
-msgstr "December"
-
-#: src/gui/gcal-event-popover.c:162
-#, c-format
-msgid "Today %s"
-msgstr "Dnes %s"
-
-#: src/gui/gcal-event-popover.c:166
-#, c-format
-msgid "Tomorrow %s"
-msgstr "Zajtra %s"
-
-#: src/gui/gcal-event-popover.c:170
-#, c-format
-msgid "Yesterday %s"
-msgstr "Včera %s"
-
-#.
-#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
-#. * of month, and %3$ is the hour. This format string results in dates
-#. * like "November 21, 22:00".
-#.
-#: src/gui/gcal-event-popover.c:179
-#, c-format
-msgid "%1$s %2$d, %3$s"
-msgstr "%2$d. %1$s, %3$s"
-
-#.
-#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
-#. * of month, %3$d is the year, and %4$s is the hour. This format string
-#. * results in dates like "November 21, 2020, 22:00".
-#.
-#: src/gui/gcal-event-popover.c:191
-#, c-format
-msgid "%1$s %2$d, %3$d, %4$s"
-msgstr "%2$d. %1$s %3$d, %4$s"
-
-#: src/gui/gcal-event-popover.c:203 src/gui/gcal-event-popover.c:317
-#: src/gui/views/gcal-agenda-view.c:198
-msgid "Today"
-msgstr "Dnes"
-
-#: src/gui/gcal-event-popover.c:207 src/gui/gcal-event-popover.c:321
-#: src/gui/gcal-window.c:290 src/gui/views/gcal-agenda-view.c:200
-msgid "Tomorrow"
-msgstr "Zajtra"
-
-#: src/gui/gcal-event-popover.c:211 src/gui/gcal-event-popover.c:325
-#: src/gui/gcal-window.c:259 src/gui/views/gcal-agenda-view.c:202
-msgid "Yesterday"
-msgstr "Včera"
-
-#.
-#. * Translators: %1$s is a month name (e.g. November), and %2$d is
-#. * the day of month. This format string results in dates like
-#. * "November 21".
-#.
-#: src/gui/gcal-event-popover.c:220 src/gui/gcal-event-popover.c:334
-#, c-format
-msgid "%1$s %2$d"
-msgstr "%2$d. %1$s"
-
-#.
-#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
-#. * of month, and %3$d is the year. This format string results in dates
-#. * like "November 21, 2020".
-#.
-#: src/gui/gcal-event-popover.c:231 src/gui/gcal-event-popover.c:345
-#, c-format
-msgid "%1$s %2$d, %3$d"
-msgstr "%2$d. %1$s, %3$d"
-
-#.
-#. * Translators: %1$s is the start hour, and %2$s is the end hour, for
-#. * example: "Today, 19:00 — 22:00"
-#.
-#: src/gui/gcal-event-popover.c:265
-#, c-format
-msgid "Today, %1$s — %2$s"
-msgstr "Dnes, %1$s — %2$s"
-
-#.
-#. * Translators: %1$s is the start hour, and %2$s is the end hour, for
-#. * example: "Tomorrow, 19:00 — 22:00"
-#.
-#: src/gui/gcal-event-popover.c:273
-#, c-format
-msgid "Tomorrow, %1$s – %2$s"
-msgstr "Zajtra, %1$s – %2$s"
-
-#.
-#. * Translators: %1$s is the start hour, and %2$s is the end hour, for
-#. * example: "Tomorrow, 19:00 — 22:00"
-#.
-#: src/gui/gcal-event-popover.c:281
-#, c-format
-msgid "Yesterday, %1$s – %2$s"
-msgstr "Včera, %1$s – %2$s"
-
-#.
-#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
-#. * of month, %3$s is the start hour, and %4$s is the end hour. This
-#. * format string results in dates like "November 21, 19:00 — 22:00".
-#.
-#: src/gui/gcal-event-popover.c:290
-#, c-format
-msgid "%1$s %2$d, %3$s – %4$s"
-msgstr "%2$d. %1$s, %3$s – %4$s"
-
-#.
-#. * Translators: %1$s is a month name (e.g. November), %2$d is the day
-#. * of month, %3$d is the year, %4$s is the start hour, and %5$s is the
-#. * end hour. This format string results in dates like:
-#. *
-#. * "November 21, 2021, 19:00 — 22:00".
-#.
-#: src/gui/gcal-event-popover.c:305
-#, c-format
-msgid "%1$s %2$d, %3$d, %4$s – %5$s"
-msgstr "%2$d. %1$s %3$d, %4$s – %5$s"
-
-#: src/gui/gcal-event-popover.c:370
-msgid "View Additional Details"
-msgstr "Zobraziť dodatočné informácie"
-
-#: src/gui/gcal-event-popover.c:375
-msgid "Edit Additional Details"
-msgstr "Upraviť dodatočné informácie"
-
-#. Translators: %s is the meeting service name for the event (e.g. "Google Meet")
-#: src/gui/gcal-event-widget.c:388
-#, c-format
-msgid ""
-"\n"
-"\n"
-"On %s"
-msgstr ""
-"\n"
-"\n"
-"v %s"
-
-#. Translators: %s is a URL informed as the location of the event
-#. Translators: %s is the location of the event (e.g. "Downtown, 3rd Avenue")
-#: src/gui/gcal-event-widget.c:401 src/gui/gcal-event-widget.c:407
-#, c-format
-msgid ""
-"\n"
-"\n"
-"At %s"
-msgstr ""
-"\n"
-"\n"
-"v mieste %s"
-
-#.
-#. * Translators: %a is the abbreviated day name, %B is the month name
-#. * and %d is the day of the month as a number between 0 and 31.
-#. * More formats can be found on the doc:
-#. * https://docs.gtk.org/glib/method.DateTime.format.html
-#.
-#: src/gui/gcal-event-widget.c:466
-msgid "%a %B %d"
-msgstr "%a, %d. %B"
-
-#: src/gui/gcal-meeting-row.blp:35
-msgid "_Join"
-msgstr "Pr_ipojiť sa"
-
-#: src/gui/gcal-meeting-row.c:72
-msgid "Unknown Service"
-msgstr "Neznáma služba"
-
-#: src/gui/gcal-quick-add-popover.blp:86
-#| msgid "Edit Details…"
-msgid "_Edit Details"
-msgstr "_Upraviť podrobnosti…"
-
-#: src/gui/gcal-quick-add-popover.blp:98
-#| msgid "New Event"
-msgid "_Save Event"
-msgstr "_Uložiť udalosť"
-
-#: src/gui/gcal-quick-add-popover.c:189
-msgid "from next Monday"
-msgstr "od nasledujúceho pondelku"
-
-#: src/gui/gcal-quick-add-popover.c:190
-msgid "from next Tuesday"
-msgstr "od nasledujúceho utorku"
-
-#: src/gui/gcal-quick-add-popover.c:191
-msgid "from next Wednesday"
-msgstr "od nasledujúcej stredy"
-
-#: src/gui/gcal-quick-add-popover.c:192
-msgid "from next Thursday"
-msgstr "od nasledujúceho štvrtku"
-
-#: src/gui/gcal-quick-add-popover.c:193
-msgid "from next Friday"
-msgstr "od nasledujúceho piatku"
-
-#: src/gui/gcal-quick-add-popover.c:194
-msgid "from next Saturday"
-msgstr "od nasledujúcej soboty"
-
-#: src/gui/gcal-quick-add-popover.c:195
-msgid "from next Sunday"
-msgstr "od nasledujúcej nedele"
-
-#: src/gui/gcal-quick-add-popover.c:200
-msgid "to next Monday"
-msgstr "do nasledujúceho pondelku"
-
-#: src/gui/gcal-quick-add-popover.c:201
-msgid "to next Tuesday"
-msgstr "do nasledujúceho utorku"
-
-#: src/gui/gcal-quick-add-popover.c:202
-msgid "to next Wednesday"
-msgstr "do nasledujúcej stredy"
-
-#: src/gui/gcal-quick-add-popover.c:203
-msgid "to next Thursday"
-msgstr "do nasledujúceho štvrtku"
-
-#: src/gui/gcal-quick-add-popover.c:204
-msgid "to next Friday"
-msgstr "do nasledujúceho piatku"
-
-#: src/gui/gcal-quick-add-popover.c:205
-msgid "to next Saturday"
-msgstr "do nasledujúcej soboty"
-
-#: src/gui/gcal-quick-add-popover.c:206
-msgid "to next Sunday"
-msgstr "do nasledujúcej nedele"
-
-#: src/gui/gcal-quick-add-popover.c:230
-#, c-format
-msgid "from Today"
-msgstr "od dnes"
-
-#: src/gui/gcal-quick-add-popover.c:234
-#, c-format
-msgid "from Tomorrow"
-msgstr "od zajtra"
-
-#: src/gui/gcal-quick-add-popover.c:238
-#, c-format
-msgid "from Yesterday"
-msgstr "od včera"
-
-#. Translators:
-#. * this is the format string for representing a date consisting of a month
-#. * name and a date of month.
-#.
-#: src/gui/gcal-quick-add-popover.c:256
-#, c-format
-msgid "from %1$s %2$s"
-msgstr "od %1$s %2$s"
-
-#: src/gui/gcal-quick-add-popover.c:265
-#, c-format
-msgid "to Today"
-msgstr "do dnes"
-
-#: src/gui/gcal-quick-add-popover.c:269
-#, c-format
-msgid "to Tomorrow"
-msgstr "do zajtra"
-
-#: src/gui/gcal-quick-add-popover.c:273
-#, c-format
-msgid "to Yesterday"
-msgstr "do včera"
-
-#. Translators:
-#. * this is the format string for representing a date consisting of a month
-#. * name and a date of month.
-#.
-#: src/gui/gcal-quick-add-popover.c:291
-#, c-format
-msgid "to %1$s %2$s"
-msgstr "do %1$s %2$s"
-
-#. Translators: %1$s is the start date (e.g. "from Today") and %2$s is the end date (e.g. "to Tomorrow")
-#: src/gui/gcal-quick-add-popover.c:297
-#, c-format
-msgid "New Event %1$s %2$s"
-msgstr "Nová udalosť %1$s %2$s"
-
-#: src/gui/gcal-quick-add-popover.c:314
-#, c-format
-msgid "New Event Today"
-msgstr "Nová udalosť na dnes"
-
-#: src/gui/gcal-quick-add-popover.c:318
-#, c-format
-msgid "New Event Tomorrow"
-msgstr "Nová udalosť na zajtra"
-
-#: src/gui/gcal-quick-add-popover.c:322
-#, c-format
-msgid "New Event Yesterday"
-msgstr "Nová udalosť na včera"
-
-#: src/gui/gcal-quick-add-popover.c:328
-msgid "New Event next Monday"
-msgstr "Nová udalosť na nasledujúci pondelok"
-
-#: src/gui/gcal-quick-add-popover.c:329
-msgid "New Event next Tuesday"
-msgstr "Nová udalosť na nasledujúci utorok"
-
-#: src/gui/gcal-quick-add-popover.c:330
-msgid "New Event next Wednesday"
-msgstr "Nová udalosť na nasledujúcu stredu"
-
-#: src/gui/gcal-quick-add-popover.c:331
-msgid "New Event next Thursday"
-msgstr "Nová udalosť na nasledujúci štvrtok"
-
-#: src/gui/gcal-quick-add-popover.c:332
-msgid "New Event next Friday"
-msgstr "Nová udalosť na nasledujúci piatok"
-
-#: src/gui/gcal-quick-add-popover.c:333
-msgid "New Event next Saturday"
-msgstr "Nová udalosť na nasledujúcu sobotu"
-
-#: src/gui/gcal-quick-add-popover.c:334
-msgid "New Event next Sunday"
-msgstr "Nová udalosť na nasledujúcu nedeľu"
-
-#. Translators: %d is the numeric day of month
-#: src/gui/gcal-quick-add-popover.c:346
-#, c-format
-msgid "New Event on January %d"
-msgstr "Nová udalosť na %d. január"
-
-#: src/gui/gcal-quick-add-popover.c:347
-#, c-format
-msgid "New Event on February %d"
-msgstr "Nová udalosť na %d. február"
-
-#: src/gui/gcal-quick-add-popover.c:348
-#, c-format
-msgid "New Event on March %d"
-msgstr "Nová udalosť na %d. marec"
-
-#: src/gui/gcal-quick-add-popover.c:349
-#, c-format
-msgid "New Event on April %d"
-msgstr "Nová udalosť na %d. apríl"
-
-#: src/gui/gcal-quick-add-popover.c:350
-#, c-format
-msgid "New Event on May %d"
-msgstr "Nová udalosť na %d. máj"
-
-#: src/gui/gcal-quick-add-popover.c:351
-#, c-format
-msgid "New Event on June %d"
-msgstr "Nová udalosť na %d. jún"
-
-#: src/gui/gcal-quick-add-popover.c:352
-#, c-format
-msgid "New Event on July %d"
-msgstr "Nová udalosť na %d. júl"
-
-#: src/gui/gcal-quick-add-popover.c:353
-#, c-format
-msgid "New Event on August %d"
-msgstr "Nová udalosť na %d. august"
-
-#: src/gui/gcal-quick-add-popover.c:354
-#, c-format
-msgid "New Event on September %d"
-msgstr "Nová udalosť na %d. september"
-
-#: src/gui/gcal-quick-add-popover.c:355
-#, c-format
-msgid "New Event on October %d"
-msgstr "Nová udalosť na %d. október"
-
-#: src/gui/gcal-quick-add-popover.c:356
-#, c-format
-msgid "New Event on November %d"
-msgstr "Nová udalosť na %d. november"
-
-#: src/gui/gcal-quick-add-popover.c:357
-#, c-format
-msgid "New Event on December %d"
-msgstr "Nová udalosť na %d. december"
-
-#. Translators: %1$s is the event name, %2$s is the start hour, and %3$s is the end hour.
-#. * To avoid spurious line wrapping, use non-breaking space characters around the en dash.
-#: src/gui/gcal-quick-add-popover.c:426
-#, c-format
-#| msgid "%1$s, %2$s – %3$s"
-msgid "%1$s, %2$s – %3$s"
-msgstr "%1$s, %2$s – %3$s"
-
-#: src/gui/gcal-search-button.blp:26
-msgid "Search Events"
-msgstr "Hľadať udalosti"
-
-#: src/gui/gcal-search-button.blp:44
-msgid "Search events"
-msgstr "Hľadať udalosti"
-
-#: src/gui/gcal-search-button.c:179
-msgid "No results found"
-msgstr "Nenašli sa žiadne výsledky"
-
-#: src/gui/gcal-search-button.c:179
-#, c-format
-#| msgid "No results found"
-msgid "One result found"
-msgid_plural "%u results found"
-msgstr[0] "Nájdených %u výsledkov"
-msgstr[1] "Nájdený jeden výsledok"
-msgstr[2] "Nájdené %u výsledky"
-
-#: src/gui/gcal-sync-indicator.blp:19
-msgctxt "tooltip"
-msgid "Synchronizing Remote Calendars"
-msgstr "Synchronizujú sa vzdialené kalendáre"
-
-#: src/gui/gcal-weather-settings.blp:17
-msgid "Show Weather"
-msgstr "Zobraziť počasie"
-
-#: src/gui/gcal-weather-settings.blp:31
-msgid "Automatic Location"
-msgstr "Automatická poloha"
-
-#: src/gui/gcal-weather-settings.blp:40
-msgid "Search locations"
-msgstr "Hľadať umiestnenia"
-
-#: src/gui/gcal-window.blp:126
-msgid "Drop Event Files to Import"
-msgstr "Presuňte sem súbory s udalosťami, ktoré sa majú importovať"
+#: data/ui/contacts-crop-dialog.blp:8
+msgid "Take a Picture"
+msgstr "Zachytenie fotografie"
 
 # tooltip
-#: src/gui/gcal-window.blp:178
-msgid "Toggle Sidebar"
-msgstr "Prepne bočný panel"
+#: data/ui/contacts-editable-avatar.blp:19
+msgid "Change Avatar"
+msgstr "Zmení podobizeň"
 
-#: src/gui/gcal-window.blp:203
-msgid "Main Menu"
-msgstr "Hlavná ponuka"
+# tooltip
+#: data/ui/contacts-editable-avatar.blp:39
+msgid "Remove Avatar"
+msgstr "Odstráni podobizeň"
 
-#: src/gui/gcal-window.blp:209
-msgctxt "tooltip"
-msgid "Search"
-msgstr "Hľadať"
+# about dialog title
+#: data/ui/contacts-import-dialog.blp:8
+msgid "Import Contacts"
+msgstr "Importovať kontakty"
 
-#: src/gui/gcal-window.blp:224
-msgid "_Month"
-msgstr "_Mesiac"
-
-#: src/gui/gcal-window.blp:238
-msgid "_Week"
-msgstr "_Týždeň"
-
-#: src/gui/gcal-window.blp:251
-msgid "_Agenda"
-msgstr "_Agenda"
-
-#: src/gui/gcal-window.blp:286
-msgid "_Today"
-msgstr "_Dnes"
-
-# tooltipy
-#: src/gui/gcal-window.blp:290
-msgid "Go to Today"
-msgstr "Prejde na dnešný deň"
-
-#: src/gui/gcal-window.blp:306
-msgctxt "tooltip"
-msgid "Add Event"
-msgstr "Pridať udalosť"
-
-#: src/gui/gcal-window.blp:312
-msgid "Manage Calendars"
-msgstr "Správa kalendárov"
-
-#: src/gui/gcal-window.blp:372
-msgid "_Synchronize Calendars"
-msgstr "_Synchronizovať kalendáre"
-
-#: src/gui/gcal-window.blp:379
-msgid "_Date & Time Settings…"
-msgstr "Nastavenia _dátumu a času…"
-
-#: src/gui/gcal-window.blp:384
-msgid "_Online Accounts…"
-msgstr "Úč_ty služieb…"
-
-#: src/gui/gcal-window.blp:399
-msgid "_Keyboard Shortcuts"
-msgstr "_Klávesové skratky"
-
-#: src/gui/gcal-window.blp:404
-msgid "_About Calendar"
-msgstr "_O aplikácii Kalendár"
-
-#: src/gui/gcal-window.c:255
-msgid "Previous Week"
-msgstr "Minulý týždeň"
-
-#: src/gui/gcal-window.c:286
-msgid "Next Week"
-msgstr "Budúci týždeň"
-
-#: src/gui/gcal-window.c:408
-msgid "Week"
-msgstr "Týždeň"
-
-#: src/gui/gcal-window.c:414
-msgid "Agenda"
-msgstr "Agenda"
-
-#: src/gui/gcal-window.c:992
-msgid "Another event deleted"
-msgstr "Iná udalosť bola odstránená"
-
-#: src/gui/gcal-window.c:992
-msgid "Event deleted"
-msgstr "Udalosť bola odstránená"
-
-#: src/gui/gcal-window.c:1057
-msgid "Could not import some files: Not ICS files"
-msgstr "Niektoré súbory sa nepodarilo importovať: nejde o súbory ICS"
-
-#: src/gui/gcal-window.c:1062
-#, c-format
-msgid "Could not import “%s”: Not an ICS file"
-msgstr "Nepodarilo sa importovať „%s“: nejde o súbor ICS"
-
-# header
-#: src/gui/importer/gcal-import-dialog.blp:5
-msgid "Import Files…"
-msgstr "Importovanie súborov…"
-
-#: src/gui/importer/gcal-import-dialog.blp:25
+#: data/ui/contacts-import-dialog.blp:25
 msgid "_Import"
 msgstr "_Importovať"
 
-#: src/gui/importer/gcal-import-dialog.blp:51
-msgid "C_alendar"
-msgstr "K_alendár"
+# desktop entry name
+#: data/ui/contacts-link-suggestion-grid.blp:52
+msgid "Link Contacts"
+msgstr "Prepojiť kontakty"
 
-#: src/gui/importer/gcal-import-dialog.c:338
-#, c-format
-msgid "Import %d event"
-msgid_plural "Import %d events"
-msgstr[0] "Importovanie %d udalostí"
-msgstr[1] "Importovanie %d udalosti"
-msgstr[2] "Importovanie %d udalostí"
+#: data/ui/contacts-main-window.blp:7
+msgid "List Contacts By:"
+msgstr "Kontakty zoraďovať podľa:"
 
-#: src/gui/importer/gcal-import-file-row.c:181
-msgid "Starts"
-msgstr "Začína"
+#: data/ui/contacts-main-window.blp:10
+msgid "_First Name"
+msgstr "_Krstného mena"
 
-#: src/gui/importer/gcal-import-file-row.c:182
-msgid "Ends"
-msgstr "Končí"
+#: data/ui/contacts-main-window.blp:16
+msgid "_Surname"
+msgstr "_Priezviska"
 
-#: src/gui/importer/gcal-import-file-row.c:183
-msgid "Description"
-msgstr "Popis"
+#: data/ui/contacts-main-window.blp:24
+msgid "_Import From File…"
+msgstr "_Importovať zo súboru…"
 
-#: src/gui/importer/gcal-importer.c:34
-msgid "No error"
-msgstr "Bez chyby"
+# menu item
+#: data/ui/contacts-main-window.blp:29
+msgid "_Export All Contacts…"
+msgstr "_Exportovať všetky kontakty…"
 
-#: src/gui/importer/gcal-importer.c:37
-msgid "Bad argument to function"
-msgstr "Nesprávny parameter funkcie"
+#: data/ui/contacts-main-window.blp:36
+msgid "_Preferences"
+msgstr "_Predvoľby"
 
-#: src/gui/importer/gcal-importer.c:41
-msgid "Failed to allocate a new object in memory"
-msgstr "Zlyhalo pridelenie nového objektu v pamäti"
+#: data/ui/contacts-main-window.blp:41
+msgid "_Keyboard Shortcuts"
+msgstr "_Klávesové skratky"
 
-#: src/gui/importer/gcal-importer.c:44
-msgid "File is malformed, invalid, or corrupted"
-msgstr "Súbor je zdeformovaný, neplatný alebo poškodený"
+# menu
+#: data/ui/contacts-main-window.blp:46
+msgid "_Help"
+msgstr "_Pomocník"
+
+# about dialog title
+#: data/ui/contacts-main-window.blp:51
+msgid "_About Contacts"
+msgstr "_O aplikácii Kontakty"
 
 # tooltip
-#: src/gui/importer/gcal-importer.c:47
-msgid "Failed to parse the calendar contents"
-msgstr "Zlyhalo analyzovanie obsahu kalendára"
+#: data/ui/contacts-main-window.blp:60
+msgid "Mark as Favorite"
+msgstr "Označiť ako obľúbený"
 
-#: src/gui/importer/gcal-importer.c:50
-msgid "Failed to read file"
-msgstr "Zlyhalo čítanie súboru"
+# tooltip
+#: data/ui/contacts-main-window.blp:66
+msgid "Unmark as Favorite"
+msgstr "Zrušiť označenie ako obľúbený"
 
-#: src/gui/importer/gcal-importer.c:57
-msgid "Internal error"
-msgstr "Vnútorná chyba"
+#: data/ui/contacts-main-window.blp:72
+msgid "Share as QR Code"
+msgstr "Sprístupniť QR kódom"
 
-#: src/gui/importer/gcal-importer.c:112
-msgid "File is not an iCalendar (.ics) file"
-msgstr "Súbor nie je súborom vo formáte iCalendar (.ics)"
+#: data/ui/contacts-main-window.blp:77
+msgid "Export"
+msgstr "Exportovať"
 
-#: src/gui/shortcuts-dialog.blp:6
-msgctxt "shortcut dialog"
-msgid "General"
-msgstr "Všeobecné"
+# tooltip
+#: data/ui/contacts-main-window.blp:84
+msgid "Delete Contact"
+msgstr "Odstráni kontakt"
 
-#: src/gui/shortcuts-dialog.blp:9
-msgctxt "shortcut dialog"
-msgid "Open Main Menu"
-msgstr "Otvorenie hlavnej ponuky"
+# tooltip
+#: data/ui/contacts-main-window.blp:143
+msgid "Add New Contact"
+msgstr "Pridá nový kontakt"
 
-#: src/gui/shortcuts-dialog.blp:14
-msgctxt "shortcut dialog"
-msgid "Toggle Sidebar"
-msgstr "Prepnutie bočného panela"
+#: data/ui/contacts-main-window.blp:152
+msgid "Main Menu"
+msgstr "Hlavná ponuka"
 
-#: src/gui/shortcuts-dialog.blp:19
-msgctxt "shortcut dialog"
-msgid "New Event"
-msgstr "Nová udalosť"
+# tooltip
+#: data/ui/contacts-main-window.blp:159
+msgid "Select Contacts"
+msgstr "Vyberie kontakty"
 
-#: src/gui/shortcuts-dialog.blp:24
-msgctxt "shortcut dialog"
-msgid "Manage Calendars"
-msgstr "Správa kalendárov"
+# tooltip
+#: data/ui/contacts-main-window.blp:168
+msgid "Cancel Selection"
+msgstr "Zruší výber"
 
-#: src/gui/shortcuts-dialog.blp:29
-msgctxt "shortcut dialog"
-msgid "Synchronize Calendars"
-msgstr "Synchronizácia kalendárov"
+# placeholder
+#: data/ui/contacts-main-window.blp:181
+msgid "Search contacts"
+msgstr "Vyhľadajte kontakty"
 
-#: src/gui/shortcuts-dialog.blp:34
-msgctxt "shortcut dialog"
-msgid "Close Window"
-msgstr "Zatvorenie okna"
+#. Translators: Export refers to the verb
+#: data/ui/contacts-main-window.blp:227 src/contacts-main-window.vala:626
+msgid "_Export"
+msgstr "_Exportovať"
 
-#: src/gui/shortcuts-dialog.blp:39
-msgctxt "shortcut dialog"
-msgid "Search"
-msgstr "Vyhľadávanie"
+# tooltip
+#: data/ui/contacts-main-window.blp:229
+msgid "Export Selected Contacts"
+msgstr "Exportuje vybrané kontakty"
 
-#: src/gui/shortcuts-dialog.blp:44
-msgctxt "shortcut dialog"
-msgid "Show Help"
-msgstr "Zobrazenie pomocníka"
+# button
+#. Translators: Link refers to the verb, from linking contacts together
+#: data/ui/contacts-main-window.blp:238
+msgid "_Link"
+msgstr "_Prepojiť"
 
-#: src/gui/shortcuts-dialog.blp:49
-msgctxt "shortcut dialog"
-msgid "Shortcuts"
-msgstr "Klávesové skratky"
+# tooltip
+#: data/ui/contacts-main-window.blp:240
+msgid "Link Selected Contacts Together"
+msgstr "Prepojí vybrané kontakty dohromady"
 
-#: src/gui/shortcuts-dialog.blp:55
-msgctxt "shortcut dialog"
-msgid "Navigation"
-msgstr "Navigácia"
+#: data/ui/contacts-main-window.blp:253
+msgid "_Delete"
+msgstr "O_dstrániť"
 
-#: src/gui/shortcuts-dialog.blp:58
-msgctxt "shortcut dialog"
-msgid "Go Back"
-msgstr "Prejdenie späť"
+# tooltip
+#: data/ui/contacts-main-window.blp:294
+msgid "Edit Contact"
+msgstr "Upraví kontakt"
 
-#: src/gui/shortcuts-dialog.blp:63
-msgctxt "shortcut dialog"
-msgid "Go Forward"
-msgstr "Prejdenie dopredu"
+# desktop entry name
+#: data/ui/contacts-main-window.blp:300
+msgid "Contact Menu"
+msgstr "Ponuka kontaktu"
 
-#: src/gui/shortcuts-dialog.blp:68
-msgctxt "shortcut dialog"
-msgid "Show Today"
-msgstr "Zobrazenie dnešku"
+# builtin_address_book
+#: data/ui/contacts-preferences-window.blp:7
+msgid "Address Books"
+msgstr "Adresáre kontaktov"
 
-#: src/gui/shortcuts-dialog.blp:73
-msgctxt "shortcut dialog"
-msgid "Next View"
-msgstr "Nasledujúce zobrazenie"
+#: data/ui/contacts-qr-code-dialog.blp:8
+msgid "Share Contact"
+msgstr "Sprístupnenie kontaktu"
 
-#: src/gui/shortcuts-dialog.blp:78
-msgctxt "shortcut dialog"
-msgid "Previous View"
-msgstr "Predchádzajúce zobrazenie"
+#: data/ui/contacts-qr-code-dialog.blp:30
+msgid "QR Code"
+msgstr "QR kód"
 
-#: src/gui/shortcuts-dialog.blp:84
-msgctxt "shortcut dialog"
-msgid "View"
-msgstr "Zobrazenie"
+#: data/ui/contacts-qr-code-dialog.blp:39
+msgid "Scan to Save"
+msgstr "Uložíte naskenovaním"
 
-#: src/gui/shortcuts-dialog.blp:87
-msgctxt "shortcut dialog"
-msgid "Month View"
-msgstr "Prehľad mesiaca"
+# desktop entry name
+#: data/ui/contacts-setup-window.blp:9
+msgid "Contacts Setup"
+msgstr "Nastavenie aplikácie Kontakty"
 
-#: src/gui/shortcuts-dialog.blp:92
-msgctxt "shortcut dialog"
-msgid "Week View"
-msgstr "Prehľad týždňa"
+# menu
+#: data/ui/contacts-setup-window.blp:17
+msgid "_Quit"
+msgstr "U_končiť"
 
-#: src/gui/views/gcal-agenda-view.blp:27
-msgid "No events"
-msgstr "Žiadne udalosti"
+# tooltip
+#: data/ui/contacts-setup-window.blp:19
+msgid "Cancel Setup And Quit"
+msgstr "Zruší nastavenie a skončí"
 
-#.
-#. * Translators: %A is the full day name, %B is the month name
-#. * and %d is the day of the month as a number between 0 and 31.
-#. * More formats can be found on the doc:
-#. * https://docs.gtk.org/glib/method.DateTime.format.html
-#.
-#: src/gui/views/gcal-agenda-view.c:210
-msgid "%A %B %d"
-msgstr "%A, %d. %B"
+# tooltip
+#. Translators: "Complete" is a verb here: a user finishes the setup by clicking this button
+#: data/ui/contacts-setup-window.blp:29
+msgid "Complete setup"
+msgstr "Dokončí nastavenie"
 
-#: src/gui/views/gcal-agenda-view.c:415
-msgid "On-going"
-msgstr "Prebiehajúce"
+#: data/ui/contacts-setup-window.blp:40
+msgid "Welcome"
+msgstr "Vitajte"
 
-#: src/gui/views/gcal-month-popover.blp:58
-msgid "New Event…"
-msgstr "Nová udalosť…"
-
-#: src/gui/views/gcal-week-header.c:479
-#, c-format
-msgid "Other event"
-msgid_plural "Other %d events"
-msgstr[0] "%d iných udalostí"
-msgstr[1] "Iná udalosť"
-msgstr[2] "%d iné udalosti"
-
-#: src/gui/views/gcal-week-view.c:241
-#| msgid "View Additional Details"
-msgid "Hide Additional Events"
-msgstr "Skryť ďalšie udalosti"
-
-#: src/gui/views/gcal-week-view.c:243
-#| msgid "View Additional Details"
-msgid "Show Additional Events"
-msgstr "Zobraziť ďalšie udalosti"
-
-#: src/utils/gcal-utils.c:1209
-msgid "Modify Multiple Events?"
-msgstr "Upraviť viacero udalostí?"
-
-#: src/utils/gcal-utils.c:1210
+#: data/ui/contacts-setup-window.blp:41
 msgid ""
-"The event you are trying to modify is recurring. The changes you have "
-"selected should be applied to:"
+"Please select your main address book: this is where new contacts will be "
+"added. If you keep your contacts in an online account, you can add them "
+"using the online accounts settings."
 msgstr ""
-"Udalosť, ktorú sa pokúšate upraviť, sa opakuje. Zmeny, ktoré ste vybrali, by "
-"mali byť použité na:"
+"Prosím, vyberte váš hlavný adresár kontaktov: kde budú pridávané nové "
+"kontakty. Ak uchovávate vaše kontakty v účte služby, môžete ich pridávať "
+"prostredníctvom nastavení účtov služieb."
 
-#: src/utils/gcal-utils.c:1214
-msgid "_Only This Event"
-msgstr "_Iba táto udalosť"
+#: data/ui/contacts-shortcuts-dialog.blp:7
+msgctxt "shortcut window"
+msgid "Overview"
+msgstr "Prehľad"
 
-#: src/utils/gcal-utils.c:1220
-msgid "_Subsequent Events"
-msgstr "_Nasledujúce udalosti"
+# menu
+#: data/ui/contacts-shortcuts-dialog.blp:11
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Pomocník"
 
-#: src/utils/gcal-utils.c:1223
-msgid "_All Events"
-msgstr "Všetk_y udalosti"
+#: data/ui/contacts-shortcuts-dialog.blp:16
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Otvoriť ponuku"
 
-#. Conferencing
-#: src/utils/gcal-utils.c:1326
-msgid "BlueJeans"
-msgstr "BlueJeans"
+#: data/ui/contacts-shortcuts-dialog.blp:21
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Zobraziť predvoľby"
 
-#: src/utils/gcal-utils.c:1327 src/utils/gcal-utils.c:1328
-msgid "BigBlueButton"
-msgstr "BigBlueButton"
+# MČ: zobrazí sa, keď nie je vybraný kontakt
+# label
+#: data/ui/contacts-shortcuts-dialog.blp:26
+msgctxt "shortcut window"
+msgid "Create a new contact"
+msgstr "Vytvoriť nový kontakt"
 
-#: src/utils/gcal-utils.c:1329
-msgid "Google Meet"
-msgstr "Google Meet"
+#: data/ui/contacts-shortcuts-dialog.blp:31
+msgctxt "shortcut window"
+msgid "Search contacts"
+msgstr "Hľadať kontakty"
 
-#: src/utils/gcal-utils.c:1330 src/utils/gcal-utils.c:1331
-msgid "Jitsi"
-msgstr "Jitsi"
+#: data/ui/contacts-shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Shortcut list"
+msgstr "Zoznam skratiek"
 
-#: src/utils/gcal-utils.c:1332
-msgid "Uber Conference"
-msgstr "Konferencia Uber"
+# menu
+#: data/ui/contacts-shortcuts-dialog.blp:41
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Ukončiť"
 
-#: src/utils/gcal-utils.c:1333
-msgid "GNOME Meet"
-msgstr "GNOME Meet"
+#: data/ui/contacts-shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Editing or creating a contact"
+msgstr "Úprava alebo vytvorenie kontaktu"
 
-#: src/utils/gcal-utils.c:1334
-msgid "Microsoft Teams"
-msgstr "Microsoft Teams"
+#: data/ui/contacts-shortcuts-dialog.blp:50
+msgctxt "shortcut window"
+msgid "Save current changes to contact"
+msgstr "Uložiť aktuálne zmeny do kontaktu"
 
-#: src/utils/gcal-utils.c:1335
-msgid "Whereby"
-msgstr "Whereby"
+#: data/ui/contacts-shortcuts-dialog.blp:55
+msgctxt "shortcut window"
+msgid "Cancel current changes for contact"
+msgstr "Zrušiť aktuálne zmeny v kontakte"
 
-#: src/utils/gcal-utils.c:1336
-msgid "Webex"
-msgstr "Webex"
+# popis voľby príkazového riadka
+#: src/contacts-app.vala:35
+msgid "Show contact with this email address"
+msgstr "Zobrazí kontakt s touto emailovou adresou"
 
-#: src/utils/gcal-utils.c:1337
-msgid "Zoom"
-msgstr "Zoom"
+# popis voľby príkazového riadka
+#: src/contacts-app.vala:36
+msgid "Show contact with this individual id"
+msgstr "Zobrazí kontakt s týmto identifikátorom"
 
-#. Map
-#: src/utils/gcal-utils.c:1340
-msgid "View Map"
-msgstr "Zobraziť mapu"
+# popis voľby príkazového riadka
+#: src/contacts-app.vala:37
+msgid "Show contacts with the given filter"
+msgstr "Zobrazí kontakty podľa zadaného filtra"
 
-#: src/utils/gcal-utils.c:1341
-msgid "OpenStreetMap"
-msgstr "OpenStreetMap"
+#: src/contacts-app.vala:38
+msgid "Show the current version of Contacts"
+msgstr "Zobrazí aktuálnu verziu aplikácie Kontakty"
 
-#: src/utils/gcal-utils.c:1342 src/utils/gcal-utils.c:1343
-msgid "Google Maps"
-msgstr "Mapy Google"
+# dialog title
+#: src/contacts-app.vala:103 src/contacts-app.vala:164
+msgid "Contact not found"
+msgstr "Kontakt sa nenašiel"
 
-#: src/utils/gcal-utils.c:1344
-msgid "Bing Maps"
-msgstr "Mapy Bing"
-
-#~ msgid "Toggle Alarm Sound"
-#~ msgstr "Prepnúť zvuk upozornenia"
-
-#~ msgid "Add"
-#~ msgstr "Pridať"
-
+#: src/contacts-app.vala:104
 #, c-format
-#~ msgid "%s (this calendar is read-only)"
-#~ msgstr "%s (tento kalendár je iba na čítanie)"
+msgid "No contact with id %s found"
+msgstr "Žiadny kontakt s identifikátorom %s nebol nájdený"
 
-#~ msgid "_Calendars"
-#~ msgstr "_Kalendáre"
+#: src/contacts-app.vala:105 src/contacts-app.vala:166
+#: src/contacts-avatar-selector.vala:248
+msgid "_Close"
+msgstr "_Zavrieť"
 
-#~ msgid "_Manage Calendars…"
-#~ msgstr "_Spravovať kalendáre…"
+# about dialog
+#: src/contacts-app.vala:147
+msgid "translator-credits"
+msgstr ""
+"Marián Čavojský <cavo+gnomel10n@cavo.sk>\n"
+"Dušan Kazik <prescott66@gmail.com>"
 
-#~ msgctxt "shortcut window"
-#~ msgid "Open Calendars Menu"
-#~ msgstr "Otvoriť ponuku kalendára"
+#: src/contacts-app.vala:148
+msgid ""
+"© 2011 Red Hat, Inc.\n"
+"© 2011-2020 The Contacts Developers"
+msgstr ""
+"© 2011 Red Hat, Inc.\n"
+"© 2011-2020 Vývojári aplikácie Kontakty"
 
-#~ msgctxt "shortcut window"
-#~ msgid "New Event"
-#~ msgstr "Nová udalosť"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Manage Calendars"
-#~ msgstr "Správa kalendárov"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Search"
-#~ msgstr "Hľadať"
-
+#: src/contacts-app.vala:165
 #, c-format
-#~| msgid "week %d"
-#~ msgid "Week %d"
-#~ msgstr "%d. týždeň"
+msgid "No contact with email address %s found"
+msgstr "Žiadny kontakt s emailovou adresou %s nebol nájdený"
 
-#~ msgid "The GNOME Project"
-#~ msgstr "Projekt GNOME"
+#: src/contacts-app.vala:227
+msgid "Primary address book not found"
+msgstr "Nenašiel sa žiadny hlavný adresár kontaktov"
 
-#~ msgid "Default _Calendar"
-#~ msgstr "_Predvolený kalendár"
+#: src/contacts-app.vala:229
+msgid ""
+"Contacts can't find the configured primary address book. You might "
+"experience issues creating or editing contacts"
+msgstr ""
+"Aplikácia Kontakty nevie nájsť nastavený hlavný adresár kontaktov. Môžete "
+"naraziť na problémy s vytváraním alebo úpravou kontaktov"
 
-#~ msgid "Add new events to this calendar by default"
-#~ msgstr "Pridávať nové udalosti predvolene do tohto kalendára"
+#: src/contacts-app.vala:230
+msgid "Go To _Preferences"
+msgstr "Prejsť na _predvoľby"
 
-#~ msgid "Done"
-#~ msgstr "Hotovo"
+# MČ: zobrazí sa, keď nie je vybraný kontakt
+# label
+#: src/contacts-app.vala:334
+msgid "Select contact file"
+msgstr "Výber súboru s kontaktmi"
 
-#~ msgid "Select Calendar"
-#~ msgstr "Vyberte kalendár"
+#: src/contacts-app.vala:335
+msgid "Import"
+msgstr "Importovať"
 
-#~ msgid "Schedule"
-#~ msgstr "Plán"
+#: src/contacts-app.vala:341
+msgid "vCard files"
+msgstr "súbory vCard"
 
+#: src/contacts-avatar-selector.vala:117
+msgid "No Camera Detected"
+msgstr "Nebola zistená žiadna kamera"
+
+#  FileChooserDialog title
+#: src/contacts-avatar-selector.vala:190
+msgid "Browse for more pictures"
+msgstr "Vyhľadanie ďalších obrázkov"
+
+#: src/contacts-avatar-selector.vala:191
+msgid "_Open"
+msgstr "_Otvoriť"
+
+#: src/contacts-avatar-selector.vala:196
+msgid "Image File"
+msgstr "Súbor obrázka"
+
+#: src/contacts-avatar-selector.vala:247
+msgid "Failed to set avatar."
+msgstr "Zlyhalo nastavenie podobizne."
+
+#: src/contacts-contact-editor.vala:190
+msgid "_Show More"
+msgstr "Zo_braziť viac"
+
+#: src/contacts-contact-editor.vala:283
+msgid "Add email"
+msgstr "Pridať email"
+
+#: src/contacts-contact-editor.vala:309
+msgid "Add phone number"
+msgstr "Pridať telefónne číslo"
+
+# label pred url
+#: src/contacts-contact-editor.vala:336
+msgid "Website"
+msgstr "Webová stránka"
+
+#: src/contacts-contact-editor.vala:347
+#: src/core/contacts-full-name-chunk.vala:38
+msgid "Full name"
+msgstr "Celé meno"
+
+#: src/contacts-contact-editor.vala:358
+#: src/core/contacts-nickname-chunk.vala:36
+msgid "Nickname"
+msgstr "Prezývka"
+
+#: src/contacts-contact-editor.vala:409
+#: src/core/contacts-birthday-chunk.vala:40
+msgid "Birthday"
+msgstr "Narodeniny"
+
+#: src/contacts-contact-editor.vala:491
+msgid "Organization"
+msgstr "Organizácia"
+
+#: src/contacts-contact-editor.vala:497
+msgid "Role"
+msgstr "Úloha"
+
+#: src/contacts-contact-editor.vala:620
+msgid "Label"
+msgstr "Menovka"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "Street"
+msgstr "Ulica"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "Extension"
+msgstr "Miestna časť"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "City"
+msgstr "Mesto"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "State/Province"
+msgstr "Štát/provincia"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "Zip/Postal Code"
+msgstr "PSČ"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "PO box"
+msgstr "P.O. Box"
+
+# postal_element_names
+#: src/contacts-contact-editor.vala:724
+msgid "Country"
+msgstr "Krajina"
+
+#: src/contacts-contact-list.vala:136
+msgid "Favorites"
+msgstr "Obľúbené"
+
+# menu item
+#: src/contacts-contact-list.vala:138
+msgid "All Contacts"
+msgstr "Všetky kontakty"
+
+# tooltip
+#: src/contacts-contact-sheet.vala:203
 #, c-format
-#~ msgid "Last %A"
-#~ msgstr "Minulý/-ú %A"
+msgid "Send an email to %s"
+msgstr "Odošle email na adresu %s"
 
+# tooltip
+#: src/contacts-contact-sheet.vala:284
+msgid "Visit website"
+msgstr "Navštívi webovú stránku"
+
+#: src/contacts-contact-sheet.vala:321
+msgid "Their birthday is today! 🎉"
+msgstr "Dnes má narodeniny! 🎉"
+
+# tooltip
+#: src/contacts-contact-sheet.vala:368
+msgid "Show on the map"
+msgstr "Zobrazí na mape"
+
+# MČ: zobrazí sa, keď nie je vybraný kontakt
+# label
+#: src/contacts-delete-operation.vala:25
 #, c-format
-#~ msgid "This %A"
-#~ msgstr "Tento/Túto %A"
+msgid "Deleting %d contact"
+msgid_plural "Deleting %d contacts"
+msgstr[0] "Odstraňuje sa %d kontaktov"
+msgstr[1] "Odstraňuje sa %d kontakt"
+msgstr[2] "Odstraňujú sa %d kontakty"
 
-#~ msgid "00 AM"
-#~ msgstr "00 dopoludnia"
+# builtin_address_book
+#. Special-case the local address book
+#: src/contacts-esd-setup.vala:140 src/contacts-utils.vala:108
+msgid "Local Address Book"
+msgstr "Miestny adresár kontaktov"
 
-#~ msgid "00:00"
-#~ msgstr "00:00"
+# builtin_address_book
+#: src/contacts-esd-setup.vala:143 src/contacts-esd-setup.vala:158
+#: src/contacts-utils.vala:138
+msgid "Google"
+msgstr "Google"
 
-#~ msgid ""
-#~ "Alternatively, enter the web address of an online calendar you want to "
-#~ "import, or open a supported calendar file."
-#~ msgstr ""
-#~ "V inom prípade zadajte webovú adresu online kalendára, ktorý chcete "
-#~ "importovať, alebo otvorte podporovaný súbor s kalendárom."
+# uid_for_contact
+#: src/contacts-esd-setup.vala:155
+msgid "Local Contact"
+msgstr "Miestny kontakt"
 
-#~ msgid "Open a File"
-#~ msgstr "Otvoriť súbor"
+# im_service
+#: src/contacts-im-service.vala:19
+msgid "AOL Instant Messenger"
+msgstr "AOL Instant Messenger"
 
-#~ msgid "Calendar files"
-#~ msgstr "Súbory kalendára"
+# im_service
+#: src/contacts-im-service.vala:20
+msgid "Facebook"
+msgstr "Facebook"
 
-#~ msgid "Calendar for GNOME"
-#~ msgstr "Kalendár prostredia GNOME"
+# im_service
+#: src/contacts-im-service.vala:21
+msgid "Gadu-Gadu"
+msgstr "Gadu-Gadu"
 
-#~ msgid ""
-#~ "GNOME Calendar is a simple and beautiful calendar application designed to "
-#~ "perfectly fit the GNOME desktop. By reusing the components which the "
-#~ "GNOME desktop is built on, Calendar nicely integrates with the GNOME "
-#~ "ecosystem."
-#~ msgstr ""
-#~ "Kalendár prostredia GNOME je jednoduchá a nádherná aplikácia s kalendárom "
-#~ "navrhnutá tak, aby perfektne zapasovala do prostredia GNOME. Použitím "
-#~ "komponentov, na ktorých je zostavené prostredie GNOME, je Kalendár "
-#~ "integrovaný s ekosystémom prostredia GNOME."
+# im_service
+#: src/contacts-im-service.vala:22
+msgid "Google Talk"
+msgstr "Google Talk"
 
-#~ msgid ""
-#~ "We aim to find the perfect balance between nicely crafted features and "
-#~ "user-centred usability. No excess, nothing missing. You’ll feel "
-#~ "comfortable using Calendar, like you’ve been using it for ages!"
-#~ msgstr ""
-#~ "Našim cieľom je nájsť dokonalé vyváženie medzi užitočnými funkciami a "
-#~ "použiteľnosťou. Bez zbytočností, bez nedostatkov. Pri používaní programu "
-#~ "Kalendár sa budete cítiť pohodlne, ako keby ste ho už používali roky!"
+# im_service
+#: src/contacts-im-service.vala:23
+msgid "Novell Groupwise"
+msgstr "Novell Groupwise"
 
-#~ msgid "Undo"
-#~ msgstr "Vrátiť späť"
+# im_service
+#: src/contacts-im-service.vala:24
+msgid "ICQ"
+msgstr "ICQ"
 
-#~ msgid "Settings"
-#~ msgstr "Nastavenia"
+# im_service
+#: src/contacts-im-service.vala:25
+msgid "IRC"
+msgstr "IRC"
 
-#~ msgid "Calendar name"
-#~ msgstr "Názov kalendára"
+# im_service
+#: src/contacts-im-service.vala:26
+msgid "Jabber"
+msgstr "Jabber"
 
+# im_service
+#: src/contacts-im-service.vala:27
+msgid "Livejournal"
+msgstr "Livejournal"
+
+# im_service
+#: src/contacts-im-service.vala:28
+msgid "Local network"
+msgstr "Miestna sieť"
+
+# im_service
+#: src/contacts-im-service.vala:29
+msgid "Windows Live Messenger"
+msgstr "Windows Live Messenger"
+
+# im_service
+#: src/contacts-im-service.vala:30
+msgid "MySpace"
+msgstr "MySpace"
+
+# im_service
+#: src/contacts-im-service.vala:31
+msgid "MXit"
+msgstr "MXit"
+
+# im_service
+#: src/contacts-im-service.vala:32
+msgid "Napster"
+msgstr "Napster"
+
+# im_service
+#: src/contacts-im-service.vala:33
+msgid "Ovi Chat"
+msgstr "Ovi Chat"
+
+# im_service
+#: src/contacts-im-service.vala:34
+msgid "Tencent QQ"
+msgstr "Tencent QQ"
+
+# im_service
+#: src/contacts-im-service.vala:35
+msgid "IBM Lotus Sametime"
+msgstr "IBM Lotus Sametime"
+
+# im_service
+#: src/contacts-im-service.vala:36
+msgid "SILC"
+msgstr "SILC"
+
+# im_service
+#: src/contacts-im-service.vala:37
+msgid "sip"
+msgstr "sip"
+
+# im_service
+#: src/contacts-im-service.vala:38
+msgid "Skype"
+msgstr "Skype"
+
+# im_service
+# MČ: Je to služba (service), ale asi to bude vhodné preložiť. Pôvodne som myslel, že sa niektorá služba tak volá.
+#: src/contacts-im-service.vala:39
+msgid "Telephony"
+msgstr "Telefónia"
+
+# im_service
+#: src/contacts-im-service.vala:40
+msgid "Trepia"
+msgstr "Trepia"
+
+# im_service
+#: src/contacts-im-service.vala:41 src/contacts-im-service.vala:42
+msgid "Yahoo! Messenger"
+msgstr "Yahoo! Messenger"
+
+# im_service
+#: src/contacts-im-service.vala:43
+msgid "Zephyr"
+msgstr "Zephyr"
+
+#: src/contacts-import-dialog.vala:59
+msgid "An error occurred reading the selected file"
+msgstr "Vyskytla sa chyba počas čítania vybraného súboru"
+
+#: src/contacts-import-dialog.vala:83
+#, c-format
+msgid "An error occurred reading the file '%s'"
+msgstr "Vyskytla sa chyba počas čítania súboru „%s“"
+
+#: src/contacts-import-dialog.vala:90
+msgid "The imported file does not seem to contain any contacts"
+msgstr "Zdá sa, že importovaný súbor neobsahuje žiadne kontakty"
+
+# desktop entry name
+#: src/contacts-import-dialog.vala:95
+#, c-format
+msgid "Found %u contact"
+msgid_plural "Found %u contacts"
+msgstr[0] "Nájdených %u kontaktov"
+msgstr[1] "Nájdený %u kontakt"
+msgstr[2] "Nájdené %u kontakty"
+
+#: src/contacts-import-dialog.vala:127
+msgid "Processing contacts..."
+msgstr "Spracovávajú sa kontakty..."
+
+#: src/contacts-import-dialog.vala:132
+#, c-format
+msgid "By continuing, you will import %u contact"
+msgid_plural "By continuing, you will import %u contacts"
+msgstr[0] "Pokračovaním naimportujete %u kontaktov"
+msgstr[1] "Pokračovaním naimportujete %u kontakt"
+msgstr[2] "Pokračovaním naimportujete %u kontakty"
+
+# desktop entry name
+#: src/contacts-link-operation.vala:27
+#, c-format
+msgid "Linked %d contact"
+msgid_plural "Linked %d contacts"
+msgstr[0] "Prepojených %d kontaktov"
+msgstr[1] "Prepojený %d kontakt"
+msgstr[2] "Prepojené %d kontakty"
+
+#: src/contacts-link-suggestion-grid.vala:38
+#, c-format
+msgid "Is this the same person as %s from %s?"
+msgstr "Je to tá istá osoba ako %s z %s?"
+
+#: src/contacts-link-suggestion-grid.vala:41
+#, c-format
+msgid "Is this the same person as %s?"
+msgstr "Je to tá istá osoba ako %s?"
+
+# MǙ: kontakt
+#: src/contacts-main-window.vala:185
+#, c-format
+msgid "%llu Selected"
+msgid_plural "%llu Selected"
+msgstr[0] "%llu vybraných"
+msgstr[1] "%llu vybraný"
+msgstr[2] "%llu vybrané"
+
+#: src/contacts-main-window.vala:215
+msgid "_Add"
+msgstr "_Pridať"
+
+# label
+#: src/contacts-main-window.vala:242
+#, c-format
+msgid "Editing %s"
+msgstr "Upravuje sa %s"
+
+# MǙ: kontakt
+#: src/contacts-main-window.vala:282
+#, c-format
+msgid "%d Selected"
+msgid_plural "%d Selected"
+msgstr[0] "%d vybratých"
+msgstr[1] "%d vybratý"
+msgstr[2] "%d vybraté"
+
+#: src/contacts-main-window.vala:302 src/contacts-main-window.vala:532
+#: src/contacts-main-window.vala:577
+msgid "_Undo"
+msgstr "_Vrátiť"
+
+#: src/contacts-main-window.vala:402
+msgid "New Contact"
+msgstr "Nový kontakt"
+
+#: src/contacts-main-window.vala:459
+msgid "Discard changes?"
+msgstr "Zahodiť zmeny?"
+
+#: src/contacts-main-window.vala:460
+msgid "Changes which are not saved will be permanently lost."
+msgstr "Zmeny, ktoré nebudú uložené, sa nenávratne stratia."
+
+#: src/contacts-main-window.vala:462
+msgid "_Discard"
+msgstr "Za_hodiť"
+
+#. Open up a file chooser
+#: src/contacts-main-window.vala:625
+msgid "Export to file"
+msgstr "Export do súboru"
+
+# desktop entry name
+#: src/contacts-main-window.vala:634
+msgid "contacts.vcf"
+msgstr "kontakty.vcf"
+
+# builtin_address_book
+#: src/contacts-preferences-window.vala:17
+msgid "Primary Address Book"
+msgstr "Hlavný adresár kontaktov"
+
+# DK:label
+#: src/contacts-preferences-window.vala:18
+msgid ""
+"New contacts will be added to the selected address book. You are able to "
+"view and edit contacts from other address books."
+msgstr ""
+"Nové kontakty budú pridané do vybratého adresára kontaktov. Môžete prezerať "
+"a upravovať kontakty z iných adresárov kontaktov."
+
+# button
+#: src/contacts-preferences-window.vala:27
+msgid "_Online Accounts"
+msgstr "Účty sl_užieb"
+
+# tooltip
+#: src/contacts-preferences-window.vala:32
+msgid "Open the Online Accounts panel in Settings"
+msgstr "Otvorí panel účtov služieb v nastaveniach"
+
+#: src/contacts-qr-code-dialog.vala:20
+#, c-format
+msgid "Scan the QR code to save the contact <b>%s</b>."
+msgstr "Naskenovaním QR kódu uložíte kontakt <b>%s</b>."
+
+#: src/contacts-unlink-operation.vala:26
+msgid "Unlinking contacts"
+msgstr "Ruší sa prepojenie kontaktov"
+
+# menu item
+#: src/core/contacts-addresses-chunk.vala:17
+msgid "Postal addresses"
+msgstr "Poštové adresy"
+
+#: src/core/contacts-alias-chunk.vala:33
+msgid "Alias"
+msgstr "Prezývka"
+
+#: src/core/contacts-avatar-chunk.vala:27
+msgid "Avatar"
+msgstr "Podobizeň"
+
+#: src/core/contacts-contact.vala:27
+msgid "Unnamed Person"
+msgstr "Osoba bez mena"
+
+# menu item
+#: src/core/contacts-email-addresses-chunk.vala:13
+msgid "Email addresses"
+msgstr "E-mailové adresy"
+
+# im_service
+#: src/core/contacts-im-addresses-chunk.vala:18
+msgid "Instant Messaging addresses"
+msgstr "Adresy rýchlej komunikácie"
+
+#: src/core/contacts-notes-chunk.vala:17
+msgid "Notes"
+msgstr "Poznámky"
+
+#: src/core/contacts-phones-chunk.vala:17
+msgid "Phone numbers"
+msgstr "Telefónne čísla"
+
+#. TRANSLATORS: This is the role of a contact in an organisation (e.g. CEO)
+#: src/core/contacts-roles-chunk.vala:19
+msgid "Roles"
+msgstr "Funkcie"
+
+# DK: "role" at "organisation"
+#. TRANSLATORS: "$ROLE at $ORGANISATION", e.g. "CEO at Linux Inc."
+#: src/core/contacts-roles-chunk.vala:119
+#, c-format
+msgid "%s at %s"
+msgstr "%s v organizácii %s"
+
+#. TRANSLATORS: This is a field which contains a name decomposed in several
+#. parts, rather than a single freeform string for the full name
+#: src/core/contacts-structured-name-chunk.vala:41
+msgid "Structured name"
+msgstr "Štruktúrované meno"
+
+# store item
+# label
+# format type
+# telefón
+# *https://bugzilla.gnome.org/show_bug.cgi?id=661235
+#: src/core/contacts-type-descriptor.vala:71
+#: src/core/contacts-type-set.vala:221
+msgid "Other"
+msgstr "Iné"
+
+# phone type
+#. List most specific first, always in upper case
+#: src/core/contacts-type-set.vala:169 src/core/contacts-type-set.vala:190
+#: src/core/contacts-type-set.vala:216 src/core/contacts-type-set.vala:218
+msgid "Home"
+msgstr "Domov"
+
+# phone type
+#: src/core/contacts-type-set.vala:170 src/core/contacts-type-set.vala:191
+#: src/core/contacts-type-set.vala:210 src/core/contacts-type-set.vala:212
+msgid "Work"
+msgstr "Do práce"
+
+# PŠ: aj tak sa použije preklad z evolution-data-server...
+#. List most specific first, always in upper case
+#: src/core/contacts-type-set.vala:189
+msgid "Personal"
+msgstr "Osobné"
+
+# phone type
+#. List most specific first, always in upper case
+#: src/core/contacts-type-set.vala:209
+msgid "Assistant"
+msgstr "Asistent"
+
+# phone type
+#: src/core/contacts-type-set.vala:211
+msgid "Work Fax"
+msgstr "Fax do práce"
+
+# phone type
+#: src/core/contacts-type-set.vala:213
+msgid "Callback"
+msgstr "Callback"
+
+# phone type
+#: src/core/contacts-type-set.vala:214
+msgid "Car"
+msgstr "Do auta"
+
+# phone type
+#: src/core/contacts-type-set.vala:215
+msgid "Company"
+msgstr "Spoločnosť"
+
+# phone type
+#: src/core/contacts-type-set.vala:217
+msgid "Home Fax"
+msgstr "Fax domov"
+
+# phone type
+#: src/core/contacts-type-set.vala:219
+msgid "ISDN"
+msgstr "ISDN"
+
+# phone type
+#: src/core/contacts-type-set.vala:220
+msgid "Mobile"
+msgstr "Mobil"
+
+# phone type
+#: src/core/contacts-type-set.vala:222
+msgid "Fax"
+msgstr "Fax"
+
+# phone type
+#: src/core/contacts-type-set.vala:223
+msgid "Pager"
+msgstr "Pager"
+
+# phone type
+#: src/core/contacts-type-set.vala:224
+msgid "Radio"
+msgstr "Vysielačka"
+
+# phone type
+#: src/core/contacts-type-set.vala:225
+msgid "Telex"
+msgstr "Telex"
+
+# phone type
+#. To translators: TTY is Teletypewriter
+#: src/core/contacts-type-set.vala:227
+msgid "TTY"
+msgstr "Ďalekopis"
+
+#: src/core/contacts-urls-chunk.vala:17
+msgid "URLs"
+msgstr "Adresy URL"
+
+#: src/io/contacts-io-parse-operation.vala:29
+#, c-format
+msgid "Importing contacts from '%s'"
+msgstr "Importujú sa kontakty z „%s“"
+
+#: src/org.gnome.Contacts.gschema.xml:6
+msgid "First-time setup done."
+msgstr "Prvotné nastavenie bolo dokončené."
+
+# PM: je to popis gsettings
+#  nastavte na true ak používateľ prešiel sprievodca prvotným nastavením
+# podľa mna by tam malo byť v originále nieco také ze nastavte na true ak sa sprievodca nemá zobrazovat - skús nahlásit bug.
+#  PK: suhlasim s petom, nahlas bug
+# MČ: osobne sa mi to takto pozdáva. Ak to teraz na drihý krát cez vás neprejde, nahlásim bug.
+#: src/org.gnome.Contacts.gschema.xml:7
+msgid "Set to true after the user has run the first-time setup wizard."
+msgstr ""
+"Nastavte na hodnotu true, keď používateľ spustil sprievodcu prvotného "
+"nastavenia."
+
+#: src/org.gnome.Contacts.gschema.xml:11
+msgid "Sort contacts on surname."
+msgstr "Usporiadať kontakty podľa priezviska."
+
+#: src/org.gnome.Contacts.gschema.xml:12
+msgid ""
+"If this is set to true, the list of contacts will be sorted on their "
+"surnames. Otherwise, it will be sorted on the first names of the contacts."
+msgstr ""
+"Ak je nastavené na hodnotu true, zoznam kontaktov bude usporiadaný podľa "
+"priezviska kontaktov. V opačnom prípade bude usporiadaný podľa prvého mena "
+"kontaktov."
+
+#: src/org.gnome.Contacts.gschema.xml:19
+msgid "The default height of the contacts window."
+msgstr "Predvolená výška okna kontaktov."
+
+#: src/org.gnome.Contacts.gschema.xml:20
+msgid ""
+"If the window size has not been changed by the user yet this will be used as "
+"the initial value for the height of the window."
+msgstr ""
+"Ak veľkosť okna ešte nebola zmenená používateľom, bude použitá táto hodnota "
+"ako počiatočná pre výšku okna."
+
+#: src/org.gnome.Contacts.gschema.xml:26
+msgid "The default width of the contacts window."
+msgstr "Predvolená šírka okna kontaktov."
+
+#: src/org.gnome.Contacts.gschema.xml:27
+msgid ""
+"If the window size has not been changed by the user yet this will be used as "
+"the initial value for the width of the window."
+msgstr ""
+"Ak veľkosť okna ešte nebola zmenená používateľom, bude použitá táto hodnota "
+"ako počiatočná pre šírku okna."
+
+#: src/org.gnome.Contacts.gschema.xml:32
+msgid "Is the window maximized?"
+msgstr "Je okno maximalizované?"
+
+#: src/org.gnome.Contacts.gschema.xml:33 src/org.gnome.Contacts.gschema.xml:38
+msgid "Stores if the window is currently maximized."
+msgstr "Ukladá, či je okno momentálne maximalizované."
+
+#: src/org.gnome.Contacts.gschema.xml:37
+msgid "Is the window fullscreen"
+msgstr "Okno je v režime na celú obrazovku"
+
+#~ msgid "Can't import: no contacts found"
+#~ msgstr "Nedá sa importovať: Neboj nájdený žiaden kontakt"
+
+# DK:window title
+#~ msgid "Change Addressbook"
+#~ msgstr "Zmeniť adresár kontaktov"
+
+# menu
+#~ msgid "Help"
+#~ msgstr "Pomocník"
+
+# button
 #~ msgid "Cancel"
 #~ msgstr "Zrušiť"
 
-#~ msgid "Toggles the sound of the alarm"
-#~ msgstr "Prepína zvuk upozornenia"
+# DK:GtkLabel
+#~ msgid "Loading"
+#~ msgstr "Načítava sa"
+
+#~ msgid "Done"
+#~ msgstr "Dokončiť"
+
+#~ msgid "Failed to set avatar"
+#~ msgstr "Zlyhalo nastavenie podobizne"
+
+#~ msgid "Change Birthday"
+#~ msgstr "Zmena narodenín"
+
+# popis príkazu
+#~ msgid "A contacts manager for GNOME"
+#~ msgstr "Správca kontaktov prostredia GNOME"
+
+# button
+#~ msgid "Remove"
+#~ msgstr "Odstrániť"
+
+#~ msgid "Back"
+#~ msgstr "Späť"
+
+#~ msgid "More Contact Actions"
+#~ msgstr "Viac akcií pre kontakt"
+
+#~ msgid "Error reading file"
+#~ msgstr "Chyba pri čítaní súboru"
+
+#~ msgid "_OK"
+#~ msgstr "_OK"
+
+#~ msgid "Continue Import?"
+#~ msgstr "Pokračovať v importovaní?"
+
+#~ msgid "C_ontinue"
+#~ msgstr "P_okračovať"
+
+#~ msgid "Calendar event"
+#~ msgstr "Udalosť kalendára"
+
+#~ msgid "Gender"
+#~ msgstr "Pohlavie"
+
+#~ msgid "Group"
+#~ msgstr "Skupina"
+
+#~ msgid "Favourite"
+#~ msgstr "Obľúbený"
+
+#~ msgid "Local ID"
+#~ msgstr "Miestny identifikátor"
+
+#~ msgid "Note"
+#~ msgstr "Poznámka"
+
+# menu item
+#~ msgid "Address"
+#~ msgstr "Adresa"
+
+#~ msgid "Web service"
+#~ msgstr "Webová služba"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Search"
+#~ msgstr "Vyhľadávanie"
+
+# label
+#~ msgid "You can link contacts by selecting them from the contacts list"
+#~ msgstr "Vybratím kontaktov ich môžete prepojiť"
+
+# MČ: ak som správne pochopil, tak tento text bude predvyplnený v políčku na vyhľadanie
+#~ msgid "Type to search"
+#~ msgstr "Text na vyhľadanie"
+
+#~ msgid "Change Address Book…"
+#~ msgstr "Zmeniť adresár kontaktov…"
+
+# PM: účty služieb
+# button
+#~ msgid "Online Accounts <sup>↗</sup>"
+#~ msgstr "Účty služieb <sup>↗</sup>"
 
 # tooltip
-#~ msgid "Click to select the calendar"
-#~ msgstr "Kliknutím vyberiete kalendár"
+#~ msgid "Create new contact"
+#~ msgstr "Vytvorí nový kontakt"
 
-#~ msgid "1 hour"
-#~ msgstr "1 hodina"
+#~ msgid "Menu"
+#~ msgstr "Ponuka"
 
-#~ msgid "1 day"
-#~ msgstr "1 deň"
+# tooltip
+#~ msgid "Select Items"
+#~ msgstr "Vyberie položky"
 
-#~ msgid "2 days"
-#~ msgstr "2 dni"
+# DK:window title
+#~ msgid "Change Address Book"
+#~ msgstr "Zmena adresára kontaktov"
 
-#~ msgid "3 days"
-#~ msgstr "3 dni"
+# DK:button label
+#~ msgid "Change"
+#~ msgstr "Zmeniť"
 
-#~ msgid "1 week"
-#~ msgstr "1 týždeň"
-
-#~ msgid "No. of occurrences"
-#~ msgstr "Počet výskytov"
-
-#~ msgid "Unnamed event"
-#~ msgstr "Nepomenovaná udalosť"
-
-#~ msgid "No event information"
-#~ msgstr "Žiadne informácie o udalosti"
-
-#~ msgid "Edit…"
-#~ msgstr "Upraviť…"
-
-#~ msgctxt "tooltip"
-#~ msgid "Add a new event"
-#~ msgstr "Pridá novú udalosť"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Go back"
-#~ msgstr "Prejdenie späť"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Week view"
-#~ msgstr "Prehľad týždňa"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Month view"
-#~ msgstr "Prehľad mesiaca"
-
-#~ msgid "Window position"
-#~ msgstr "Pozícia okna"
-
-#~ msgid "Window position (x and y)."
-#~ msgstr "Pozícia okna (x a y)."
-
-#~ msgid "Open"
-#~ msgstr "Otvoriť"
-
-#~ msgid "Year view"
-#~ msgstr "Prehľad roka"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Year view"
-#~ msgstr "Prehľad roka"
-
-#~ msgid "Follow system night light"
-#~ msgstr "Nasledovať systémové nočné osvetlenie"
-
-#~ msgid "Use GNOME night light setting to activate night-mode."
+# DK:label
+#~ msgid ""
+#~ "New contacts will be added to the selected address book.\n"
+#~ "You are able to view and edit contacts from other address books."
 #~ msgstr ""
-#~ "Použiť nastavenie nočného osvetlenia prostredia GNOME na aktiváciu "
-#~ "nočného režimu."
+#~ "Nové kontakty budú pridané do vybratého adresára kontaktov.\n"
+#~ "Môžete prezerať a upravovať kontakty z iného adresára kontaktov."
 
-#~ msgid "%B %d…"
-#~ msgstr "%e. %B…"
+# about dialog title
+#~ msgid "About GNOME Contacts"
+#~ msgstr "O aplikácii Kontakty GNOME"
 
-#~ msgid "Add Event…"
-#~ msgstr "Pridať udalosť…"
+# about dialog comment
+#~ msgid "Contact Management Application"
+#~ msgstr "Aplikácia na správu kontaktov"
 
-#~ msgid "Check this out!"
-#~ msgstr "Skontrolovať to!"
+#~ msgid "Add name"
+#~ msgstr "Pridať meno"
 
-#~ msgid "Calendar management"
-#~ msgstr "Správa kalendára"
+#, c-format
+#~ msgid "Unable to create new contacts: %s"
+#~ msgstr "Nepodarilo sa vytvoriť nové kontakty: %s"
 
-#~ msgid "From Web…"
-#~ msgstr "Z webu…"
+#~ msgid "Unable to find newly created contact"
+#~ msgstr "Nepodarilo sa nájsť novovytvorený kontakt"
 
-#~ msgid "Try a different search"
-#~ msgstr "Skúste vyhľadať niečo iné"
+# tooltip
+#~ msgid "Start a call"
+#~ msgstr "Zaháji hovor"
 
-#~ msgid "%d week before"
-#~ msgid_plural "%d weeks before"
-#~ msgstr[0] "Pred %d týždňami"
-#~ msgstr[1] "Pred %d týždňom"
-#~ msgstr[2] "Pred %d týždňami"
+# postal_element_names
+#~ msgid "Set"
+#~ msgstr "Nastaviť"
 
-#~ msgid "%s AM"
-#~ msgstr "%s dopoludnia"
+#~ msgid "Delete field"
+#~ msgstr "Odstrániť pole"
 
-#~ msgid "%s PM"
-#~ msgstr "%s popoludní"
+#~ msgid "https://example.com"
+#~ msgstr "https://priklad.sk"
 
-#~ msgid "org.gnome.Calendar"
-#~ msgstr "org.gnome.Calendar"
+#~ msgid "Unlink"
+#~ msgstr "Zrušiť prepojenie"
+
+#~ msgid "Take Another…"
+#~ msgstr "Zachytiť inú…"
+
+#~ msgid "Share"
+#~ msgstr "Sprístupniť"
+
+# ToolButton
+#~ msgid "Edit"
+#~ msgstr "Upraviť"
+
+# DK:button title
+#~ msgid "Add contact"
+#~ msgstr "Pridať kontakt"
+
+#~ msgid "Setup complete"
+#~ msgstr "Nastavenie je dokončené"
+
+# about dialog
+#~ msgid "GNOME Contacts"
+#~ msgstr "Kontakty prostredia GNOME"
+
+#~ msgid "Unable to take photo."
+#~ msgstr "Nie je možné zachytiť fotografiu."
+
+#~ msgid "Add number"
+#~ msgstr "Pridať číslo"
+
+# notification label
+#~ msgid "%d contacts linked"
+#~ msgid_plural "%d contacts linked"
+#~ msgstr[0] "%d prepojených kontaktov"
+#~ msgstr[1] "%d prepojený kontakt"
+#~ msgstr[2] "%d prepojené kontakty"
+
+# notification label
+#~ msgid "%d contact deleted"
+#~ msgid_plural "%d contacts deleted"
+#~ msgstr[0] "%d odstránených kontaktov"
+#~ msgstr[1] "%d odstránený kontakt"
+#~ msgstr[2] "%d odstránené kontakty"
+
+#  kontakt %s s kontaktom %s
+#~ msgid "%s linked to %s"
+#~ msgstr "kontakt %s prepojený s kontaktom %s"
+
+# PM: preklad zo stránok gooogle
+# persona_store_name
+#~ msgid "Google Circles"
+#~ msgstr "Kruhy Google"
+
+# DK: button label
+#~ msgid "Add"
+#~ msgstr "Pridať"
+
+# menu item
+#~ msgid "Home email"
+#~ msgstr "Domáci email"
+
+# menu item
+#~ msgid "Work email"
+#~ msgstr "Email do práce"
+
+# menu item
+#~ msgid "Mobile phone"
+#~ msgstr "Mobil"
+
+# menu item
+#~ msgid "Home phone"
+#~ msgstr "Telefón domov"
+
+# menu item
+#~ msgid "Work phone"
+#~ msgstr "Telefón do práce"
+
+# menu item
+#~ msgid "Work address"
+#~ msgstr "Adresa do práce"
+
+# MenuButton
+#~ msgid "New Detail"
+#~ msgstr "Nová podrobnosť"
+
+#~ msgid "Edit details"
+#~ msgstr "Upraví podrobnosti"
+
+#~ msgid "You need to enter some data"
+#~ msgstr "Musíte zadať nejaké údaje"
+
+# DK: ...sa nenašiel
+#~ msgid "Unexpected internal error: created contact was not found"
+#~ msgstr "Neočakávaná vnútorná chyba: vytvorený kontakt sa nenašiel"
+
+#~| msgid "gnome-contacts"
+#~ msgid "org.gnome.Contacts"
+#~ msgstr "org.gnome.Contacts"
 
 #~ msgid "_About"
 #~ msgstr "_O programe"
 
-#~ msgid "_Quit"
-#~ msgstr "_Ukončiť"
+# menu
+#~ msgid "Quit"
+#~ msgstr "Ukončiť"
 
-#~ msgid "Click to set up"
-#~ msgstr "Kliknutím nastavíte"
+#~ msgid "Selection mode"
+#~ msgstr "Režim výberu"
 
-#~ msgid "Nextcloud"
-#~ msgstr "Nextcloud"
+# DK:window title
+#~ msgid "Select Address Book"
+#~ msgstr "Výber adresára kontaktov"
 
-#~ msgid "Overview"
-#~ msgstr "Prehľad"
+# tooltip
+#~ msgid "Install GNOME Maps to open location."
+#~ msgstr "Nainštaluje Mapy prostredia GNOME na otvorenie umiestnenia."
 
-#~ msgid "Calendar Address"
-#~ msgstr "Adresa kalendára"
+# popis príkazu
+#~ msgid "— contact management"
+#~ msgstr "— správa kontaktov"
 
-#~ msgid "All day"
-#~ msgstr "Celý deň"
+#~ msgid "Does %s from %s belong here?"
+#~ msgstr "Patrí sem kontakt %s z %s?"
 
-#~ msgid "Use the entry above to search for events."
-#~ msgstr "Použite pole vyššie na vyhľadanie udalostí."
+#~ msgid "Do these details belong to %s?"
+#~ msgstr "Patria tieto podrobnosti kontaktu %s?"
 
-#~ msgid "Unnamed Calendar"
-#~ msgstr "Nepomenovaný kalendár"
+#~ msgid "Yes"
+#~ msgstr "Áno"
 
-#~ msgid "Off"
-#~ msgstr "Vypnutý"
+#~ msgid "No"
+#~ msgstr "Nie"
 
-#~ msgid "On"
-#~ msgstr "Zapnutý"
+#~ msgid "%s"
+#~ msgstr "%s"
 
-#~ msgid "Expired"
-#~ msgstr "Vypršala"
+#~ msgid "No results matched search"
+#~ msgstr "Vyhľadávaním sa nenašli žiadne výsledky"
 
-#~ msgid "Add Eve_nt…"
-#~ msgstr "Pridať udalosť…"
+#~ msgid "Suggestions"
+#~ msgstr "Odporúčania"
 
-#~ msgid "Copyright © %d The Calendar authors"
-#~ msgstr "Autorské práva © %d Autori aplikácie Kalendár"
+#~ msgid "Contact deleted: “%s”"
+#~ msgstr "Odstránený kontakt: „%s“"
 
-#~ msgid "Other events"
-#~ msgstr "Iné udalosti"
+#~ msgid "View subset"
+#~ msgstr "Zobrazovať podmnožiny"
 
-#~ msgid "— Calendar management"
-#~ msgstr "- Správa kalendára"
+#~| msgid "friends;address book;"
+#~ msgid "x-office-address-book"
+#~ msgstr "x-office-address-book"
 
-#~ msgid "List of the disabled sources"
-#~ msgstr "Zoznam zakázaných zdrojov"
+#~ msgid "January"
+#~ msgstr "január"
 
-#~ msgid "Sources disabled last time Calendar ran"
-#~ msgstr "Zdroje zakázané pri poslednom spustení kalendára"
+#~ msgid "February"
+#~ msgstr "február"
 
-#~ msgid "_Search…"
-#~ msgstr "_Hľadať…"
+#~ msgid "April"
+#~ msgstr "apríl"
 
-#~ msgid "_Calendars…"
-#~ msgstr "_Kalendáre…"
+#~ msgid "June"
+#~ msgstr "jún"
 
-#~ msgid "week %d / %d"
-#~ msgstr "týždeň č. %d / %d"
+#~ msgid "July"
+#~ msgstr "júl"
 
-#~ msgid "New Event from %s to %s"
-#~ msgstr "Nová udalosť od %s do %s"
+#~ msgid "August"
+#~ msgstr "august"
 
-#~ msgid "New Event on %s, %s – %s"
-#~ msgstr "Nová udalosť na deň %s, %s – %s"
+#~ msgid "September"
+#~ msgstr "september"
 
-#~ msgid "Midnight"
-#~ msgstr "Polnoc"
+#~ msgid "October"
+#~ msgstr "október"
 
-#~ msgid "Noon"
-#~ msgstr "Poludnie"
+#~ msgid "November"
+#~ msgstr "november"
 
-#~ msgid "00:00 PM"
-#~ msgstr "00:00 Popoludní"
+#~ msgid "December"
+#~ msgstr "december"
 
-#~ msgid "Create"
-#~ msgstr "Vytvoriť"
+# menu
+#~ msgid "_Change Address Book..."
+#~ msgstr "_Zmeniť adresár kontaktov…"
 
-#~ msgid "%.2d:%.2d AM"
-#~ msgstr "%.2d:%.2d dopoludnia"
-
-#~ msgid "%.2d:%.2d PM"
-#~ msgstr "%.2d:%.2d popoludní"
-
-#~ msgid "Max Content Height"
-#~ msgstr "Maximálna výška obsahu"
-
-#~ msgid "The maximum height request that can be made."
-#~ msgstr "Maximálna požiadavka na výšku, aká môže byť vytvorená."
-
-#~ msgid "Max Content Width"
-#~ msgstr "Maximálne šírka obsahu"
-
-#~ msgid "The maximum width request that can be made."
-#~ msgstr "Maximálna požiadavka na  šírku, aká môže byť vytvorená."
-
-#~ msgid "%m/%d/%y"
-#~ msgstr "%d/%m/%y"
-
-#~ msgid "%.2d:%.2d %s"
-#~ msgstr "%.2d:%.2d %s"
+# menu item
+#~ msgid "Personal email"
+#~ msgstr "Osobný email"
