@@ -5,8 +5,9 @@
 # Cheng Lu <dawndiy.dev@gmail.com>, 2016.
 # Bin Li <binli@gnome.org>, 2016.
 # Qizhi Zhou <zhouqz@yahoo.com>, 2016.
+# Dinzhong Chen <wsxy162@gmail.com>, 2017.
 # Mingcong Bai <jeffbai@aosc.xyz>, 2018.
-# Dingzhong Chen <wsxy162@gmail.com>, 2017-2019.
+# Dingzhong Chen <wsxy162@gmail.com>, 2019.
 # lumingzh <lumingzh@qq.com>, 2022-2026.
 #
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Project-Id-Version: gnome-calendar master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
 "POT-Creation-Date: 2026-12-11 12:21+0000\n"
-"PO-Revision-Date: 2026-12-23 09:17+0800\n"
+"PO-Revision-Date: 2026-12-25 17:06+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -63,7 +64,7 @@ msgstr "活动视图类型"
 
 #: data/org.gnome.calendar.gschema.xml.in:17
 msgid "Type of the active window view, default value is: monthly view"
-msgstr "当前窗口视图类型，默认值：月视图"
+msgstr "活动窗口视图类型，默认值为：月视图"
 
 #: data/org.gnome.calendar.gschema.xml.in:21
 msgid "Weather Service Configuration"
@@ -85,7 +86,7 @@ msgstr "周网格的当前缩放级别"
 
 #: data/org.gnome.calendar.gschema.xml.in:32
 msgid "Number of week rows displayed by the Month view"
-msgstr "月视图显示的周行数"
+msgstr "月视图所显示的周行数"
 
 #: data/org.gnome.calendar.gschema.xml.in:33
 msgid "The current number of week rows displayed by the Month view"
@@ -106,8 +107,8 @@ msgid ""
 "meetings and appointments, public events, travel logistics, or other "
 "commitments in your life."
 msgstr ""
-"GNOME 日历是一款简洁好用的工具，帮您规划日程、掌握近期安排，无论您的时间排满"
-"会议、约会、公开活动、出行计划，或是其他个人事务。"
+"GNOME 日历是一款简洁优雅的工具，可帮您规划日程、掌握未来数日与数周的安排，无"
+"论是会议、约会、公开活动、出行事宜，还是生活里其他待办事项，都能妥善管理。"
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:22
 msgid ""
@@ -882,7 +883,7 @@ msgstr "显示版本号"
 
 #: src/gui/gcal-application.c:78
 msgid "Increase verbosity level. Can be used multiple times."
-msgstr "提高日志详细级别，可同时使用多个以提高级别。"
+msgstr "可通过重复使用该参数，来提高日志详细级别。"
 
 #: src/gui/gcal-application.c:83
 msgid "Open calendar on the passed date"
@@ -900,13 +901,14 @@ msgstr "版权所有 © 2012–%d 日历的作者们"
 #: src/gui/gcal-application.c:252
 msgid "translator-credits"
 msgstr ""
-"tuhaihe <1132321739qq@gmail.com>, 2013, 2020.\n"
-"Cheng Lu <dawndiy.dev@gmail.com>, 2016.\n"
-"Bin Li <binli@gnome.org>, 2016.\n"
-"Qizhi Zhou <zhouqz@yahoo.com>, 2016.\n"
-"Mingcong Bai <jeffbai@aosc.xyz>, 2018.\n"
-"Dingzhong Chen <wsxy162@gmail.com>, 2017, 2019.\n"
-"lumingzh <lumingzh@qq.com>, 2022-2026."
+"tuhaihe <1132321739qq@gmail.com>, 2013, 2020\n"
+"Cheng Lu <dawndiy.dev@gmail.com>, 2016\n"
+"Bin Li <binli@gnome.org>, 2016\n"
+"Qizhi Zhou <zhouqz@yahoo.com>, 2016\n"
+"Mingcong Bai <jeffbai@aosc.io>, 2018\n"
+"Dinzhong Chen <wsxy162@gmail.com>, 2017, 2019\n"
+"lumingzh <lumingzh@qq.com>, 2022-2026\n"
+"Wang Yiqing <wangyiqing@kylinos.cn>, 2026"
 
 #: src/gui/gcal-application.c:257 src/gui/gcal-window.blp:406
 msgid "Weather"
@@ -1733,7 +1735,7 @@ msgstr "修改多个事件？"
 msgid ""
 "The event you are trying to modify is recurring. The changes you have "
 "selected should be applied to:"
-msgstr "您要修改的是重复事件，所选的更改会应用到："
+msgstr "您正在修改的是重复事件，所做更改将应用于："
 
 #: src/utils/gcal-utils.c:880
 msgid "_Only This Event"
