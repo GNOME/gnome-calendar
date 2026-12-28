@@ -164,11 +164,6 @@ gcal_stack_label_size_allocate (GtkWidget *widget,
                                 int        baseline)
 {
   GcalStackLabel *self = GCAL_STACK_LABEL (widget);
-  int label_natural_width;
-
-  gtk_widget_measure (self->label, GTK_ORIENTATION_HORIZONTAL, height,
-                      NULL, &label_natural_width,
-                      NULL, NULL);
 
   gtk_widget_allocate (self->label, width, height, baseline, NULL);
 }
