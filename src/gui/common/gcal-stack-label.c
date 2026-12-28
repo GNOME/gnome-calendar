@@ -25,8 +25,6 @@ struct _GcalStackLabel
 
   GtkWidget *label;
 
-  int        width;
-
   GtkStringList *string_list;
 };
 
@@ -272,43 +270,6 @@ gcal_stack_label_set_label (GcalStackLabel *self,
   gtk_label_set_label (GTK_LABEL (self->label), label);
 
   g_object_notify_by_pspec (G_OBJECT (self), properties[PROP_LABEL]);
-}
-
-/**
- * gcal_stack_label_compute_labels:
- * @self: a #GcalStackLabel
- * @labels: (transfer none): an array of labels
- *
- * Computes and sets the widest label provided by @labels as the width of
- * the widget to guarantee a fixed width when cycling through them.
- */
-void
-gcal_stack_label_compute_labels (GcalStackLabel *self,
-                                 GtkStringList  *labels)
-{
-  int max_width = 0;
-  unsigned int n_items;
-
-  g_assert (GCAL_IS_STACK_LABEL (self));
-  g_assert (GTK_IS_STRING_LIST (labels));
-
-  n_items = g_list_model_get_n_items (G_LIST_MODEL (labels));
-
-  for (int i = 0; i < n_items; i++)
-    {
-      g_autoptr (PangoLayout) layout = NULL;
-      const char *label = gtk_string_list_get_string (labels, i);
-      int width;
-
-      layout = gtk_widget_create_pango_layout (self->label, label);
-
-      pango_layout_get_pixel_size (layout, &width, NULL);
-      max_width = MAX (max_width, width);
-    }
-
-  self->width = max_width;
-
-  gtk_widget_queue_resize (GTK_WIDGET (self));
 }
 
 /**
