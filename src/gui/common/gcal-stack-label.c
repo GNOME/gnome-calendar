@@ -26,6 +26,8 @@ struct _GcalStackLabel
   GtkWidget *label;
 
   int        width;
+
+  GtkStringList *string_list;
 };
 
 G_DEFINE_FINAL_TYPE_WITH_CODE (GcalStackLabel, gcal_stack_label, GTK_TYPE_WIDGET,
@@ -34,6 +36,7 @@ G_DEFINE_FINAL_TYPE_WITH_CODE (GcalStackLabel, gcal_stack_label, GTK_TYPE_WIDGET
 enum {
   PROP_0,
   PROP_LABEL,
+  PROP_STRING_LIST,
   N_PROPS,
 };
 
@@ -43,6 +46,16 @@ static GParamSpec *properties [N_PROPS];
 /*
  * GObject overrides
  */
+
+static void
+gcal_stack_label_dispose (GObject *object)
+{
+  GcalStackLabel *self = GCAL_STACK_LABEL (object);
+
+  g_clear_object (&self->string_list);
+
+  G_OBJECT_CLASS (gcal_stack_label_parent_class)->dispose (object);
+}
 
 static void
 gcal_stack_label_finalize (GObject *object)
@@ -68,6 +81,10 @@ gcal_stack_label_get_property (GObject    *object,
       g_value_set_string (value, gcal_stack_label_get_label (self));
       break;
 
+    case PROP_STRING_LIST:
+      g_value_set_object (value, gcal_stack_label_get_string_list (self));
+      break;
+
     default:
       G_OBJECT_WARN_INVALID_PROPERTY_ID (object, prop_id, pspec);
     }
@@ -85,6 +102,10 @@ gcal_stack_label_set_property (GObject      *object,
     {
     case PROP_LABEL:
       gcal_stack_label_set_label (self, g_value_get_string (value));
+      break;
+
+    case PROP_STRING_LIST:
+      gcal_stack_label_set_string_list (self, g_value_get_object (value));
       break;
 
     default:
@@ -134,9 +155,7 @@ gcal_stack_label_size_allocate (GtkWidget *widget,
                       NULL, &label_natural_width,
                       NULL, NULL);
 
-  g_assert_cmpint (self->width, >=, label_natural_width);
-
-  gtk_widget_allocate (self->label, self->width, height, baseline, NULL);
+  gtk_widget_allocate (self->label, width, height, baseline, NULL);
 }
 
 
@@ -150,6 +169,7 @@ gcal_stack_label_class_init (GcalStackLabelClass *klass)
   GObjectClass *object_class = G_OBJECT_CLASS (klass);
   GtkWidgetClass *widget_class = GTK_WIDGET_CLASS (klass);
 
+  object_class->dispose = gcal_stack_label_dispose;
   object_class->finalize = gcal_stack_label_finalize;
   object_class->get_property = gcal_stack_label_get_property;
   object_class->set_property = gcal_stack_label_set_property;
@@ -167,6 +187,16 @@ gcal_stack_label_class_init (GcalStackLabelClass *klass)
   properties[PROP_LABEL] =
       g_param_spec_string ("label", NULL, NULL,
                            NULL,
+                           G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS | G_PARAM_EXPLICIT_NOTIFY);
+
+  /**
+   * GcalStackLabel:string-list:
+   *
+   * The string list.
+   */
+  properties[PROP_STRING_LIST] =
+      g_param_spec_object ("string-list", NULL, NULL,
+                           GTK_TYPE_STRING_LIST,
                            G_PARAM_READWRITE | G_PARAM_STATIC_STRINGS | G_PARAM_EXPLICIT_NOTIFY);
 
   g_object_class_install_properties (object_class, N_PROPS, properties);
@@ -262,5 +292,43 @@ gcal_stack_label_compute_labels (GcalStackLabel *self,
   self->width = max_width;
 
   gtk_widget_queue_resize (GTK_WIDGET (self));
+}
+
+/**
+ * gcal_stack_label_get_string_list:
+ * @self: a stack label
+ *
+ * Gets the string list.
+ *
+ * Returns: (transfer none): the string list
+ */
+GtkStringList *
+gcal_stack_label_get_string_list (GcalStackLabel *self)
+{
+  g_return_val_if_fail (GCAL_IS_STACK_LABEL (self), NULL);
+
+  return self->string_list;
+}
+
+/**
+ * gcal_stack_label_set_string_list:
+ * @self: a stack label
+ * @string_list: (transfer none): an array of labels
+ *
+ * Sets the string list.
+ */
+void
+gcal_stack_label_set_string_list (GcalStackLabel *self,
+                                  GtkStringList  *string_list)
+{
+  g_return_if_fail (GCAL_IS_STACK_LABEL (self));
+  g_return_if_fail (GTK_IS_STRING_LIST (string_list));
+
+  if (!g_set_object (&self->string_list, string_list))
+    return;
+
+  gtk_widget_queue_resize (GTK_WIDGET (self));
+
+  g_object_notify_by_pspec (G_OBJECT (self), properties[PROP_STRING_LIST]);
 }
 
