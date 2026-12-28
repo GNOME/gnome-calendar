@@ -7,22 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calendar/issues\n"
-"POT-Creation-Date: 2026-09-13 20:37+0000\n"
-"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"POT-Creation-Date: 2026-12-11 12:21+0000\n"
+"PO-Revision-Date: 2026-12-28 17:30+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
-"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
 "X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.Calendar.desktop.in.in:2
-#: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:13
-#: src/gui/common/gcal-calendar-combo-row.blp:5 src/gui/gcal-window.blp:5
-#: src/gui/gcal-window.c:414 src/main.c:35
+#: data/org.gnome.Calendar.desktop.in.in:2 src/appdata/org.gnome.Calendar.metainfo.xml.in.in:13 src/gui/common/gcal-calendar-combo-row.blp:5 src/gui/gcal-window.blp:5 src/gui/gcal-window.c:419 src/main.c:36
 msgid "Calendar"
 msgstr "Kalendārs"
 
@@ -65,12 +61,8 @@ msgid "Weather Service Configuration"
 msgstr "Laikapstākļu pakalpojuma konfigurācija"
 
 #: data/org.gnome.calendar.gschema.xml.in:22
-msgid ""
-"Whether weather reports are shown, automatic locations are used and a "
-"location-name"
-msgstr ""
-"Vai tiek rādīti laikapstākļi, tiek izmantotas automātiskās atrašanās vietas "
-"un atrašanās vietas nosaukums (location-name)"
+msgid "Whether weather reports are shown, automatic locations are used and a location-name"
+msgstr "Vai tiek rādīti laikapstākļi, tiek izmantotas automātiskās atrašanās vietas un atrašanās vietas nosaukums (location-name)"
 
 #: data/org.gnome.calendar.gschema.xml.in:26
 msgid "Zoom level of the week grid"
@@ -79,6 +71,14 @@ msgstr "Nedēļas režģa tuvinājuma līmenis"
 #: data/org.gnome.calendar.gschema.xml.in:27
 msgid "The current zoom level of the week grid"
 msgstr "Pašreizējais nedēļas režģa tuvinājuma līmenis"
+
+#: data/org.gnome.calendar.gschema.xml.in:32
+msgid "Number of week rows displayed by the Month view"
+msgstr "Mēneša skatā redzamo nedēļu rindu skaits"
+
+#: data/org.gnome.calendar.gschema.xml.in:33
+msgid "The current number of week rows displayed by the Month view"
+msgstr "Pašreizējais mēneša skatā redzamo nedēļu rindu skaits"
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:10
 msgid "The GNOME Project"
@@ -89,47 +89,16 @@ msgid "Manage your schedule"
 msgstr "Pārvaldiet savu grafiku"
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:17
-msgid ""
-"GNOME Calendar is an elegant tool to help you plan and stay on top of your "
-"schedule for upcoming days and weeks, whether your months are filled with "
-"meetings and appointments, public events, travel logistics, or other "
-"commitments in your life."
-msgstr ""
-"GNOME Kalendārs ir elegants rīks, kas jums palīdz plānot savu tuvāko dienu "
-"un nedēļu grafiku; tas palīdzēs jums izsekot savām sanāksmēm, vizītēm, "
-"sabiedriskajiem pasākumiem, ceļojumu loģistikai un citiem savas dzīves "
-"notikumiem."
+msgid "GNOME Calendar is an elegant tool to help you plan and stay on top of your schedule for upcoming days and weeks, whether your months are filled with meetings and appointments, public events, travel logistics, or other commitments in your life."
+msgstr "GNOME Kalendārs ir elegants rīks, kas jums palīdz plānot savu tuvāko dienu un nedēļu grafiku; tas palīdzēs jums izsekot savām sanāksmēm, vizītēm, sabiedriskajiem pasākumiem, ceļojumu loģistikai un citiem savas dzīves notikumiem."
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:22
-msgid ""
-"Easily create and manage unlimited calendars and events with GNOME "
-"Calendar's infinite scrolling month view, week timetable, and scheduling "
-"list view."
-msgstr ""
-"Viegli veidojiet un pārvaldiet neierobežotu skaitu kalendāru un notikumu ar "
-"GNOME Kalendāra bezgalīgās ritināšanas mēneša skatu, nedēļas grafiku un "
-"plānošanas saraksta skatu."
+msgid "Easily create and manage unlimited calendars and events with GNOME Calendar's infinite scrolling month view, week timetable, and scheduling list view."
+msgstr "Viegli veidojiet un pārvaldiet neierobežotu skaitu kalendāru un notikumu ar GNOME Kalendāra bezgalīgās ritināšanas mēneša skatu, nedēļas grafiku un plānošanas saraksta skatu."
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:26
-msgid ""
-"Integrating the latest GNOME technologies and design best practices, GNOME "
-"Calendar builds on top of the mature Evolution data server to manage large "
-"quantities of events and to provide integration with other applications. You "
-"can add calendars from various online calendaring services (like NextCloud, "
-"Google Calendar, and CalDAV / WebDAV servers), enabling you to synchronize "
-"your events across multiple devices and platforms. GNOME Calendar also "
-"supports local and offline calendaring, so you can use it anywhere and "
-"anytime while travelling (or after civilization's collapse.)"
-msgstr ""
-"Integrējot jaunākās GNOME tehnoloģijas un dizaina labo praksi, GNOME "
-"Kalendārs ir būvēts uz nobriedušā Evolution datu servera pamata, kas spēj "
-"pārvaldīt lielu notikumu daudzumu un nodrošina integrāciju ar citām "
-"lietotnēm. Jūs varat pievienot kalendārus no dažādiem tiešsaistes kalendāru "
-"pakalpojumiem (piemēram, NextCloud, Google Calendar un CalDAV / WebDAV "
-"serveriem), kas jums ļauj sinhronizēt savus notikumus starp dažādām ierīcēm "
-"un platformām. GNOME Kalendārs atbalsta arī lokālos un bezsaistes "
-"kalendārus, lai jūs to varētu izmantot jebkurā vietā un laikā, kamēr ceļojat "
-"(vai arī pēc civilizācijas sabrukuma)."
+msgid "Integrating the latest GNOME technologies and design best practices, GNOME Calendar builds on top of the mature Evolution data server to manage large quantities of events and to provide integration with other applications. You can add calendars from various online calendaring services (like NextCloud, Google Calendar, and CalDAV / WebDAV servers), enabling you to synchronize your events across multiple devices and platforms. GNOME Calendar also supports local and offline calendaring, so you can use it anywhere and anytime while travelling (or after civilization's collapse.)"
+msgstr "Integrējot jaunākās GNOME tehnoloģijas un dizaina labo praksi, GNOME Kalendārs ir būvēts uz nobriedušā Evolution datu servera pamata, kas spēj pārvaldīt lielu notikumu daudzumu un nodrošina integrāciju ar citām lietotnēm. Jūs varat pievienot kalendārus no dažādiem tiešsaistes kalendāru pakalpojumiem (piemēram, NextCloud, Google Calendar un CalDAV / WebDAV serveriem), kas jums ļauj sinhronizēt savus notikumus starp dažādām ierīcēm un platformām. GNOME Kalendārs atbalsta arī lokālos un bezsaistes kalendārus, lai jūs to varētu izmantot jebkurā vietā un laikā, kamēr ceļojat (vai arī pēc civilizācijas sabrukuma)."
 
 #: src/appdata/org.gnome.Calendar.metainfo.xml.in.in:39
 msgid "calendars"
@@ -202,21 +171,21 @@ msgstr "Notikumu redaktors"
 #. Translators: %1$s is the start date and %2$s is the end date.
 #. Translators: %1$s is the start date, and %2$s. For example: June 21 –
 #. November 29, 2022
-#: src/core/gcal-event.c:1937 src/gui/gcal-event-popover.c:422
+#: src/core/gcal-event.c:1944 src/gui/gcal-event-popover.c:422
 #, c-format
 msgid "%1$s – %2$s"
 msgstr "%1$s – %2$s"
 
 #. * Translators: %1$s is the start date, %2$s is the start time,
 #. * %3$s is the end date, and %4$s is the end time.
-#: src/core/gcal-event.c:1945
+#: src/core/gcal-event.c:1952
 #, c-format
 msgid "%1$s %2$s – %3$s %4$s"
 msgstr "%1$s %2$s – %3$s %4$s"
 
 #. Translators: %1$s is a date, %2$s is the start hour, and %3$s is the end
 #. hour
-#: src/core/gcal-event.c:1961
+#: src/core/gcal-event.c:1968
 #, c-format
 msgid "%1$s, %2$s – %3$s"
 msgstr "%1$s, %2$s – %3$s"
@@ -237,24 +206,34 @@ msgstr "Rediģēt kalendāru"
 msgid "Calendar Settings"
 msgstr "Kalendāra iestatījumi"
 
-#: src/gui/calendar-management/gcal-calendars-page.blp:5
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:90
+#: src/gui/calendar-management/gcal-calendars-page.blp:5 src/gui/calendar-management/gcal-new-online-calendar-page.blp:65
 msgid "Calendars"
 msgstr "Kalendāri"
 
-#: src/gui/calendar-management/gcal-calendars-page.blp:37
-msgid "_Add Calendar"
-msgstr "Pievienot k_alendāru"
+#: src/gui/calendar-management/gcal-calendars-page.blp:14 src/gui/calendar-management/gcal-new-local-calendar-page.c:72 src/gui/calendar-management/gcal-new-online-calendar-page.c:93
+#, c-format
+msgid "Add Calendar"
+msgid_plural "Add %1$u Calendars"
+msgstr[0] "Pievienot %1$u kalendāru"
+msgstr[1] "Pievienot %1$u kalendāru"
+msgstr[2] "Pievienot %1$u kalendārus"
+
+#: src/gui/calendar-management/gcal-calendars-page.blp:18
+msgid "New Local Calendar…"
+msgstr "Jauns lokālais kalendārs…"
+
+#: src/gui/calendar-management/gcal-calendars-page.blp:19
+msgid "Add Remote Calendar…"
+msgstr "Pievienot attālo kalendāru…"
 
 #. Create the new toast
 #. TRANSLATORS: %s is a calendar name.
-#: src/gui/calendar-management/gcal-calendars-page.c:349
+#: src/gui/calendar-management/gcal-calendars-page.c:356
 #, c-format
 msgid "Calendar “%s” removed"
 msgstr "Kalendārs „%s” ir noņemts"
 
-#: src/gui/calendar-management/gcal-calendars-page.c:354
-#: src/gui/gcal-window.c:1020
+#: src/gui/calendar-management/gcal-calendars-page.c:361 src/gui/gcal-window.c:1044
 msgid "_Undo"
 msgstr "Atsa_ukt"
 
@@ -270,21 +249,15 @@ msgstr "Konts"
 msgid "Open in Settings"
 msgstr "Atvērt iestatījumos"
 
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:43
-#: src/gui/calendar-management/gcal-edit-calendar-page.c:191
-#: src/gui/event-editor/gcal-summary-section.blp:12
-#: src/gui/gcal-event-popover.blp:152
-#: src/gui/importer/gcal-import-file-row.c:176
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:43 src/gui/calendar-management/gcal-edit-calendar-page.c:191 src/gui/event-editor/gcal-summary-section.blp:12 src/gui/gcal-event-popover.blp:152 src/gui/importer/gcal-import-file-row.c:176
 msgid "Location"
 msgstr "Vieta"
 
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:54
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:20
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:54 src/gui/calendar-management/gcal-new-local-calendar-page.blp:20
 msgid "Calendar Name"
 msgstr "Kalendāra nosaukums"
 
-#: src/gui/calendar-management/gcal-edit-calendar-page.blp:58
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:25
+#: src/gui/calendar-management/gcal-edit-calendar-page.blp:58 src/gui/calendar-management/gcal-new-local-calendar-page.blp:25
 msgid "Color"
 msgstr "Krāsa"
 
@@ -312,96 +285,72 @@ msgstr "Šajā datorā"
 msgid "Export Calendar"
 msgstr "Eksportēt kalendāru"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:5
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:5 src/gui/calendar-management/gcal-new-online-calendar-page.blp:5
 msgid "New Calendar"
 msgstr "Jauns kalendārs"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:17
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:17
 msgid "Create a Local Calendar"
 msgstr "Izveidot lokālo kalendāru"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:42
-msgid "Connect to an Online Calendar"
-msgstr "Savienoties ar tiešsaistes kalendāru"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:50
-msgid ""
-"HTTPS, CalDAV, or Webcal URLs are supported. Online calendars that can only "
-"be updated by the provider will be added as read-only."
-msgstr ""
-"Tiek atbalstīti HTTPS, CalDAV vai Webcal URL. Tiešsaistes kalendāri, kurus "
-"var atjaunināt tikai pakalpojumu sniedzējs, tiks pievienoti kā tikai lasāmi."
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:111
-msgid ""
-"If the calendar belongs to one of your online accounts, you can add it "
-"through the <a href=\"GOA\">online account settings</a>."
-msgstr ""
-"Ja kalendārs pieder kādam no jūsu tiešsaistes kontiem, jūs to varat "
-"pievienot caur <a href=\"GOA\">tiešsaistes kontu iestatījumiem</a>."
-
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:130
-#: src/gui/calendar-management/gcal-new-calendar-page.c:116
+#: src/gui/calendar-management/gcal-new-local-calendar-page.blp:44 src/gui/calendar-management/gcal-new-local-calendar-page.c:79 src/gui/calendar-management/gcal-new-online-calendar-page.blp:105 src/gui/calendar-management/gcal-new-online-calendar-page.c:100
 msgctxt "button"
 msgid "Add Calendar"
 msgstr "Pievienot kalendāru"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:145
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:17
+msgid "Connect to an Online Calendar"
+msgstr "Savienoties ar tiešsaistes kalendāru"
+
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:25
+msgid "HTTPS, CalDAV, or Webcal URLs are supported. Online calendars that can only be updated by the provider will be added as read-only."
+msgstr "Tiek atbalstīti HTTPS, CalDAV vai Webcal URL. Tiešsaistes kalendāri, kurus var atjaunināt tikai pakalpojumu sniedzējs, tiks pievienoti kā tikai lasāmi."
+
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:86
+msgid "If the calendar belongs to one of your online accounts, you can add it through the <a href=\"GOA\">online account settings</a>."
+msgstr "Ja kalendārs pieder kādam no jūsu tiešsaistes kontiem, jūs to varat pievienot caur <a href=\"GOA\">tiešsaistes kontu iestatījumiem</a>."
+
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:120
 msgid "Credentials"
 msgstr "Akreditācijas dati"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:151
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:126
 msgid "User"
 msgstr "Lietotājs"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:155
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:130
 msgid "Password"
 msgstr "Parole"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:165
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:18
-#: src/gui/importer/gcal-import-dialog.blp:18 src/utils/gcal-utils.c:1295
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:140 src/gui/event-editor/gcal-event-editor-dialog.blp:18 src/gui/importer/gcal-import-dialog.blp:18 src/utils/gcal-utils.c:879
 msgid "_Cancel"
 msgstr "At_celt"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.blp:166
+#: src/gui/calendar-management/gcal-new-online-calendar-page.blp:141
 msgid "_Connect"
 msgstr "_Savienot"
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:109
-#, c-format
-msgid "Add Calendar"
-msgid_plural "Add %1$u Calendars"
-msgstr[0] "Pievienot %1$u kalendāru"
-msgstr[1] "Pievienot %1$u kalendāru"
-msgstr[2] "Pievienot %1$u kalendārus"
-
-#: src/gui/calendar-management/gcal-new-calendar-page.c:324
+#: src/gui/calendar-management/gcal-new-online-calendar-page.c:271
 msgid "The URL you have entered appears to be invalid."
 msgstr "Izskatās, ka ievadītais URL ir nederīgs."
 
-#: src/gui/calendar-management/gcal-new-calendar-page.c:379
+#: src/gui/calendar-management/gcal-new-online-calendar-page.c:321
 msgid "A valid user and password are required to connect to this calendar."
-msgstr ""
-"Lai savienotos ar šo kalendāru, ir nepieciešams derīgs lietotājvārds un "
-"parole."
+msgstr "Lai savienotos ar šo kalendāru, ir nepieciešams derīgs lietotājvārds un parole."
 
 #: src/gui/common/gcal-calendar-row.c:72
 msgid "This calendar is hidden"
 msgstr "Šis kalendārs ir slēpts"
 
-#: src/gui/common/gcal-date-chooser.blp:15
-#: src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:408
+#: src/gui/common/gcal-date-chooser.blp:15 src/gui/common/gcal-date-chooser.blp:54 src/gui/gcal-window.c:413
 msgid "Month"
 msgstr "Mēnesis"
 
-#: src/gui/common/gcal-date-chooser.blp:16
-#: src/gui/common/gcal-date-chooser.blp:56 src/gui/gcal-window.c:253
+#: src/gui/common/gcal-date-chooser.blp:16 src/gui/common/gcal-date-chooser.blp:55 src/gui/gcal-window.c:260
 msgid "Previous Month"
 msgstr "Iepriekšējais mēnesis"
 
-#: src/gui/common/gcal-date-chooser.blp:17
-#: src/gui/common/gcal-date-chooser.blp:57 src/gui/gcal-window.c:284
+#: src/gui/common/gcal-date-chooser.blp:17 src/gui/common/gcal-date-chooser.blp:56 src/gui/gcal-window.c:291
 msgid "Next Month"
 msgstr "Nākamais mēnesis"
 
@@ -424,43 +373,43 @@ msgstr "Nākamais gads"
 #. *
 #. * Please make sure these abbreviations match GNOME Shell's
 #. * abbreviations for your language.
-#: src/gui/common/gcal-date-chooser.c:333
+#: src/gui/common/gcal-date-chooser.c:332
 msgctxt "grid sunday"
 msgid "S"
 msgstr "Sv"
 
 #. Translators: Calendar grid abbreviation for Monday
-#: src/gui/common/gcal-date-chooser.c:338
+#: src/gui/common/gcal-date-chooser.c:337
 msgctxt "grid monday"
 msgid "M"
 msgstr "Pr"
 
 #. Translators: Calendar grid abbreviation for Tuesday
-#: src/gui/common/gcal-date-chooser.c:343
+#: src/gui/common/gcal-date-chooser.c:342
 msgctxt "grid tuesday"
 msgid "T"
 msgstr "Ot"
 
 #. Translators: Calendar grid abbreviation for Wednesday
-#: src/gui/common/gcal-date-chooser.c:348
+#: src/gui/common/gcal-date-chooser.c:347
 msgctxt "grid wednesday"
 msgid "W"
 msgstr "Tr"
 
 #. Translators: Calendar grid abbreviation for Thursday
-#: src/gui/common/gcal-date-chooser.c:353
+#: src/gui/common/gcal-date-chooser.c:352
 msgctxt "grid thursday"
 msgid "T"
 msgstr "Ce"
 
 #. Translators: Calendar grid abbreviation for Friday
-#: src/gui/common/gcal-date-chooser.c:358
+#: src/gui/common/gcal-date-chooser.c:357
 msgctxt "grid friday"
 msgid "F"
 msgstr "Pk"
 
 #. Translators: Calendar grid abbreviation for Saturday
-#: src/gui/common/gcal-date-chooser.c:363
+#: src/gui/common/gcal-date-chooser.c:362
 msgctxt "grid saturday"
 msgid "S"
 msgstr "Se"
@@ -577,8 +526,7 @@ msgstr[2] "%1$u minūtes pirms"
 msgid "Event start time"
 msgstr "Notikuma sākuma laiks"
 
-#: src/gui/event-editor/gcal-attendee-row.blp:25
-#: src/gui/event-editor/gcal-organizer-row.blp:25
+#: src/gui/event-editor/gcal-attendee-row.blp:25 src/gui/event-editor/gcal-organizer-row.blp:25
 msgid "Copy email"
 msgstr "Kopēt e-pastu"
 
@@ -590,8 +538,7 @@ msgstr "Deleģēts: "
 msgid "optional"
 msgstr "neobligāts"
 
-#: src/gui/event-editor/gcal-attendee-details-page.blp:5
-#: src/gui/event-editor/gcal-attendees-section.blp:9
+#: src/gui/event-editor/gcal-attendee-details-page.blp:5 src/gui/event-editor/gcal-attendees-section.blp:9
 msgid "Participants"
 msgstr "Dalībnieki"
 
@@ -683,21 +630,15 @@ msgstr "Rediģēt laiku"
 msgid ":"
 msgstr "."
 
-#: src/gui/event-editor/gcal-date-time-chooser.blp:73
-#: src/gui/event-editor/gcal-date-time-chooser.c:208
-#: src/gui/event-editor/gcal-date-time-chooser.c:273
-#: src/gui/views/gcal-week-hour-bar.c:57
+#: src/gui/event-editor/gcal-date-time-chooser.blp:73 src/gui/event-editor/gcal-date-time-chooser.c:208 src/gui/event-editor/gcal-date-time-chooser.c:273 src/gui/views/gcal-week-hour-bar.c:57
 msgid "AM"
 msgstr "AM"
 
-#: src/gui/event-editor/gcal-date-time-chooser.blp:78
-#: src/gui/event-editor/gcal-date-time-chooser.c:208
-#: src/gui/views/gcal-week-hour-bar.c:57
+#: src/gui/event-editor/gcal-date-time-chooser.blp:78 src/gui/event-editor/gcal-date-time-chooser.c:208 src/gui/views/gcal-week-hour-bar.c:57
 msgid "PM"
 msgstr "PM"
 
-#: src/gui/event-editor/gcal-date-time-chooser.blp:88
-#: src/gui/event-editor/gcal-date-time-chooser.blp:97
+#: src/gui/event-editor/gcal-date-time-chooser.blp:88 src/gui/event-editor/gcal-date-time-chooser.blp:97
 msgid "Change Timezone"
 msgstr "Mainīt laika joslu"
 
@@ -713,8 +654,7 @@ msgstr "Rediģēt laiku"
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
-#: src/gui/event-editor/gcal-event-editor-dialog.blp:25
-#: src/gui/event-editor/gcal-event-editor-dialog.c:124
+#: src/gui/event-editor/gcal-event-editor-dialog.blp:25 src/gui/event-editor/gcal-event-editor-dialog.c:124
 msgid "_Done"
 msgstr "_Gatavs"
 
@@ -746,8 +686,7 @@ msgstr "Informācija par notikumu"
 msgid "Edit Event"
 msgstr "Rediģēt notikumu"
 
-#: src/gui/event-editor/gcal-notes-section.blp:40
-#: src/gui/event-editor/gcal-notes-section.blp:69
+#: src/gui/event-editor/gcal-notes-section.blp:9
 msgid "Notes"
 msgstr "Piezīmes"
 
@@ -803,13 +742,11 @@ msgstr "1 nedēļa"
 msgid "_All Day"
 msgstr "_Visu dienu"
 
-#: src/gui/event-editor/gcal-schedule-section.blp:24
-#: src/gui/event-editor/gcal-schedule-section.blp:47
+#: src/gui/event-editor/gcal-schedule-section.blp:24 src/gui/event-editor/gcal-schedule-section.blp:47
 msgid "Start Date"
 msgstr "Sākuma datums"
 
-#: src/gui/event-editor/gcal-schedule-section.blp:30
-#: src/gui/event-editor/gcal-schedule-section.blp:54
+#: src/gui/event-editor/gcal-schedule-section.blp:30 src/gui/event-editor/gcal-schedule-section.blp:54
 msgid "End Date"
 msgstr "Beigu datums"
 
@@ -861,8 +798,7 @@ msgstr "Atkārtošanas beigas"
 msgid "Forever"
 msgstr "Nekad"
 
-#: src/gui/event-editor/gcal-schedule-section.blp:92
-#: src/gui/event-editor/gcal-schedule-section.blp:102
+#: src/gui/event-editor/gcal-schedule-section.blp:92 src/gui/event-editor/gcal-schedule-section.blp:101
 msgid "Number of Occurrences"
 msgstr "Atkārtojumu skaits"
 
@@ -870,13 +806,11 @@ msgstr "Atkārtojumu skaits"
 msgid "Until Date"
 msgstr "Līdz datumam"
 
-#: src/gui/event-editor/gcal-schedule-section.blp:116
+#: src/gui/event-editor/gcal-schedule-section.blp:109
 msgid "End Repeat Date"
 msgstr "Atkārtošanas beigu datums"
 
-#: src/gui/event-editor/gcal-summary-section.blp:6
-#: src/gui/gcal-quick-add-popover.blp:44
-#: src/gui/importer/gcal-import-file-row.c:175
+#: src/gui/event-editor/gcal-summary-section.blp:6 src/gui/gcal-quick-add-popover.blp:44 src/gui/importer/gcal-import-file-row.c:175
 msgid "Title"
 msgstr "Nosaukums"
 
@@ -899,45 +833,53 @@ msgstr "Meklēt laika joslu"
 msgid "%1$s, %2$s"
 msgstr "%1$s, %2$s"
 
-#: src/gui/gcal-application.c:58
+#: src/gui/gcal-application.c:68
 msgid "Quit GNOME Calendar"
 msgstr "Iziet no GNOME Kalendāra"
 
-#: src/gui/gcal-application.c:63
+#: src/gui/gcal-application.c:73
 msgid "Display version number"
 msgstr "Rādīt versijas numuru"
 
-#: src/gui/gcal-application.c:68
-msgid "Enable debug messages"
-msgstr "Iespējot atkļūdošanas ziņojumus"
+#: src/gui/gcal-application.c:78
+msgid "Increase verbosity level. Can be used multiple times."
+msgstr "Palielināt detalizācijas līmeni. Var lietot vairākas reizes."
 
-#: src/gui/gcal-application.c:73
+#: src/gui/gcal-application.c:83
 msgid "Open calendar on the passed date"
 msgstr "Atvērt kalendāru norādītajā datumā"
 
-#: src/gui/gcal-application.c:78
+#: src/gui/gcal-application.c:88
 msgid "Open calendar showing the passed event"
 msgstr "Atvērt kalendāru, rādot norādīto notikumu"
 
-#: src/gui/gcal-application.c:144
+#: src/gui/gcal-application.c:154
 #, c-format
 msgid "Copyright © 2012–%d The Calendar authors"
 msgstr "Autortiesības © 2012–%d Kalendāra autori"
 
-#: src/gui/gcal-application.c:242
+#: src/gui/gcal-application.c:252
 msgid "translator-credits"
 msgstr ""
 "Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
 "Rihards Priedītis <rprieditis@gmail.com>"
 
-#: src/gui/gcal-application.c:247 src/gui/gcal-window.blp:391
+#: src/gui/gcal-application.c:257 src/gui/gcal-window.blp:406
 msgid "Weather"
 msgstr "Laikapstākļi"
+
+#: src/gui/gcal-calendar-navigation-button.blp:13
+msgid "_Choose Date"
+msgstr "_Izvēlēties datumu"
+
+#: src/gui/gcal-calendar-navigation-button.blp:16
+msgid "Choose a Date"
+msgstr "Izvēlieties datumu"
 
 #. * Translators: %OB is the month name and %Y is the year.
 #. * More formats can be found on the doc:
 #. * https://docs.gtk.org/glib/method.DateTime.format.html
-#: src/gui/gcal-calendar-navigation-button.c:106
+#: src/gui/gcal-calendar-navigation-button.c:109
 msgid "%OB %Y"
 msgstr "%OB %Y."
 
@@ -1040,18 +982,15 @@ msgstr "%2$d. %1$s, %3$s"
 msgid "%1$s %2$d, %3$d, %4$s"
 msgstr "%3$d. gada %2$d. %1$s, %4$s"
 
-#: src/gui/gcal-event-popover.c:202 src/gui/gcal-event-popover.c:316
-#: src/gui/views/gcal-agenda-view-day-row.c:77
+#: src/gui/gcal-event-popover.c:202 src/gui/gcal-event-popover.c:316 src/gui/views/gcal-agenda-view.c:88
 msgid "Today"
 msgstr "Šodien"
 
-#: src/gui/gcal-event-popover.c:206 src/gui/gcal-event-popover.c:320
-#: src/gui/gcal-window.c:286 src/gui/views/gcal-agenda-view-day-row.c:79
+#: src/gui/gcal-event-popover.c:206 src/gui/gcal-event-popover.c:320 src/gui/gcal-window.c:293 src/gui/views/gcal-agenda-view.c:90
 msgid "Tomorrow"
 msgstr "Rīt"
 
-#: src/gui/gcal-event-popover.c:210 src/gui/gcal-event-popover.c:324
-#: src/gui/gcal-window.c:255 src/gui/views/gcal-agenda-view-day-row.c:81
+#: src/gui/gcal-event-popover.c:210 src/gui/gcal-event-popover.c:324 src/gui/gcal-window.c:262 src/gui/views/gcal-agenda-view.c:92
 msgid "Yesterday"
 msgstr "Vakar"
 
@@ -1398,11 +1337,11 @@ msgstr "Meklēt notikumus"
 msgid "Search events"
 msgstr "Meklēt notikumus"
 
-#: src/gui/gcal-search-button.c:169
+#: src/gui/gcal-search-button.c:172
 msgid "No results found"
 msgstr "Nav atrastu rezultātu"
 
-#: src/gui/gcal-search-button.c:169
+#: src/gui/gcal-search-button.c:172
 #, c-format
 msgid "One result found"
 msgid_plural "%u results found"
@@ -1427,101 +1366,97 @@ msgstr "Automātiska atrašanās vieta"
 msgid "Search locations"
 msgstr "Meklēt vietas"
 
-#: src/gui/gcal-window.blp:126
+#: src/gui/gcal-window.blp:146
 msgid "Drop Event Files to Import"
 msgstr "Nometiet notikumu datnes, lai tās importētu"
 
-#: src/gui/gcal-window.blp:178
+#: src/gui/gcal-window.blp:198
 msgid "Toggle Sidebar"
 msgstr "Pārslēgt sānu joslu"
 
-#: src/gui/gcal-window.blp:203
+#: src/gui/gcal-window.blp:223
 msgid "Main Menu"
 msgstr "Galvenā izvēlne"
 
-#: src/gui/gcal-window.blp:209
+#: src/gui/gcal-window.blp:229
 msgctxt "tooltip"
 msgid "Search"
 msgstr "Meklēt"
 
-#: src/gui/gcal-window.blp:224
+#: src/gui/gcal-window.blp:244
 msgid "_Month"
 msgstr "_Mēnesis"
 
-#: src/gui/gcal-window.blp:238
+#: src/gui/gcal-window.blp:258
 msgid "_Week"
 msgstr "_Nedēļa"
 
-#: src/gui/gcal-window.blp:251
+#: src/gui/gcal-window.blp:271
 msgid "_Agenda"
 msgstr "_Darba kārtība"
 
-#: src/gui/gcal-window.blp:286
+#: src/gui/gcal-window.blp:306
 msgid "_Today"
 msgstr "Šo_dien"
 
-#: src/gui/gcal-window.blp:290
+#: src/gui/gcal-window.blp:310
 msgid "Go to Today"
 msgstr "Iet uz šodienu"
 
-#: src/gui/gcal-window.blp:306
+#: src/gui/gcal-window.blp:326
 msgctxt "tooltip"
 msgid "Add Event"
 msgstr "Pievienot notikumu"
 
-#: src/gui/gcal-window.blp:312
+#: src/gui/gcal-window.blp:332
 msgid "Manage Calendars"
 msgstr "Pārvaldīt kalendārus"
 
-#: src/gui/gcal-window.blp:374
+#: src/gui/gcal-window.blp:394
 msgid "_Synchronize Calendars"
 msgstr "_Sinhronizēt kalendārus"
 
-#: src/gui/gcal-window.blp:381
+#: src/gui/gcal-window.blp:401
 msgid "_Date & Time Settings…"
 msgstr "_Datuma un laika iestatījumi…"
 
-#: src/gui/gcal-window.blp:386
-msgid "_Online Accounts…"
-msgstr "Tiešsaistes k_onti…"
-
-#: src/gui/gcal-window.blp:401
+#: src/gui/gcal-window.blp:416
 msgid "_Keyboard Shortcuts"
 msgstr "_Tastatūras saīsnes"
 
-#: src/gui/gcal-window.blp:406
+#: src/gui/gcal-window.blp:421
 msgid "_About Calendar"
 msgstr "P_ar kalendāru"
 
-#: src/gui/gcal-window.c:251
+#: src/gui/gcal-window.c:258
 msgid "Previous Week"
 msgstr "Iepriekšējā nedēļa"
 
-#: src/gui/gcal-window.c:282
+#: src/gui/gcal-window.c:289
 msgid "Next Week"
 msgstr "Nākamā nedēļa"
 
-#: src/gui/gcal-window.c:405
+#: src/gui/gcal-window.c:410
 msgid "Week"
 msgstr "Nedēļa"
 
-#: src/gui/gcal-window.c:411
+#: src/gui/gcal-window.c:416
 msgid "Agenda"
 msgstr "Darba kārtība"
 
-#: src/gui/gcal-window.c:1018
+#: src/gui/gcal-window.c:1042
 msgid "Another event deleted"
 msgstr "Izdzēsts vēl viens notikums"
 
-#: src/gui/gcal-window.c:1018
+#: src/gui/gcal-window.c:1042
 msgid "Event deleted"
 msgstr "Notikums ir izdzēsts"
 
-#: src/gui/gcal-window.c:1083
+#: src/gui/gcal-window.c:1107
 msgid "Could not import some files: Not ICS files"
 msgstr "Nevarēja importēt dažas datnes — nav ICS datnes"
 
-#: src/gui/gcal-window.c:1088
+#: src/gui/gcal-window.c:1112
 #, c-format
 msgid "Could not import “%s”: Not an ICS file"
 msgstr "Nevarēja importēt „%s” — nav ICS datne"
@@ -1670,38 +1605,48 @@ msgctxt "shortcut dialog"
 msgid "Previous View"
 msgstr "Iepriekšējais skats"
 
-#: src/gui/shortcuts-dialog.blp:84
+#: src/gui/shortcuts-dialog.blp:83
+msgctxt "shortcut dialog"
+msgid "Zoom In"
+msgstr "Tuvināt"
+
+#: src/gui/shortcuts-dialog.blp:88
+msgctxt "shortcut dialog"
+msgid "Zoom Out"
+msgstr "Tālināt"
+
+#: src/gui/shortcuts-dialog.blp:94
 msgctxt "shortcut dialog"
 msgid "View"
 msgstr "Skats"
 
-#: src/gui/shortcuts-dialog.blp:87
+#: src/gui/shortcuts-dialog.blp:97
 msgctxt "shortcut dialog"
 msgid "Month View"
 msgstr "Mēneša skats"
 
-#: src/gui/shortcuts-dialog.blp:92
+#: src/gui/shortcuts-dialog.blp:102
 msgctxt "shortcut dialog"
 msgid "Week View"
 msgstr "Nedēļas skats"
-
-#: src/gui/views/gcal-agenda-view-day-row.blp:25
-msgid "No events"
-msgstr "Nav notikumu"
 
 #. * Translators: %A is the full day name, %B is the month name
 #. * and %d is the day of the month as a number between 0 and 31.
 #. * More formats can be found on the doc:
 #. * https://docs.gtk.org/glib/method.DateTime.format.html
-#: src/gui/views/gcal-agenda-view-day-row.c:89
+#: src/gui/views/gcal-agenda-view.c:100
 msgid "%A %B %d"
 msgstr "%A, %d. %B"
+
+#: src/gui/views/gcal-month-cell.blp:78
+msgid "All Events"
+msgstr "Visi notikumi"
 
 #: src/gui/views/gcal-month-popover.blp:58
 msgid "New Event…"
 msgstr "Jauns notikums…"
 
-#: src/gui/views/gcal-week-header.c:473
+#: src/gui/views/gcal-week-header.c:468
 #, c-format
 msgid "Other event"
 msgid_plural "Other %d events"
@@ -1717,84 +1662,80 @@ msgstr "Slēpt papildu notikumus"
 msgid "Show Additional Events"
 msgstr "Rādīt papildu notikumus"
 
-#: src/utils/gcal-utils.c:1291
+#: src/utils/gcal-utils.c:875
 msgid "Modify Multiple Events?"
 msgstr "Mainīt vairākus notikumus?"
 
-#: src/utils/gcal-utils.c:1292
-msgid ""
-"The event you are trying to modify is recurring. The changes you have "
-"selected should be applied to:"
-msgstr ""
-"Notikums, kuru mēģināt rediģēt, atkārtojas. Veiktajām izmaiņām ir jāattiecas "
-"uz:"
+#: src/utils/gcal-utils.c:876
+msgid "The event you are trying to modify is recurring. The changes you have selected should be applied to:"
+msgstr "Notikums, kuru mēģināt rediģēt, atkārtojas. Veiktajām izmaiņām ir jāattiecas uz:"
 
-#: src/utils/gcal-utils.c:1296
+#: src/utils/gcal-utils.c:880
 msgid "_Only This Event"
 msgstr "Tikai š_o notikumu"
 
-#: src/utils/gcal-utils.c:1302
+#: src/utils/gcal-utils.c:886
 msgid "_Subsequent Events"
 msgstr "_Turpmākajiem notikumiem"
 
-#: src/utils/gcal-utils.c:1305
+#: src/utils/gcal-utils.c:889
 msgid "_All Events"
 msgstr "_Visiem notikumiem"
 
 #. Conferencing
-#: src/utils/gcal-utils.c:1408
+#: src/utils/gcal-utils.c:957
 msgid "BlueJeans"
 msgstr "BlueJeans"
 
-#: src/utils/gcal-utils.c:1409 src/utils/gcal-utils.c:1410
+#: src/utils/gcal-utils.c:958 src/utils/gcal-utils.c:959
 msgid "BigBlueButton"
 msgstr "BigBlueButton"
 
-#: src/utils/gcal-utils.c:1411
+#: src/utils/gcal-utils.c:960
 msgid "Google Meet"
 msgstr "Google Meet"
 
-#: src/utils/gcal-utils.c:1412 src/utils/gcal-utils.c:1413
+#: src/utils/gcal-utils.c:961 src/utils/gcal-utils.c:962
 msgid "Jitsi"
 msgstr "Jitsi"
 
-#: src/utils/gcal-utils.c:1414
+#: src/utils/gcal-utils.c:963
 msgid "Uber Conference"
 msgstr "Uber Conference"
 
-#: src/utils/gcal-utils.c:1415
+#: src/utils/gcal-utils.c:964
 msgid "GNOME Meet"
 msgstr "GNOME Meet"
 
-#: src/utils/gcal-utils.c:1416
+#: src/utils/gcal-utils.c:965
 msgid "Microsoft Teams"
 msgstr "Microsoft Teams"
 
-#: src/utils/gcal-utils.c:1417
+#: src/utils/gcal-utils.c:966
 msgid "Whereby"
 msgstr "Whereby"
 
-#: src/utils/gcal-utils.c:1418
+#: src/utils/gcal-utils.c:967
 msgid "Webex"
 msgstr "Webex"
 
-#: src/utils/gcal-utils.c:1419
+#: src/utils/gcal-utils.c:968
 msgid "Zoom"
 msgstr "Zoom"
 
 #. Map
-#: src/utils/gcal-utils.c:1422
+#: src/utils/gcal-utils.c:971
 msgid "View Map"
 msgstr "Skatīt karti"
 
-#: src/utils/gcal-utils.c:1423
+#: src/utils/gcal-utils.c:972
 msgid "OpenStreetMap"
 msgstr "OpenStreetMap"
 
-#: src/utils/gcal-utils.c:1424 src/utils/gcal-utils.c:1425
+#: src/utils/gcal-utils.c:973 src/utils/gcal-utils.c:974
 msgid "Google Maps"
 msgstr "Google Maps"
 
-#: src/utils/gcal-utils.c:1426
+#: src/utils/gcal-utils.c:975
 msgid "Bing Maps"
 msgstr "Bing Maps"
