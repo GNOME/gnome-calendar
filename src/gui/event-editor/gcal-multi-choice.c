@@ -44,7 +44,6 @@ struct _GcalMultiChoice
   gchar                          *previous_button_tooltip;
   gchar                          *next_button_tooltip;
 
-  GtkStringList                  *string_list;
   GtkWidget                      *active;
   GtkPopoverBin                  *popover_bin;
 
@@ -89,20 +88,16 @@ G_DEFINE_FINAL_TYPE_WITH_CODE (GcalMultiChoice, gcal_multi_choice, GTK_TYPE_WIDG
  * Auxiliary methods
  */
 
-static unsigned int
-string_list_get_n_items (GcalMultiChoice *self)
-{
-  return self->string_list ? g_list_model_get_n_items (G_LIST_MODEL (self->string_list)) : 0;
-}
-
 static gchar *
 get_value_string (GcalMultiChoice *self,
                   gint             value)
 {
+  GtkStringList *string_list = gcal_stack_label_get_string_list (self->label);
+
   if (self->format_cb)
     return self->format_cb (self, value, self->format_data);
-  else if (0 <= value && value < string_list_get_n_items (self))
-    return g_strdup (gtk_string_list_get_string (self->string_list, value));
+  else if (string_list && 0 <= value && value < g_list_model_get_n_items (G_LIST_MODEL (string_list)))
+    return g_strdup (gtk_string_list_get_string (string_list, value));
   else
     return g_strdup_printf ("%d", value);
 }
@@ -225,8 +220,6 @@ gcal_multi_choice_dispose (GObject *object)
   GcalMultiChoice *self = GCAL_MULTI_CHOICE (object);
 
   g_clear_pointer ((GtkWidget **) &self->popover_bin, gtk_widget_unparent);
-
-  g_clear_pointer (&self->string_list, g_object_unref);
 
   g_clear_pointer (&self->category, g_free);
   g_clear_pointer (&self->previous_button_tooltip, g_free);
@@ -704,7 +697,7 @@ gcal_multi_choice_get_string_list (GcalMultiChoice *self)
 {
   g_assert (GCAL_IS_MULTI_CHOICE (self));
 
-  return self->string_list;
+  return gcal_stack_label_get_string_list (self->label);
 }
 
 /**
@@ -720,10 +713,10 @@ gcal_multi_choice_set_string_list (GcalMultiChoice *self,
 {
   g_assert (GCAL_IS_MULTI_CHOICE (self));
 
-  if (!g_set_object (&self->string_list, string_list))
+  if (gcal_stack_label_get_string_list (self->label) == string_list)
     return;
 
-  gcal_stack_label_compute_labels (self->label, self->string_list);
+  gcal_stack_label_set_string_list (self->label, string_list);
 
   g_object_notify_by_pspec (G_OBJECT (self), properties[PROP_STRING_LIST]);
 }
