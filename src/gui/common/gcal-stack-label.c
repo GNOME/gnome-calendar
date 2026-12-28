@@ -131,8 +131,25 @@ gcal_stack_label_measure (GtkWidget      *widget,
 
   if (orientation == GTK_ORIENTATION_HORIZONTAL)
     {
-      *natural = self->width;
-      *minimum = self->width;
+      g_autoptr (PangoLayout) layout = NULL;
+      unsigned int n_items;
+      int max_width = 0;
+
+      layout = gtk_widget_create_pango_layout (self->label, NULL);
+      n_items = g_list_model_get_n_items (G_LIST_MODEL (self->string_list));
+
+      for (unsigned int i = 0; i < n_items; i++)
+        {
+          const char *label = gtk_string_list_get_string (self->string_list, i);
+          int width;
+
+          pango_layout_set_text (layout, label, -1);
+          pango_layout_get_pixel_size (layout, &width, NULL);
+          max_width = MAX (max_width, width);
+        }
+
+      *natural = max_width;
+      *minimum = max_width;
     }
   else
     {
